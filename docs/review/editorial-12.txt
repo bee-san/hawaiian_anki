@@ -1,0 +1,3 @@
+# Editorial review log, batch 12 (key | field | before | after | reason)
+kiina | note | Usually *kiʻina hana* = method, approach. | *kiʻina aʻo* = teaching method, pedagogy. | *kiʻina hana* is not attested in Pukui-Elbert or Māmaka Kaiao; *kiʻina aʻo* (lit. "teaching method", pedagogy) is the attested compound showing the "method" sense
+puliki | note | As a noun, a belt. | As a noun, a vest; also to gird on, as armour. | Wrong noun sense: Pukui-Elbert and Māmaka Kaiao give pūliki (n.) = vest (pūliki kaua = suit of armour), not belt

@@ -1,7 +1,7 @@
 # Hawaiian From Zero · 1.5K — entries 801–900 (stage 3: connected meaning)
 # key | headword | pos | meaning | forms | example | translation | note | more | tags
 malu | malu | n | shade; shelter; protection |  | E noho kākou ma ka {malu} o ke kumulāʻau. | Let's sit in the shade of the tree. | *ma ka malu o* = in the shade or under the protection of. Also peace and safety; common in names such as *Malulani*. |  | nature
-kauwela | kauwela | n | summer |  | Wela loa ke {kauwela} ma Honolulu. | Summer in Honolulu is very hot. | *kau* (season) + *wela* (hot). Starts with k, so *ke kauwela*. The dry season, roughly May to October. |  | time
+kauwela | kau wela | n | summer |  | Wela loa ke {kau wela} ma Honolulu. | Summer in Honolulu is very hot. | *kau* (season) + *wela* (hot). Takes *ke*: *ke kau wela*; also written *kauwela*. The dry season, roughly May to October. |  | time
 hooilo | hoʻoilo | n | winter; rainy season |  | Nui ka ua i ka {hoʻoilo}. | There is a lot of rain in winter. | Hawaiʻi traditionally has two seasons: *kau* (summer) and *hoʻoilo* (the cool, rainy months, roughly November to April). |  | time weather
 lewa | lewa | n | sky; atmosphere; to float |  | Lele ka manu i ka {lewa}. | The bird flies in the sky. | The air and space above the ground; *lani* is the heavens. As a verb, to float, swing or dangle. |  | nature
 kukuna | kukuna | n | ray (of light) |  | Nani nā {kukuna} o ka lā i ke kakahiaka. | The rays of the sun are beautiful in the morning. | *kukuna o ka lā* = sunbeam. Also a spoke of a wheel. |  | nature

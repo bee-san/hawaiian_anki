@@ -1,13 +1,13 @@
 # Hawaiian From Zero · 1.5K — entries 301–400 (stage 2: places, travel, clothes, daily verbs, days)
 # key | headword | pos | meaning | forms | example | translation | note | more | tags
 wahi | wahi | n | place; area |  | He {wahi} nani kēia. | This is a beautiful place. | Also "a little, a bit of" before a noun: *he wahi ʻai* = a bit of food. *kahi* (next card) is a shortened form. |  | place
-kahi | kahi | n | place; spot |  | He {kahi} maikaʻi kēia no ka ʻaina. | This is a good spot for the meal. | A short form of *wahi*. Common in *ma kahi o* = at the place of, near, about. Also the *kahi* inside *kekahi* (a certain). |  | place
+kahi | kahi | n | place; spot |  | Noho koʻu ʻohana ma {kahi} nani ma Hilo. | My family lives in a beautiful spot in Hilo. | A contraction of *ka wahi*, so it never takes its own article: *ma kahi nani*, *ma kahi ʻē* = elsewhere. Common in *ma kahi o* = at the place of, about. Also the *kahi* inside *kekahi*. |  | place
 luna | luna | loc | above; on top; up |  | Aia ka puke ma {luna} o ka pākaukau. | The book is on the table. | *ma luna o* = on top of; *i luna* = upward. As a noun, *ka luna* is a boss or supervisor. |  | place
 lalo | lalo | loc | below; under; down |  | Aia ka pōpoki ma {lalo} o ka moena. | The cat is under the bed. | *ma lalo o* = under; *i lalo* = downward. The opposite of *luna*. |  | place
 loko | loko | loc | inside |  | Aia ʻo Keola i {loko} o ka hale. | Keola is inside the house. | *i loko o* = inside of. As a noun, *loko* is a pond (*loko iʻa* = fishpond) or the inner self and feelings. |  | place
 waho | waho | loc | outside |  | Aia ka ʻīlio ma {waho}. | The dog is outside. | *ma waho o* = outside of; *i waho* = out, outward. The opposite of *loko*. |  | place
 mua | mua | loc | front; first; before |  | Aia ke kaʻa ma {mua} o ka hale. | The car is in front of the house. | *ma mua o* = in front of, before; *i mua* = forward. *ka mua* = the first. |  | place time
-hope | hope | loc | back; behind; after; last |  | Hele mai ʻo ia ma {hope} o ka ʻaina. | He came after the meal. | *ma hope o* = after, behind; *ma hope* alone = afterwards. *ka hope* = the end, the last. |  | place time
+hope | hope | loc | back; behind; after; last |  | Ua hoʻi ʻo ia ma {hope} o ka ʻaina. | He went back after the meal. | *ma hope o* = after, behind; *ma hope* alone = afterwards. *ka hope* = the end, the last. |  | place time
 waena | waena | loc | middle; between |  | Aia ka pākaukau ma {waena} o ka lumi. | The table is in the middle of the room. | *ma waena o* = in the middle of, between. *waenakonu* = the very centre. |  | place
 aoao | ʻaoʻao | n | side; page |  | Aia ka hale ma kēlā {ʻaoʻao} o ke kahawai. | The house is on that side of the stream. | *kēia ʻaoʻao* = this side. In a book, a page: *ʻaoʻao ʻelua* = page two. | Also: a political party. | place school
 kokoke | kokoke | vs | near; almost |  | {Kokoke} ke kula i koʻu hale. | The school is near my house. | *kokoke i* = near to. Before a verb it means almost: *kokoke e pau* = almost finished. |  | place
@@ -48,7 +48,7 @@ kahua-mokulele | kahua mokulele | n | airport |  | Aia au ma ke {kahua mokulele}
 hale-pule | hale pule | n | church |  | Hele mākou i ka {hale pule} i ke kakahiaka. | We go to church in the morning. | *hale* (house) + *pule* (prayer). |  | place
 hokele | hōkele | n | hotel |  | Noho mākou ma ka {hōkele} i Waikīkī. | We're staying at the hotel in Waikīkī. | Borrowed from English "hotel". |  | place travel
 kahiki | kahiki | n | foreign land; abroad |  | Ua hele ʻo ia i {kahiki}. | She went abroad. | Originally *Kahiki*, the ancestral homeland (Tahiti); now any foreign country. *mai kahiki mai* = from abroad. |  | place
-hele-wawae | hele wāwae | phrase | walk; go on foot |  | {Hele wāwae} au i ke kula i kēia lā. | I walked to school today. | *hele* (go) + *wāwae* (foot). |  | movement
+hele-wawae | hele wāwae | phrase | walk; go on foot |  | Ua {hele wāwae} au i ke kula i nehinei. | I walked to school yesterday. | *hele* (go) + *wāwae* (foot). |  | movement
 paikikala | paikikala | n | bicycle |  | Hele au i ke kula ma ka {paikikala}. | I go to school by bicycle. | Borrowed from English "bicycle". *holo paikikala* = ride a bike. |  | travel
 auau | ʻauʻau | v | bathe; take a bath; swim |  | {ʻAuʻau} nā keiki i ke kai. | The children swim in the sea. | *ʻauʻau kai* = bathe in the sea. *lumi ʻauʻau* = bathroom. |  | verb home
 aahu | ʻaʻahu | n | clothing; garment |  | Nani kou {ʻaʻahu} hou. | Your new outfit is beautiful. | Clothing is o-class: *koʻu ʻaʻahu*. A little more formal than *lole*. |  | clothes

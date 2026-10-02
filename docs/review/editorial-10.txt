@@ -1,0 +1,4 @@
+# Editorial review log, batch 10 (key | field | before | after | reason)
+poino | note | From *pō* (night) + *ʻino* (bad). | From *pō* (night; a time, era) + *ʻino* (bad): literally an evil time. | Pukui-Elbert gives the literal sense "evil time"; pō here is "time", not only "night"
+kiaaina | note | From *kiaʻi* (guard) + *ʻāina* (land): guardian of the land. | From *kia* (pillar, prop) + *ʻāina* (land): literally a prop of the land; not from *kiaʻi* (guard). | Wrong etymology: Pukui-Elbert "Literally, prop [of the] land" (kia = pillar, prop); not derived from kiaʻi
+kalana | note | The state has four main counties, each named for an island: Hawaiʻi, Maui, Honolulu (Oʻahu) and Kauaʻi. | The state has four main counties: Hawaiʻi, Maui, Kauaʻi, and the City and County of Honolulu, which covers Oʻahu. | Factual: Honolulu county is named for the city, not an island

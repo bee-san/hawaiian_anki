@@ -66,7 +66,7 @@ kekele|kēkelē|n|degree (academic or temperature)||school
 puka-kula|puka kula|v|graduate from school||school
 kakahiaka-nui|kakahiaka nui|n|early morning||time
 po-nei|pō nei|phrase|last night||time
-la-nei|lā nei|phrase|the other day||time
+aia-a|aia a|phrase|when (in the future); once||grammar time
 aha-mele|ʻaha mele|n|concert||culture
 uliuli-rattle|ʻulīʻulī|n|feathered gourd rattle||culture
 puili|pūʻili|n|split-bamboo rattle||culture

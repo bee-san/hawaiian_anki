@@ -1,0 +1,2 @@
+# Editorial review log, batch 13 (key | field | before | after | reason)
+kainoa | note | *kā* (write) + *inoa* (name). Also to register for a class or event. | *kā* + *inoa* (name): to put one's name down. Also to register for a class or event. | Māmaka Kaiao gives kāinoa only as kā + inoa; Pukui-Elbert lists no sense "write" for kā (that is kākau), so the etymological gloss was inaccurate.

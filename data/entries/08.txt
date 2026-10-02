@@ -36,7 +36,7 @@ mikini | mīkini | n | machine; engine |  | ʻAʻole holo ka {mīkini} o ke kaʻ
 punaewele | pūnaewele | n | internet; web; network |  | Ke heluhelu nei au i ka nūpepa ma ka {pūnaewele}. | I'm reading the newspaper on the internet. | A modern word modelled on *pūnāwelewele* (spider web). *ma ka pūnaewele* = online. |  | modern
 leka-uila | leka uila | n | email |  | Ua hoʻouna au i ka {leka uila} iā Kekoa. | I sent an email to Kekoa. | *leka* (letter) + *uila* (electricity, lightning). *hoʻouna i ka leka uila iā* + person = email someone. |  | modern
 kelepona-paalima | kelepona paʻalima | n | mobile phone |  | Aia kaʻu {kelepona paʻalima} ma ka pākaukau. | My mobile phone is on the table. | Literally a telephone "held in the hand": *paʻa* (held) + *lima* (hand). Devices are a-class. |  | modern
-kiioniioni | kiʻiʻoniʻoni | n | film; movie |  | Ua nānā mākou i ke {kiʻiʻoniʻoni} i ka pō nei. | We watched the film last night. | Literally "moving picture": *kiʻi* (picture) + *ʻoniʻoni* (moving). *ka pō nei* means the night just past. |  | modern
+kiioniioni | kiʻi ʻoniʻoni | n | film; movie |  | Ua nānā mākou i ke {kiʻi ʻoniʻoni} i ka pō nei. | We watched the film last night. | Literally "moving picture": *kiʻi* (picture) + *ʻoniʻoni* (moving). *ka pō nei* means the night just past. |  | modern
 kaaahi | kaʻaahi | n | train |  | Ua holo lāua i ke {kaʻaahi} ma Iāpana. | They (two) rode the train in Japan. | *kaʻa* (vehicle) + *ahi* (fire): a fire wagon, named for the steam engine. *holo i ke kaʻaahi* = ride the train. |  | travel
 kalaka | kalaka | n | truck |  | Ua lawe ke {kalaka} i nā pōhaku. | The truck carried the stones. | Borrowed from English "truck". Starts with k, so *ke kalaka*. |  | travel
 kahua | kahua | n | site; foundation; field |  | Paʻa ke {kahua} o ka hale hou. | The foundation of the new house is solid. | A base in many compounds: *kahua mokulele* (airport), *kahua pāʻani* (playground). |  | place
@@ -79,7 +79,7 @@ ulua | ulua | n | ulua (trevally) |  | Ua loaʻa iā Kahale ka {ulua} nui. | Kah
 io | ʻio | n | Hawaiian hawk |  | Lele ka {ʻio} ma luna o ka nahele. | The hawk flies above the forest. | Found only on Hawaiʻi island; an *ʻaumakua* for some families and a symbol of royalty. |  | animal
 alala | ʻalalā | n | Hawaiian crow |  | Kākaʻikahi ka {ʻalalā} i kēia manawa. | The ʻalalā is rare now. | One of the most endangered birds in the world. The word also means to cry out or bawl. |  | animal
 kolea | kōlea | n | golden plover |  | Hōʻea mai ke {kōlea} i kēlā me kēia makahiki. | The plover arrives every year. | Migrates between Hawaiʻi and Alaska. Figuratively, someone who comes to eat and leaves. Starts with k, so *ke*. |  | animal
-naonao | naonao | n | ant |  | Nui nā {naonao} ma ke kōpaʻa. | There are many ants on the sugar. | Also a tiny bit or speck. |  | animal
+naonao | naonao | n | ant |  | Nui nā {naonao} ma ke kōpaʻa. | There are many ants on the sugar. | Starts with n, so *ka naonao*. Another name for the ant is *nonanona*. |  | animal
 elepani | ʻelepani | n | elephant |  | Ua ʻike nā keiki i ka {ʻelepani}. | The children saw the elephant. | Borrowed from English. Starts with an ʻokina, so *ka ʻelepani*. |  | animal
 liona | liona | n | lion |  | Makaʻu ke keiki i ka {liona}. | The child is afraid of the lion. | Borrowed from English. *makaʻu i* = afraid of. |  | animal
 hulu | hulu | n | feather; fur |  | Palupalu ka {hulu} o ka pōpoki. | The cat's fur is soft. | Bird feathers were made into cloaks and helmets for chiefs. *hulu kupuna* = a cherished elder. |  | animal

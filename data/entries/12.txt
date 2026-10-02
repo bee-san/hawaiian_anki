@@ -1,7 +1,7 @@
 # Hawaiian From Zero · 1.5K — entries 1101–1200 (stage 4: reading Hawaiian)
 # key | headword | pos | meaning | forms | example | translation | note | more | tags
 apana | ʻāpana | n | piece; section; district |  | Ua hāʻawi ʻo ia iaʻu i kekahi {ʻāpana} palaoa. | She gave me a piece of bread. | A piece cut from a whole; also a section of a text and a district: *ʻāpana koho* = electoral district. |  | abstract
-kiina | kiʻina | n | way; method; style |  | He aha ke {kiʻina} hana o kou kumu? | What is your teacher's way of working? | Usually *kiʻina hana* = method, approach. Starts with k, so *ke kiʻina*. Compare *kaʻina* (order, sequence) on the next card. |  | abstract
+kiina | kiʻina | n | way; method; style |  | He aha ke {kiʻina} hana o kou kumu? | What is your teacher's way of working? | *kiʻina aʻo* = teaching method, pedagogy. Starts with k, so *ke kiʻina*. Compare *kaʻina* (order, sequence) on the next card. |  | abstract
 kaina | kaʻina | n | order; sequence; procedure |  | E hahai ʻoe i ke {kaʻina} hana. | Follow the procedure. | *kaʻina hana* = procedure, the steps in order; *ma ke kaʻina* = in order. *kiʻina* is the way something is done, *kaʻina* the order it happens in. |  | abstract
 palena | palena | n | limit; boundary |  | Aia ka {palena} o ka ʻāina ma ke kahawai. | The boundary of the land is at the stream. | *palena ʻole* = limitless, without end; *palena manawa* = deadline, time limit. |  | abstract
 hemahema | hemahema | vs | awkward; clumsy; inexperienced |  | {Hemahema} au i ka hula, akā hoʻomau au. | I'm clumsy at hula, but I keep going. | The opposite of *mākaukau* (skilled, ready) and *akamai*. Also: unprepared, lacking. |  | describing
@@ -36,7 +36,7 @@ aa | ʻaʻā | n | rough lava |  | Mai hele wāwae ma ka {ʻaʻā}! | Don't walk
 kiei | kīʻei | v | peek; peer |  | Ua {kīʻei} ke keiki ma ka puka aniani. | The child peeked through the window. | To look in secretly or briefly; *nānā* is to look in general. |  | verb
 haliu | hāliu | v | turn (to look); pay attention |  | E {hāliu} mai ʻoukou i kaʻu ʻōlelo. | Turn your attention to my words. | *hāliu mai* = turn this way and listen; common at the start of speeches and in songs. |  | verb
 haalulu | haʻalulu | v | tremble; shake |  | {Haʻalulu} koʻu kino i ke anu. | My body trembles with the cold. | *haʻalulu i ka makaʻu* = tremble with fear. The ground shaking is *ōlaʻi* (earthquake). |  | verb
-puliki | pūliki | v | hug; embrace |  | Ua {pūliki} ka makuahine i kāna keiki. | The mother hugged her child. | *pūliki* (hug) and *honi* (kiss, touch noses) are the usual greetings between family. As a noun, a belt. |  | verb
+puliki | pūliki | v | hug; embrace |  | Ua {pūliki} ka makuahine i kāna keiki. | The mother hugged her child. | *pūliki* (hug) and *honi* (kiss, touch noses) are the usual greetings between family. As a noun, a vest; also to gird on, as armour. |  | verb
 enemi | ʻenemi | n | enemy |  | Ua lilo ka hoaaloha i {ʻenemi}. | The friend became an enemy. | From English "enemy". *hoa paio* = opponent, rival. |  | history
 kui | kuʻi | v | punch; pound; join |  | Ke {kuʻi} nei ʻo Keola i ke kalo no ka poi. | Keola is pounding the taro for poi. | *kuʻi ʻai* = pounding poi; *pōhaku kuʻi ʻai* = poi pounder. Different from *kui* (needle, to string a lei), which has no ʻokina. |  | verb
 uhi | uhi | v | cover; a cover |  | Ua {uhi} ka noe i ka mauna. | The mist covered the mountain. | *uhi i* + thing covered. As a noun, a covering or veil; also the yam. |  | verb
