@@ -103,6 +103,9 @@ def write_report(dest: Path = DOCS / "VALIDATION.md") -> Path:
         1 for p in review_logs for line in p.read_text(encoding="utf-8").splitlines() if line.strip() and not line.startswith("#")
     )
     spot = DOCS / "SPOT_CHECK.md"
+    maint_file = DOCS / "review" / "maintainer-fixes.txt"
+    maint = sum(1 for line in maint_file.read_text(encoding="utf-8").splitlines()
+                if line.strip() and not line.startswith("#")) if maint_file.exists() else 0
 
     def yes(ok: bool) -> str:
         return "pass" if ok else "**FAIL**"
@@ -143,7 +146,7 @@ def write_report(dest: Path = DOCS / "VALIDATION.md") -> Path:
     if tests:
         lines.append(f"| Unit tests | {tests['passed']} passed, {tests['failed']} failed |")
     lines += [
-        f"| Editorial review | {len(review_logs)} batch logs, {review_changes} logged field changes (`docs/review/`) |",
+        f"| Editorial review | {len(review_logs)} batch logs, {review_changes} logged field changes, plus {maint} maintainer fixes from the grammar lint, spelling and licence checks (`docs/review/`) |",
         f"| Independent 50-note spot check | see [`SPOT_CHECK.md`](SPOT_CHECK.md){'' if spot.exists() else ' (not yet recorded)'} |",
         "| Native or fluent speaker review | **pending** (has not happened) |",
         "| Real-device AnkiDroid / AnkiMobile testing | **pending** (has not happened; night-mode classes for both apps are emulated in the headless checks) |",
@@ -169,16 +172,22 @@ def write_report(dest: Path = DOCS / "VALIDATION.md") -> Path:
     for x in content["intro_glosses"]:
         lines.append(f"- #{x['position']} ({x['key']}): {', '.join('*' + w + '*' for w in x['words'])}")
     lines += ["", "### Examples equal to a phrase in the reference text", "",
-              "These are greetings and stock phrases of two to four words that any source would phrase the same way; they are tagged `set-phrase` in the data. No longer example matches.", ""]
+              "These are greetings and stock phrases of two to four words that any source would phrase the same way; they are tagged `set-phrase` in the data. No example longer than four words matches.", ""]
     for x in content["exact_reference_matches"]:
         lines.append(f"- #{x['position']} {x['example']}")
     lines += ["", "### Headwords attested in the corpus but missing from the dictionary exports", ""]
-    lines.append(", ".join(f"*{x['word']}* ({x['corpus_count']})" for x in content["corpus_attested"]))
+    seen: dict[str, int] = {}
+    for x in content["corpus_attested"]:
+        seen.setdefault(x["word"], x["corpus_count"])
+    lines.append(", ".join(f"*{w}* ({c:,})" for w, c in seen.items()))
     lines += ["", "## Packages", "", "| Package | Notes | Cards | Size | zip test | SQLite | Preset in package | SHA-256 |",
               "| --- | ---: | ---: | ---: | --- | --- | --- | --- |"]
     digests = {x["file"]: x["sha256"] for x in (summary or [])}
     for p in packages:
         lines.append(f"| `{p['package']}` | {p['notes']:,} | {p['cards']:,} | {p['bytes']:,} B | {p['zip_test']} | {p['sqlite_integrity']} | {p['preset_in_package']} | `{digests.get(p['package'], '')}` |")
+    ts = (summary or [{}])[0].get("timestamp")
+    if ts:
+        lines += ["", f"Built with `SOURCE_DATE_EPOCH={int(ts)}`. Rebuilding from this commit with the same value gives byte-identical packages (`tests/test_build.py` checks determinism)."]
     lines += ["", f"Bundled media: {', '.join('`' + m + '`' for m in full_pkg['media_files'])} (fonts only; every font contains U+02BB and all ten kahakō vowels).", ""]
     for r, label in ((host, "host"), (docker, "Docker, Debian")):
         lines += [f"## Anki backend: anki {r['anki_version']} ({label}, Python {r['python']})", "",

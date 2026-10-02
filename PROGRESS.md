@@ -1,43 +1,53 @@
 # Progress
 
 Task: build "Hawaiian From Zero · 1.5K", a Kaishi-style beginner recognition deck
-(1,500 notes), modelled on the private `bee-san/spanish_anki` spec. Spec phase first,
-then build phase, then release `v1.0.0` with the `.apkg` attached.
+(1,500 notes), modelled on the private `bee-san/spanish_anki` spec, and release `v1.0.0`
+with the `.apkg` attached.
 
 ## Done
 
-- 2026-10-02: created private repo `bee-san/hawaiian_anki` (it did not exist) and cloned it.
-- 2026-10-02: research finished (sources, decks, licences, audio feasibility tested).
-- 2026-10-02: spec written: `README.md` (implementation plan) and `SOURCES.md`; pushed to `main`.
-- Branch `build/v1`: pipeline skeleton (uv + pinned genanki, orthography, frequency ranks,
-  validator, design with light/dark palettes, subset OFL fonts, builder with 3-a-day preset,
-  package checks, media manifest, Anki backend checks on anki 24.11 host + 26.9.3 Docker).
-- Entries 1–100 written (`data/entries/01.txt`) and valid.
-- Curriculum plan for 101–1500 (`tools/plan/NN.txt`: key|headword|pos|gloss|forms|tags, in
-  teaching order; every headword attested in the reference dictionaries or the corpus).
-  `haw-deck batch-check NN` validates a batch against the plan; `haw-deck known NN` lists
-  the vocabulary known at the start of a batch. Writer guide: `tools/plan/AUTHORING_GUIDE.txt`.
+- Private repo `bee-san/hawaiian_anki` created; spec (README) and SOURCES pushed to `main`.
+- Research, including tested audio feasibility: no packageable human recording of a fluent
+  speaker exists, so v1.0.0 ships without audio (README section 7). No TTS.
+- Pipeline on branch `build/v1`: uv + pinned genanki, orthography checks, CC0 frequency ranks,
+  Hawaiian Wikipedia cross-check, content validator, grammar lint, design with light/dark
+  palettes, subset OFL fonts, builder with the 3-a-day preset, package checks, media manifest,
+  Anki backend checks (anki 24.11 on the host, 26.9.3 in Docker), headless render checks,
+  screenshots, offline preview, word list and validation report generators, 19 tests.
+- Curriculum: 1,500 entries in `data/entries/01–15.txt`; independent editorial review of every
+  batch (`docs/review/`); independent 50-note spot check with fixes (`docs/SPOT_CHECK.md`).
+- Final build (`SOURCE_DATE_EPOCH=1790945021`): every check passes (`docs/VALIDATION.md`).
 
 ## Next
 
-1. Write batches 02–15 (`data/entries/NN.txt`) from the plan; each must pass batch-check.
-2. Full `haw-deck validate`, then build, package-check, check-anki (host + Docker), previews,
-   screenshots (light/dark, 320/390/desktop).
-3. Independent 50-note spot check, fixes, rebuild, report.
-4. Docs (word list, Start Here guide, validation report, SOURCES), PR merge, release `v1.0.0`.
+1. Merge PR `build/v1` → `main`.
+2. Release `v1.0.0` with the full package, the pilot, and the offline preview.
+
+## Pending (cannot be done by automation)
+
+- Native or fluent speaker review.
+- Real-device AnkiDroid / AnkiMobile testing.
+- Human audio.
 
 ## Decisions
 
-- Repo is private. `main` received the spec directly because the repo was brand new;
-  build work goes through branch `build/v1` and a PR.
-- Audio: human recordings only. None qualifies (README section 7), so v1.0.0 has no audio.
-- Frequency input: dohliam/hawaiian-corpus (CC0). Dictionaries are reference only.
-- ʻokina is U+02BB everywhere; text is NFC; the validator rejects look-alikes.
-- IDs: model 1946503211, deck 1946503212, preset 1946503213. GUIDs from entry keys.
+- `main` received the spec directly because the repo was brand new; build work went through
+  branch `build/v1` and a PR.
+- ʻokina is U+02BB everywhere; text is NFC; look-alikes are rejected.
+- IDs: model 1946503211, deck 1946503212, preset 1946503213. GUIDs from entry keys, so later
+  corrections update notes in place.
+- Hawaiian Wikipedia is `hawwiki` (not `hawiki`, which is Hausa).
 
-## Environment notes (for a restarted agent)
+## Rebuilding
 
-- ffmpeg/ffprobe static 7.0.2 in `/tmp/haw_tools/` (not on PATH).
-- Reference dictionaries: `/tmp/haw_awesome/dictionaries` (clone of bee-san/awesome-hawaiian-language),
-  or set `HAW_REFERENCE_DIR`. Batch-check reads the plan from `HAW_PLAN_DIR`
-  (default `/tmp/haw_work/master`; copy `tools/plan/*.txt` there if missing).
+```
+uv sync
+export HAW_REFERENCE_DIR=/path/to/awesome-hawaiian-language/dictionaries   # reference checks
+export SOURCE_DATE_EPOCH=1790945021                                         # byte-identical v1.0.0
+uv run haw-deck validate && uv run haw-deck build && uv run haw-deck package-check
+uv run haw-deck check-anki && uv run haw-deck check-anki --docker
+uv run haw-deck render-check && uv run haw-deck screenshots && uv run haw-deck preview
+uv run haw-deck wordlist && uv run haw-deck report
+```
+
+ffmpeg/ffprobe must be on PATH (or set `HAW_FFMPEG` / `HAW_FFPROBE`) for the media tests.

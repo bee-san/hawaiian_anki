@@ -201,7 +201,7 @@ Words spelled identically but taught as separate entries (each card is tagged `H
 | 168 | **haʻawina** | noun (*ka haʻawina*) | lesson; homework | Ua pau kaʻu **haʻawina**. | My homework is done. | 403 |
 | 169 | **lumi** | noun (*ka lumi*) | room | Aia ʻo Keola i kona **lumi**. | Keola is in his room. | 1,035 |
 | 170 | **pākaukau** | noun (*ka pākaukau*) | table; desk | Aia ka puke ma ka **pākaukau**. | The book is on the table. | 2,676 |
-| 171 | **moena** | noun (*ka moena*) | bed; mat | Ke moe nei ka pōpoki ma ka **moena**. | The cat is sleeping on the mat. | 1,074 |
+| 171 | **moena** | noun (*ka moena*) | mat; bed | Ke moe nei ka pōpoki ma ka **moena**. | The cat is sleeping on the mat. | 1,074 |
 | 172 | **puka aniani** | noun (*ka puka aniani*) | window | E nānā aku ma ka **puka aniani**. | Look out of the window. | multi-word |
 | 173 | **kuke** | verb | cook | Ke **kuke** nei koʻu makuahine. | My mother is cooking. | 1,446 |
 | 174 | **holoi** | verb | wash | Ua **holoi** au i ke kaʻa. | I washed the car. | 854 |
@@ -582,7 +582,7 @@ Words spelled identically but taught as separate entries (each card is tagged `H
 | 544 | **pūpū** | noun (*ka pūpū*) | shell; snack; appetiser | Ua ʻai mākou i nā **pūpū** ma mua o ka ʻaina ahiahi. | We ate appetisers before dinner. | 993 |
 | 545 | **ʻopihi** | noun (*ka ʻopihi*) | limpet | Ua ʻimi lākou i ka **ʻopihi** ma nā pōhaku. | They looked for ʻopihi on the rocks. | 1,123 |
 | 546 | **meaʻai** | noun (*ka meaʻai*) | food | ʻOno ka **meaʻai** ma kēia hale ʻaina. | The food at this restaurant is delicious. | 811 |
-| 547 | **mea inu** | noun (*ka mea inu*) | drink; beverage | Makemake au i kekahi **mea inu** anu. | I want a cold drink. | multi-word |
+| 547 | **mea inu** | noun (*ka mea inu*) | drink; beverage | Makemake au i kekahi **mea inu**. | I want something to drink. | multi-word |
 | 548 | **kōpaʻa** | noun (*ke kōpaʻa*) | sugar | ʻAʻohe **kōpaʻa** i loko o kēia kope. | There is no sugar in this coffee. | 4,980 |
 | 549 | **hala kahiki** | noun (*ka hala kahiki*) | pineapple | ʻOno loa ka **hala kahiki**. | The pineapple is very tasty. | multi-word |
 | 550 | **manakō** | noun (*ka manakō*) | mango | Nui nā **manakō** ma ka lāʻau. | There are many mangoes on the tree. | 4,569 |

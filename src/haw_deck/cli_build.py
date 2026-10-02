@@ -21,11 +21,13 @@ def _cmd_build(args: argparse.Namespace) -> int:
             print(f"content validation failed ({len(result.errors)} errors); run `haw-deck validate`")
             return 1
     items = entries.load_entries()
-    results = build.build_all(items)
+    timestamp = build.build_timestamp()
+    results = build.build_all(items, timestamp=timestamp)
     summary = []
     for r in results:
         print(f"{r.path.relative_to(ROOT)}  notes={r.notes}  sha256={r.sha256}")
-        summary.append({"file": r.path.name, "notes": r.notes, "sha256": r.sha256, "media": r.media})
+        summary.append({"file": r.path.name, "notes": r.notes, "sha256": r.sha256, "media": r.media,
+                        "timestamp": timestamp})
     BUILD.mkdir(exist_ok=True)
     (BUILD / "build-summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     return 0
