@@ -1,0 +1,148 @@
+# Authoring guide: Hawaiian From Zero · 1.5K (batch writers)
+
+You are writing one or two 100-entry batches of a beginner Hawaiian Anki deck. Accuracy of the
+Hawaiian matters more than speed. Repo: /home/skerraut/herd-hachidori/i421/clones/anki-hawaiian
+(run every command from there). Do NOT edit any file except your own data/entries/NN.txt. Do NOT
+run git commands. Do NOT copy sentences from dictionaries, Tatoeba, textbooks or websites; write
+every example yourself.
+
+## 1. What to write
+
+For batch NN, the plan is /tmp/haw_work/master/NN.txt: 100 lines `key|headword|pos|gloss|forms|tags`,
+already in teaching order. Write data/entries/NN.txt with exactly those 100 entries, in the same
+order, one line each, 10 fields separated by `|`:
+
+    key | headword | pos | meaning | forms | example | translation | note | more | tags
+
+- key, headword, pos: copy exactly from the plan (pos may be `n:ke` or `n:-`; keep it).
+- meaning: the primary English meaning. Start from the plan gloss; you may polish it. Short, lower
+  case, senses separated by `; `. British spelling (colour, favourite, practise).
+- forms: copy the plan's forms (comma-separated). You may add a form only if it is correct
+  Hawaiian and you use it (for example a plural with kahakō). Usually empty.
+- example: ONE natural Hawaiian sentence, written by you, with the target wrapped in braces:
+  `Ua {pau} ka hana.` For multi-word entries brace the whole phrase: `{No ka mea} ua maʻi au.`
+  The braced text must be the headword or a declared form (capitalisation may differ at the
+  start of a sentence: `{ʻAʻohe} aʻu kālā.`). Exactly one braced target.
+- translation: natural English translation of the example, a full sentence with a capital letter
+  and final punctuation.
+- note: ONE concise usage note (aim for under ~220 characters): usage pattern, possessive class,
+  irregular article, plural form, a contrast with a similar-looking word (ʻokina/kahakō pairs),
+  or brief cultural context. Every Hawaiian word inside English must be wrapped in asterisks:
+  `*ka hale*`. If the example uses a word that is not yet introduced, gloss it here:
+  `Also here: *waho* = outside.`
+- more: optional secondary senses or related words (may be empty). Hawaiian again in `*…*`.
+- tags: copy the plan's tags (space-separated). You may add a topic tag. Keep `homograph`.
+
+No field may contain `|` or a tab. No HTML. Do not put the English meaning on the front: the
+example is shown on the front, so the example itself must not contain English.
+
+Look at data/entries/01.txt (entries 1–100, finished) for tone and format.
+
+## 2. The dependency rule (the hard part)
+
+Every word in your example, other than the braced target, must already be "known":
+an earlier entry's headword (any earlier position, including earlier lines of your own batch),
+a declared form of one, or a name from data/names.tsv (Keola, Kalani, Leilani, Kaleo, Keoni, Kawika,
+Mālia, Noelani, Kainoa, Pualani, Kekoa, Lokelani, Kealoha, Kamalei, Keahi, Nāone, Kahale;
+places Hawaiʻi, Honolulu, Hilo, Maui, Oʻahu, Kauaʻi, Molokaʻi, Lānaʻi, Waikīkī, Kona, Lahaina,
+Kailua, Mānoa, Kāneʻohe, Haleakalā, Kīlauea, Waimea, Puna, ʻAmelika, Iāpana, Kina, Pelekāne,
+Kaleponi; Pele).
+
+- Run `.venv/bin/haw-deck known NN` to print every word known at the start of your batch.
+  Entries earlier in your own batch also count, in order.
+- Matching is by exact spelling (ʻokina and kahakō count) and ignores capitalisation.
+- A multi-word entry (such as `no ka mea`) makes only the whole phrase known, not its parts.
+- Inflected forms are NOT automatically known: `wāhine` is known only because `wahine` declares it.
+- Goal: every example uses only known words. At most 5 examples per batch may use one or two
+  not-yet-introduced words, and each such word must be glossed in the note as `*word* = meaning`.
+  Prefer rewriting the sentence over using an exception.
+
+## 3. Length limits (words in the example, target included)
+
+- positions 101–500: at most 9 words
+- positions 501–1000: at most 12 words
+- positions 1001–1500: at most 14 words
+
+Short and clear beats long. The example must show the PRIMARY meaning given in the meaning field.
+
+## 4. Orthography (checked automatically)
+
+- ʻokina is U+02BB `ʻ` ONLY (copy it from the plan or 01.txt). Never `'` `‘` `’`.
+- Kahakō vowels are single precomposed characters: ā ē ī ō ū Ā Ē Ī Ō Ū.
+- Hawaiian text may contain only: a e i o u h k l m n p w ʻ, the long vowels, capitals of these,
+  spaces and . , ? ! ; : — – - … ( ) “ ”. No digits, no English words, no t/r/s/d/b/g/v/f/y.
+- Capitalise the first letter of the sentence (after an initial ʻokina: `ʻAʻole`, `ʻO`, `ʻŌlelo`),
+  and names. Nothing else capitalised inside a Hawaiian word.
+- English text: never write an apostrophe inside a Hawaiian word; Hawaiian words in English
+  fields go in `*…*` with their real ʻokina.
+
+## 5. Hawaiian grammar checklist (modern standard Hawaiian)
+
+Word order is verb first. Typical shapes:
+
+- Verb sentence: [aspect] verb [ʻia] [directional] [nei/ana] subject [object].
+  `Ua hele au i ke kula.` `Ke ʻai nei ʻo Keola i ka iʻa.` `E hele mai ana lākou.`
+  `Ke hele mai nei ʻo ia.` Directionals (mai, aku, iho, aʻe) go right after the verb (after ʻia),
+  before `nei`/`ana` and before the subject.
+- Name or common-noun subject after a verb or stative: `Hele ʻo Keola.` but `Hele ke kumu.`
+  (`ʻo` before names and before `ia` (he/she): `ʻo ia`; never before common nouns with ka/ke.)
+- Stative (describing) sentence: `Nani ka pua.` `Maikaʻi ʻo Leilani.` `Pōloli au.`
+- Classifying: `He kumu au.` `He hale nui kēia.` `He haumāna ʻo Keola.`
+- Identifying: `ʻO Keola koʻu inoa.` `ʻO ia ke kumu.`
+- Location: `Aia ʻo Keola i ka hale.` `Aia ka puke ma luna o ka pākaukau.`
+- Objects: `i` before common nouns (`ʻIke au i ka hale`), `iā` before names and pronouns
+  (`ʻIke au iā Keola`, `iā ia`, `iā ʻoe`); `iaʻu` = me.
+- Negatives: `ʻaʻole` comes first and a pronoun subject moves up next to it:
+  past `ʻAʻole au i hele.` / `ʻAʻole i hele ʻo Keola.`; future `ʻAʻole au e hele ana.`;
+  stative `ʻAʻole maikaʻi ka iʻa.` / `ʻAʻole au pōloli.`; classifying `ʻAʻole au he kumu.`
+  Avoid negative present progressive.
+- Commands: `E hele mai!` `E ʻai ʻoe.` Negative command: `Mai hele!`
+  "Let's": `E hele kāua.` / `E ʻai kākou.`
+- Passive: `Ua ʻai ʻia ka iʻa e ka pōpoki.` (`e` marks the doer).
+- Wanting / ability: `Makemake au e ʻai.` `Makemake au i ka wai.` `Hiki iaʻu ke hele.`
+  `Pono iaʻu ke hana.` (after hiki/pono + iā…, the verb takes `ke`.)
+- Articles: `ke` before words starting with k, e, a, o (`ke kumu`, `ke ala`, `ke one`),
+  `ka` before everything else, including words starting with ʻokina (`ka ʻāina`, `ka ʻīlio`).
+  Exceptions marked `n:ke` in the plan (`ke ʻano`, `ke poʻo`, `ke pā`, `ke pihi`). `nā` = plural
+  "the"; `he` = a/an; `he mau` = some (plural); `kekahi` = a certain / some.
+- Possessives (k-forms after the noun's article slot): o-class `koʻu, kou, kona, ko lākou…`;
+  a-class `kaʻu, kāu, kāna, kā lākou…`. After numbers and ʻaʻohe drop the k:
+  `ʻElua aʻu keiki.` `ʻAʻohe oʻu kaʻa.` Possession "have": `He kaʻa koʻu.` (I have a car.)
+  o-class: parents, grandparents, siblings, friends (`koʻu hoaaloha`), teacher (`koʻu kumu`),
+  family, name, body, feelings and thoughts (`koʻu manaʻo`), house, room, land, school,
+  clothes, vehicles (car, canoe, ship), water to drink (`koʻu wai`), chief, god.
+  a-class: one's children and grandchildren, spouse or sweetheart, one's students, food,
+  books, letters, papers, pens, money, tools and devices, work/job (`kaʻu hana`), pets,
+  things one makes (`kāna mele`). If unsure, rephrase to avoid the possessive.
+- Plurals: usually only the article changes (`nā hale`). A few nouns lengthen a vowel:
+  `wāhine`, `kānaka`, `mākua`, `kūpuna` (use them only if declared as forms).
+- Numbers before nouns: `ʻelua keiki` (two children), `ʻekolu lā` (three days).
+  Time: `i ka hola ʻelua` (at two o'clock).
+- `nō` (emphasis), `paha` (maybe), `hoʻi` (also/indeed) come after the word they modify.
+- Days and months are proper nouns: `i ka Pōʻakahi`, `i Iulai`, `i ka mahina ʻo Iulai`.
+
+Stay with patterns you are sure of. If you are not certain a construction is grammatical,
+use a simpler one. A short, correct, natural sentence is the goal.
+
+## 6. Notes: what is useful
+
+- nouns: possessive class when it matters (`koʻu makuahine`, o-class), unusual article,
+  plural, compound pieces (`hale kūʻai` = house + buy).
+- verbs: the object pattern (`i` + thing, `iā` + person), common combinations
+  (`hele mai`, `hoʻi i ka hale`), the `hoʻo-` causative meaning.
+- minimal pairs: `ʻehā` (four) vs `ʻeha` (hurt); `kālā` (money) vs `kala` (forgive);
+  `makaʻu` (afraid) vs `makau` (fishhook); `ʻaha` vs `aha`; `ʻānō` vs `ke ʻano`; `kaua` vs `kāua`.
+- culture: short, respectful, accurate (kapu, aloha ʻāina, kuleana, heiau, aliʻi…). No
+  speculation; when in doubt keep it general.
+- Do not repeat the meaning or translation. Do not exceed one or two sentences.
+
+## 7. Process
+
+1. `cat /tmp/haw_work/master/NN.txt` and `.venv/bin/haw-deck known NN`.
+2. Write data/entries/NN.txt (100 lines; a first comment line `# … entries X–Y` is allowed).
+3. Run `.venv/bin/haw-deck batch-check NN`. Fix every ERROR. Re-run until it prints OK.
+   EXCEPTION lines are allowed (5 or fewer) only if glossed; prefer zero.
+4. Re-read every line once more as a careful Hawaiian editor: grammar (word order, ʻo/i/iā,
+   articles, possessive class), ʻokina/kahakō placement in every word, meaning vs translation,
+   naturalness. Fix and re-run the check.
+5. Finish with one line: `BATCH NN OK exceptions=<n>` (or explain what blocked you).

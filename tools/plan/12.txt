@@ -1,0 +1,100 @@
+apana|ʻāpana|n|piece; section; district||abstract
+kiina|kiʻina|n|way; method; style||abstract
+kaina|kaʻina|n|order; sequence; procedure||abstract
+palena|palena|n|limit; boundary||abstract
+hemahema|hemahema|vs|awkward; clumsy; inexperienced||describing
+moomeheu|moʻomeheu|n|culture||culture
+io-flesh|ʻiʻo|n|flesh; meat; truly||abstract
+kaulike|kaulike|vs|fair; equal; balanced||abstract
+popilikia|pōpilikia|n|disaster; calamity||community
+makehewa|makehewa|vs|in vain; useless||abstract
+oiwi|ʻōiwi|n|native; of the land; physique||culture
+kuu-my|kuʻu|poss|my (affectionate: my dear)||pronoun possessive
+au-your-zero|āu|poss|your; of you (a-class, after numbers and ʻaʻohe)||possessive
+ou-your-zero|ou|poss|your; of you (o-class, after numbers and ʻaʻohe)||possessive
+ana-his-zero|āna|poss|his; her (a-class, after numbers and ʻaʻohe)||possessive
+ona-his-zero|ona|poss|his; her (o-class, after numbers and ʻaʻohe)||possessive
+e-strange|ʻē|vs|different; strange; foreign||describing
+kena|kēnā|dem|that (near you)||grammar
+koe|koe|v|remain; be left over; except||grammar
+hoihoi-return|hoʻihoʻi|v|give back; return (something)||verb
+ho-mai|hō mai|phrase|give (it) to me; hand it over||verb
+alo|alo|n|front; presence; face||abstract
+puni|puni|vs|surrounded; fond of (a puni = all around)||abstract
+awa|awa|n|harbour; port||place travel
+uwapo|uwapo|n|wharf; pier||place travel
+mokuahi|mokuahi|n|steamship||history travel
+kapena|kāpena|n|captain||travel
+pea|peʻa|n|sail||travel
+pae|pae|v|land; come ashore||travel
+holo-moana|holo moana|v|voyage across the ocean||travel culture
+koi-adze|koʻi|n|adze; axe||culture
+pahoehoe|pāhoehoe|n|smooth lava||nature
+aa|ʻaʻā|n|rough lava||nature
+kiei|kīʻei|v|peek; peer||verb
+haliu|hāliu|v|turn (to look); pay attention||verb
+haalulu|haʻalulu|v|tremble; shake||verb
+puliki|pūliki|v|hug; embrace||verb
+enemi|ʻenemi|n|enemy||history
+kui|kuʻi|v|punch; pound; join||verb
+uhi|uhi|v|cover; a cover||verb
+ohi|ʻohi|v|gather; collect; harvest||verb
+akoakoa|ʻākoakoa|v|gather; assemble||community
+poai|pōʻai|n|circle; to circle||abstract
+holookoa|holoʻokoʻa|vs|whole; entire||abstract
+paipai|paʻipaʻi|v|clap; applaud||verb
+hemo|hemo|vs|loose; come off; open||describing
+aila|ʻaila|n|oil; gasoline||home
+eli|ʻeli|v|dig||verb
+maa|maʻa|vs|used to; accustomed||describing
+kihi|kihi|n|corner||place
+hoomoana|hoʻomoana|v|camp; go camping||travel
+kolo|kolo|v|crawl; creep||verb
+hooki|hoʻōki|v|stop; put an end to||verb
+kuaaina|kuaʻāina|n|countryside; country person||place
+kikowaena|kikowaena|n|centre||place
+moho|moho|n|candidate||government
+makamae|makamae|vs|precious; valuable||describing
+kuloko|kūloko|vs|local; internal||community
+nane|nane|n|riddle||culture
+puolo|pūʻolo|n|bundle; package||home
+hopunaolelo|hopunaʻōlelo|n|sentence||language
+momi|momi|n|pearl||nature
+hooweliweli|hoʻoweliweli|v|threaten||language
+puulu|pūʻulu|n|group; cluster||community
+pumehana|pumehana|vs|warm; warm-hearted||feeling
+pulama|pūlama|v|cherish; care for||feeling
+kulia|kūlia|v|strive; stand up for||culture
+auhea|ʻauhea|q|where (is)?; listen!||story
+hoino|hōʻino|v|insult; damage||language
+keakea|keʻakeʻa|v|block; hinder||verb
+hooulu|hoʻoulu|v|grow; inspire||verb
+pakipika|Pākīpika|n:-|the Pacific||place
+polenekia|Polenekia|n:-|Polynesia||place
+konane|kōnane|n|kōnane (a board game)||culture
+helehelena|helehelena|n|face; features||body
+papau|pāpaʻu|vs|shallow||describing
+aneane|ʻaneʻane|adv|almost; nearly||grammar
+huila|huila|n|wheel||travel
+hamama|hāmama|vs|open||describing
+miliona|miliona|num|million||number
+onaehana|ʻōnaehana|n|system||modern
+pau-hana|pau hana|phrase|end of the workday; after work||work
+alii-nui|aliʻi nui|n|high chief; ruling chief||history
+alii-wahine|aliʻi wahine|n|chiefess; queen||history
+noa|noa|vs|free (of kapu); unrestricted||culture
+ai-kapu|ʻai kapu|n|the eating kapu (the old system of food restrictions)||history culture
+hai-moolelo|haʻi moʻolelo|v|tell stories; storyteller||culture
+kilokilo|kilokilo|n|seer; reading of omens||story
+uku-hana|uku hana|n|wages; pay||work
+kaiapuni|kaiapuni|n|environment; surroundings||nature
+kula-kaiapuni|kula kaiapuni|n|Hawaiian-immersion school||school culture
+akeakamai|akeakamai|n|philosophy; love of learning||mind
+houluulu|hōʻuluʻulu|v|summarise; collect||language
+laana|laʻana|n|example; sample||school
+hoakaka|hoʻākāka|v|explain; clarify||language
+hookolohua|hoʻokolohua|n|experiment; test||school
+ikepili|ʻikepili|n|data||modern
+pahupaikii|pahupaʻikiʻi|n|camera||modern
+wikio|wikiō|n|video||modern
+lumi-hookipa|lumi hoʻokipa|n|living room||home

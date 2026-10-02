@@ -1,0 +1,100 @@
+ko|ko|prep|of; belonging to (o-class)||grammar possessive
+ka-a-class|kā|prep|of; belonging to (a-class)||grammar possessive
+na-for|na|prep|for; by; belonging to (a-class)||grammar possessive
+nau-yours|nāu|poss|for you; yours (a-class)||possessive
+nou-yours|nou|poss|for you; yours (o-class)||possessive
+nau-mine|naʻu|poss|for me; mine (a-class)||possessive
+nou-mine|noʻu|poss|for me; mine (o-class)||possessive
+nana-his|nāna|poss|for him or her; his; hers (a-class)||possessive
+nona|nona|poss|for him or her; his; hers (o-class)||possessive
+ou-zero|oʻu|poss|my; of me (o-class, after numbers and ʻaʻohe)||possessive
+au-zero|aʻu|poss|my; of me (a-class, after numbers and ʻaʻohe)||possessive
+ina|inā|conj|if||grammar
+no-ka-mea|no ka mea|phrase|because||grammar
+a-i-ole|a i ʻole|phrase|or||grammar
+nae|naʻe|conj|but; however; yet||grammar
+pela|pēlā|adv|like that; so; that way||grammar
+penei|penei|adv|like this; as follows||grammar
+aole-loa|ʻaʻole loa|phrase|not at all; never||grammar
+oiaio|ʻoiaʻiʻo|vs|true; truth; really||describing
+hewa|hewa|vs|wrong; mistaken; mistake||describing
+pololei|pololei|vs|correct; right; straight||describing
+okoa|ʻokoʻa|vs|different; separate||describing
+e-ae|ʻē aʻe|phrase|other; else||grammar
+maamau|maʻamau|vs|usual; ordinary||describing
+pilikia|pilikia|n|trouble; problem||describing
+aohe-pilikia|ʻaʻohe pilikia|phrase|no problem; you're welcome||greeting
+kala-mai|kala mai|phrase|excuse me; sorry||greeting
+waiwai|waiwai|n|wealth; valuable; rich||money
+ilihune|ʻilihune|vs|poor||money
+akamai|akamai|vs|smart; clever||describing
+naauao|naʻauao|vs|wise; learned; educated||describing mind
+makaukau|mākaukau|vs|ready; prepared; skilled||describing
+hoao|hoʻāʻo|v|try; attempt; taste||verb
+hoomakaukau|hoʻomākaukau|v|prepare; get ready||verb
+hoomaamaa|hoʻomaʻamaʻa|v|practise; get used to||verb school
+hoopau|hoʻopau|v|finish; end; use up||verb
+hoololi|hoʻololi|v|change||verb
+hoohana|hoʻohana|v|use; employ||verb work
+hookomo|hoʻokomo|v|put in; insert||verb
+kau-put|kau|v|put; place; set (on)||verb
+waiho|waiho|v|leave; put down; set aside||verb
+hapai|hāpai|v|lift; carry||verb
+huki|huki|v|pull||verb
+hookuu|hoʻokuʻu|v|let go; release; dismiss||verb
+lilo|lilo|v|become; be gone; be lost||verb
+hoolilo|hoʻolilo|v|spend; turn into||verb money
+oi-aku|ʻoi aku|phrase|more; better; (more …) than||grammar
+piha|piha|vs|full; filled||describing
+hakahaka|hakahaka|vs|empty; vacant||describing
+maemae|maʻemaʻe|vs|clean||describing home
+hoomaemae|hoʻomaʻemaʻe|v|clean (something)||verb home
+kiaha|kīʻaha|n|cup; glass||home food
+pa-plate|pā|n:ke|plate; dish||home food
+pahi|pahi|n|knife||home
+ipu|ipu|n|container; bowl; gourd||home culture
+kulanui|kulanui|n|university; college||school
+kamepiula|kamepiula|n|computer||modern
+kelepona|kelepona|n|telephone; to phone||modern
+kiwi|kīwī|n|television; TV||modern
+lekio|lekiō|n|radio||modern
+nupepa|nūpepa|n|newspaper||modern
+leka|leka|n|letter (mail)||modern
+palapala|palapala|n|document; writing||school
+huaolelo|huaʻōlelo|n|word||language
+pelekania|Pelekānia|n:-|English (language); British||language
+unuhi|unuhi|v|translate||language
+kahu|kahu|n|caretaker; guardian; pastor||people
+makai|mākaʻi|n|police officer||people
+loio|loio|n|lawyer||people work
+hui|hui|n|club; group; to meet; to join||community
+halawai|hālāwai|n|meeting; to meet||community
+ahaaina|ʻahaʻaina|n|feast; banquet||food culture
+luau|lūʻau|n|lūʻau (feast); taro leaves||food culture
+paina|pāʻina|n|party; small meal||food
+lei|lei|n|lei; garland||culture
+kapu|kapu|vs|forbidden; sacred||culture
+mana|mana|n|spiritual power; authority||culture
+kuleana|kuleana|n|responsibility; right; privilege||culture
+nohona|nohona|n|way of life; residence||culture
+olakino|olakino|n|health||health
+laau-lapaau|lāʻau lapaʻau|n|medicine||health
+kunu|kunu|n|cough; to cough||health
+hanu|hanu|v|breathe; breath||body
+koko|koko|n|blood||body
+iwi|iwi|n|bone||body
+ili|ʻili|n|skin||body
+puuwai|puʻuwai|n|heart||body
+opu|ʻōpū|n|stomach; belly||body
+kua|kua|n|back||body
+aai|ʻāʻī|n|neck||body
+poohiwi|poʻohiwi|n|shoulder||body
+umauma|umauma|n|chest||body
+kuli|kuli|n|knee||body
+manamana-lima|manamana lima|n|finger||body
+alelo|alelo|n|tongue||body
+kanakolu|kanakolu|num|thirty||number
+kanaha|kanahā|num|forty||number
+kanalima|kanalima|num|fifty||number
+haneli|haneli|num|hundred||number
+kaukani|kaukani|num|thousand||number

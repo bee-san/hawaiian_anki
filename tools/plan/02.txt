@@ -1,0 +1,100 @@
+ole|ʻole|part|not; without; -less (after the word it negates)||grammar
+pau|pau|vs|finished; done; over||describing
+kekahi|kekahi|art|a; a certain; some; another||grammar article
+mau-plural|mau|part|(plural marker) some; several||grammar homograph
+iau|iaʻu|pron|me (as the object)||pronoun
+loaa|loaʻa|v|have; get; be found||verb
+kau-my-a|kaʻu|poss|my (a-class)||pronoun possessive
+kau-your-a|kāu|poss|your (a-class, one person)||pronoun possessive
+kana|kāna|poss|his; her; its (a-class)||pronoun possessive
+ia-passive|ʻia|part|(passive marker: is …ed, was …ed)||grammar
+eia|eia|part|here is; here are||grammar
+aohe|ʻaʻohe|part|there is no; none; (someone) has no||grammar
+poe|poʻe|n|people; group of people||people
+ano|ʻano|n:ke|kind; type; way||grammar
+like|like|vs|alike; the same||describing
+e-like-me|e like me|phrase|like; as; just as||grammar
+komo|komo|v|enter; go in; put on (clothes)||verb
+e-komo-mai|e komo mai|phrase|welcome; come in||greeting
+hoi-return|hoʻi|v|return; go back; go home||verb homograph
+hoi-also|hoʻi|part|also; too; indeed||grammar homograph
+iho|iho|dir|down; downward||grammar
+ae-up|aʻe|dir|up; next (kēia pule aʻe = next week)||grammar
+elua|ʻelua|num|two||number
+ekahi|ʻekahi|num|one (in counting)||number
+ekolu|ʻekolu|num|three||number
+eha-four|ʻehā|num|four||number
+elima|ʻelima|num|five||number
+eono|ʻeono|num|six||number
+ehiku|ʻehiku|num|seven||number
+ewalu|ʻewalu|num|eight||number
+eiwa|ʻeiwa|num|nine||number
+umi|ʻumi|num|ten||number
+hookahi|hoʻokahi|num|one; a single; only one||number
+ehia|ʻehia|q|how many||question number
+helu|helu|n|number; to count||number
+manawa|manawa|n|time||time
+hola|hola|n|hour; o'clock||time
+nehinei|nehinei|n|yesterday||time
+apopo|ʻapōpō|n|tomorrow||time
+pule|pule|n|week; prayer||time
+mahina|mahina|n|month; moon||time nature
+makahiki|makahiki|n|year||time
+holo|holo|v|run; go (by car or boat); sail||verb movement
+lele|lele|v|fly; jump||verb movement
+ku|kū|v|stand; stop||verb
+moe|moe|v|lie down; sleep||verb home
+ala-wake|ala|v|wake up; get up||verb homograph
+puka|puka|n|hole; door; opening||home
+hoomaka|hoʻomaka|v|begin; start||verb
+kali|kali|v|wait||verb
+kokua|kōkua|v|help||verb
+haawi|hāʻawi|v|give||verb
+lawe|lawe|v|take; bring; carry||verb
+kii|kiʻi|n|picture; image; statue||home
+nana|nānā|v|look; watch||verb
+manao|manaʻo|n|thought; opinion; to think||mind
+maopopo|maopopo|vs|understood; clear (maopopo iaʻu = I understand)||mind
+poina|poina|v|forget||mind
+hai|haʻi|v|tell; say||verb language
+ninau|nīnau|v|ask; question||verb language
+pane|pane|v|answer; reply||verb language
+kamailio|kamaʻilio|v|talk; chat||verb language
+heluhelu|heluhelu|v|read||verb school
+kakau|kākau|v|write||verb school
+pepa|pepa|n|paper||school
+peni|peni|n|pen||school
+papa|papa|n|class; board; level||school
+haawina|haʻawina|n|lesson; homework||school
+lumi|lumi|n|room||home
+pakaukau|pākaukau|n|table; desk||home
+moena|moena|n|bed; mat||home
+puka-aniani|puka aniani|n|window||home
+kuke|kuke|v|cook||food verb
+holoi|holoi|v|wash||home verb
+aina-meal|ʻaina|n|meal||food
+ono|ʻono|vs|delicious; tasty||food describing
+pololi|pōloli|vs|hungry||food
+makewai|makewai|vs|thirsty||food
+maona|māʻona|vs|full (after eating)||food
+kalo|kalo|n|taro||food culture
+uala|ʻuala|n|sweet potato||food
+ulu|ʻulu|n|breadfruit||food
+niu|niu|n|coconut||food
+maia|maiʻa|n|banana||food
+laiki|laiki|n|rice||food
+palaoa|palaoa|n|bread; flour||food
+moa|moa|n|chicken||food animal
+puaa|puaʻa|n|pig; pork||food animal
+pipi|pipi|n|cattle; beef||food animal
+hua|hua|n|fruit; egg; seed||food nature
+waiu|waiū|n|milk||food
+kope|kope|n|coffee||food
+apala|ʻāpala|n|apple||food
+paakai|paʻakai|n|salt||food
+ola|ola|vs|alive; healthy; life||health
+make|make|vs|dead; to die||health
+mai-sick|maʻi|vs|sick; sickness||health
+eha|ʻeha|vs|hurt; in pain; sore||health
+kino|kino|n|body||body
+poo|poʻo|n:ke|head||body

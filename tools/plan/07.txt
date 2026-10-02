@@ -1,0 +1,100 @@
+nunui|nunui|vs|huge; big (of many things)||describing
+uuku|ʻuʻuku|vs|small; tiny; few||describing
+iki|iki|vs|small; a little||describing
+kupaianaha|kupaianaha|vs|amazing; wonderful; strange||describing
+weliweli|weliweli|vs|terrible; frightening||describing
+iini|ʻiʻini|n|desire; longing; to wish||feeling
+minamina|minamina|v|regret; value; be sorry about||feeling
+hilahila|hilahila|vs|shy; embarrassed; ashamed||feeling
+haaheo|haʻaheo|vs|proud||feeling
+lealea|leʻaleʻa|vs|fun; enjoyable; pleasure||feeling
+olioli|ʻoliʻoli|vs|joyful; glad||feeling
+punahele|punahele|n|favourite||feeling
+maluhia|maluhia|n|peace; calm||feeling
+manaolana|manaʻolana|n|hope; to hope||feeling
+manaoio|manaʻoʻiʻo|n|faith; to believe||feeling
+hilinai|hilinaʻi|v|trust; rely on||feeling
+hoomaikai|hoʻomaikaʻi|v|congratulate; thank; bless; improve||feeling
+hanohano|hanohano|vs|glorious; honoured; dignified||describing
+hoohanohano|hoʻohanohano|v|honour||culture
+hoihoi|hoihoi|vs|interested; pleased||feeling
+ukiuki|ʻukiʻuki|vs|annoyed; irritated||feeling
+lili|lili|vs|jealous||feeling
+hoka|hoka|vs|disappointed; frustrated||feeling
+pihoihoi|pīhoihoi|vs|excited; startled||feeling
+puiwa|pūʻiwa|vs|surprised; startled||feeling
+mehameha|mehameha|vs|lonely; quiet and empty||feeling
+huikau|huikau|vs|confused; mixed up||mind
+kanalua|kānalua|vs|doubtful; hesitant||mind
+kuhihewa|kuhihewa|v|be mistaken; misunderstand||mind
+hoomaopopo|hoʻomaopopo|v|understand; realise||mind
+hoike|hōʻike|v|show; test; report||school
+hoikeike|hōʻikeʻike|n|exhibition; show; display||culture
+hoohiki|hoʻohiki|v|promise; swear||verb
+hoolaha|hoʻolaha|v|announce; advertise||language
+kukakuka|kūkākūkā|v|discuss; consult||language
+walaau|walaʻau|v|chat; talk casually||language
+hoopaapaa|hoʻopaʻapaʻa|v|argue; debate||language
+hoohalahala|hoʻohalahala|v|complain; criticise||language
+hoole|hōʻole|v|deny; refuse||language
+apono|ʻāpono|v|approve; accept||verb
+koho|koho|v|choose; select; vote||verb
+hoohui|hoʻohui|v|join; add; combine||verb
+kaawale|kaʻawale|vs|separate; free; available||describing
+hookaawale|hoʻokaʻawale|v|separate; set apart||verb
+hoonui|hoʻonui|v|enlarge; increase||verb
+emi|emi|vs|reduced; less; cheap||describing money
+hoemi|hoʻēmi|v|reduce; decrease||verb
+pipii|pipiʻi|vs|expensive||money
+makepono|makepono|vs|worth it; a bargain||money
+aie|ʻaiʻē|n|debt||money
+hoomana|hoʻomana|n|religion; worship||culture
+akua|akua|n|god; God||culture
+aumakua|ʻaumakua|n|family guardian spirit|ʻaumākua|culture
+uhane|ʻuhane|n|spirit; soul||culture
+heiau|heiau|n|temple; place of worship||culture
+kahuna|kahuna|n|priest; expert|kāhuna|culture
+alii|aliʻi|n|chief; royalty||culture history
+hoola|hoʻōla|v|save; heal; cure||verb health
+hoonaauao|hoʻonaʻauao|n|education; to educate||school
+hoonani|hoʻonani|v|decorate; beautify||verb
+hoopiha|hoʻopiha|v|fill||verb
+hoonoho|hoʻonoho|v|seat; settle; arrange||verb
+hookipa|hoʻokipa|v|welcome; host; hospitality||culture
+hoolauna|hoʻolauna|v|introduce (people)||language
+hooponopono|hoʻoponopono|v|correct; fix; resolve (a conflict)||culture
+hoomau|hoʻomau|v|continue; keep on||verb
+hoopuka|hoʻopuka|v|issue; utter; publish||language
+hoouka|hoʻouka|v|load; attack||verb
+hoopai|hoʻopaʻi|v|punish||verb
+pakele|pakele|v|escape||verb
+hoopakele|hoʻopakele|v|rescue; save||verb
+hoohalike|hoʻohālike|v|compare; imitate||verb
+huli|huli|v|turn; turn over; search||verb
+hoohuli|hoʻohuli|v|turn over; convert; change (someone's mind)||verb
+hoomoe|hoʻomoe|v|put to bed; lay down||verb
+hoala|hoʻāla|v|wake (someone) up||verb
+hoopilikia|hoʻopilikia|v|bother; cause trouble||verb
+hoopoina|hoʻopoina|v|neglect; forget (on purpose)||verb
+hoomanawanui|hoʻomanawanui|v|be patient; endure||feeling
+ahonui|ahonui|vs|patient; patience||feeling
+kipaku|kīpaku|v|drive out; expel||verb
+hopu|hopu|v|catch; seize; arrest||verb
+apo|ʻapo|v|catch; embrace||verb
+hoolei|hoʻolei|v|throw; toss; put (a lei) on someone||verb
+kiola|kiola|v|throw away; discard||verb
+oki|ʻoki|v|cut||verb
+kalai|kālai|v|carve||culture
+kukulu|kūkulu|v|build; set up||verb
+wawahi|wāwahi|v|break apart; tear down||verb
+haki|haki|vs|broken (of sticks, bones)||describing
+naha|nahā|vs|cracked; broken (of dishes, glass)||describing
+poho|pohō|vs|lost (money); a loss||money
+nalowale|nalowale|vs|lost; missing||describing
+huna|hūnā|v|hide; conceal||verb
+pee|peʻe|v|hide oneself||verb
+kahe|kahe|v|flow||nature
+ninini|ninini|v|pour||verb
+lu|lū|v|scatter; shake||verb
+pai|paʻi|v|slap; print; publish||verb
+kaomi|kaomi|v|press; push down||verb

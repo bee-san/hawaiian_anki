@@ -1,0 +1,100 @@
+oiai|ʻoiai|conj|while; although||grammar
+no-laila|no laila|phrase|therefore; so||grammar
+eia-nae|eia naʻe|phrase|however; nevertheless||grammar
+i-mea-e|i mea e|phrase|in order to; so that||grammar
+ma-muli-o|ma muli o|phrase|because of; as a result of||grammar
+a-hiki-i|a hiki i|phrase|until; up to||grammar
+oia-hoi|ʻo ia hoʻi|phrase|that is; namely||grammar
+oia-no|ʻo ia nō|phrase|that's right; exactly; same as usual||grammar
+aole-nae|ʻaʻole naʻe|phrase|not yet||grammar
+auanei|auaneʻi|adv|soon; by and by; perhaps||time
+ano-now|ʻānō|adv|now; right now||time
+hapa|hapa|n|part; portion; mixed (ancestry)||number people
+a-pau|a pau|phrase|all; every (after a noun)||grammar
+pakahi|pākahi|adv|one each; one at a time||number
+kela-me-keia|kēlā me kēia|phrase|each; every||grammar
+wale|wale|adv|only; just; for no reason||grammar
+wale-no|wale nō|phrase|only; just||grammar
+pu|pū|adv|together; also||grammar
+ponoi|ponoʻī|adv|own; self; (the) very||grammar
+kekahi-i-kekahi|kekahi i kekahi|phrase|each other; one another||grammar
+me-he-mea-la|me he mea lā|phrase|as if; as though||grammar
+ma-kahi-o|ma kahi o|phrase|instead of||grammar
+oi-loa|ʻoi loa|phrase|most; best; the …est||grammar
+nele|nele|vs|lacking; without; needy||describing
+lawa|lawa|vs|enough; sufficient||describing
+kakaikahi|kākaʻikahi|vs|rare; few||describing
+pinepine|pinepine|adv|often||time
+hopena|hopena|n|result; end; outcome||abstract
+kumuhana|kumuhana|n|topic; subject||school abstract
+wehewehe|wehewehe|v|explain||language
+haiolelo|haʻiʻōlelo|n|speech; to give a speech||language
+moolelo|moʻolelo|n|story; history; tale||language culture
+noeau|noʻeau|vs|skilful; wise; clever||describing
+olelo-noeau|ʻōlelo noʻeau|n|proverb; wise saying||language culture
+oli|oli|n|chant; to chant||culture
+pahu|pahu|n|box; drum||home culture
+ukulele|ʻukulele|n|ukulele||culture
+hookani|hoʻokani|v|play (music); sound||culture verb
+halau|hālau|n|hula school; long house||culture
+imu|imu|n|underground oven||food culture
+kalua|kālua|v|bake in an underground oven||food culture
+laulau|laulau|n|laulau (food wrapped in leaves)||food culture
+poke|poke|n|poke (cubed raw fish); to cut in pieces||food
+pupu|pūpū|n|shell; snack; appetiser||food
+opihi|ʻopihi|n|limpet||food
+meaai|meaʻai|n|food||food
+mea-inu|mea inu|n|drink; beverage||food
+kopaa|kōpaʻa|n|sugar||food
+hala-kahiki|hala kahiki|n|pineapple||food
+manako|manakō|n|mango||food
+mikana|mīkana|n|papaya||food
+kulina|kūlina|n|corn||food
+moa-cooked|moʻa|vs|cooked; done||food
+pala|pala|vs|ripe||food
+awaawa|ʻawaʻawa|vs|bitter; sour||food
+ianuali|Ianuali|n:-|January||time
+pepeluali|Pepeluali|n:-|February||time
+malaki|Malaki|n:-|March||time
+apelila|ʻApelila|n:-|April||time
+mei|Mei|n:-|May||time
+iune|Iune|n:-|June||time
+iulai|Iulai|n:-|July||time
+aukake|ʻAukake|n:-|August||time
+kepakemapa|Kepakemapa|n:-|September||time
+okakopa|ʻOkakopa|n:-|October||time
+nowemapa|Nowemapa|n:-|November||time
+kekemapa|Kēkēmapa|n:-|December||time
+kanaono|kanaono|num|sixty||number
+kanahiku|kanahiku|num|seventy||number
+kanawalu|kanawalu|num|eighty||number
+kanaiwa|kanaiwa|num|ninety||number
+la-hanau|lā hānau|n|birthday||time family
+aumoe|aumoe|n|midnight; late at night||time
+wanaao|wanaʻao|n|dawn||time
+pouli|pouli|vs|dark; darkness||time nature
+malamalama|mālamalama|vs|light; bright; enlightened||nature
+kukui|kukui|n|lamp; light; candlenut tree||home nature
+uila|uila|n|electricity; lightning||modern nature
+hekili|hekili|n|thunder||weather
+olai|ōlaʻi|n|earthquake||nature
+kuahiwi|kuahiwi|n|mountain; mountain range||nature
+nahele|nahele|n|forest; wilderness||nature
+muliwai|muliwai|n|river mouth; estuary||nature
+punawai|pūnāwai|n|spring (of water)||nature
+wailele|wailele|n|waterfall||nature
+loi|loʻi|n|irrigated taro patch||nature culture
+auwai|ʻauwai|n|ditch; irrigation channel||nature
+ahupuaa|ahupuaʻa|n|land division from the uplands to the sea||culture place
+lae|lae|n|forehead; cape (point of land)||body nature
+maloo|maloʻo|vs|dry||describing
+pulu|pulu|vs|wet; soaked||describing
+hohonu|hohonu|vs|deep||describing
+aue|auē|interj|oh no!; oh dear!; alas||feeling
+laula|laulā|vs|wide; broad||describing
+haiki|hāiki|vs|narrow||describing
+poepoe|poepoe|vs|round||describing
+pahee|paheʻe|vs|slippery||describing
+oolea|ʻoʻoleʻa|vs|hard; stiff||describing
+palupalu|palupalu|vs|soft; weak||describing
+mama-light|māmā|vs|light (in weight); fast||describing

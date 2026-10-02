@@ -1,0 +1,100 @@
+akula|akula|dir|(away, there: storytelling form of aku)||grammar story
+maila|maila|dir|(toward here: storytelling form of mai)||grammar story
+ihola|ihola|dir|(down; then: storytelling form of iho)||grammar story
+aela|aʻela|dir|(up; then: storytelling form of aʻe)||grammar story
+i-say|ʻī|v|say (in storytelling: ʻī akula)||language story
+aia-hoi|aia hoʻi|phrase|behold; and there (it) was||story
+i-kekahi-la|i kekahi lā|phrase|one day||story
+ma-hope-iho|ma hope iho|phrase|afterwards; shortly after||story
+eia-kekahi|eia kekahi|phrase|furthermore; also||story
+wahi-a|wahi a|phrase|according to; said||story
+nui-wale|nui wale|phrase|very many; a great deal||grammar
+kaao|kaʻao|n|legend; tale||story
+kupua|kupua|n|demigod; shape-shifter||story culture
+menehune|menehune|n|menehune (legendary little people)||story culture
+puuhonua|puʻuhonua|n|place of refuge||culture history
+kupapau|kupapaʻu|n|corpse||story
+ilina|ilina|n|grave; cemetery||culture
+hoolewa|hoʻolewa|n|funeral||culture
+wanana|wānana|n|prophecy; to prophesy||story
+ouli|ʻōuli|n|omen; sign||story
+hoowalewale|hoʻowalewale|v|tempt; lure||story
+kipi|kipi|n|rebel; rebellion||history
+kaua-war|kaua|n|war; battle||history
+koa|koa|n|warrior; soldier; brave||history
+puali|pūʻali|n|army; troop||history
+pukaua|pūkaua|n|general (military leader)||history
+ihe|ihe|n|spear||history
+poka|pōkā|n|bullet; cannonball||history
+pahikaua|pahikaua|n|sword||history
+hakaka|hakakā|v|fight; quarrel||history
+paio|paio|v|struggle; battle||history
+hoouka-kaua|hoʻouka kaua|n|battle||history
+pepehi|pepehi|v|beat; kill||history
+luku|luku|v|destroy; slaughter||history
+nai|naʻi|v|conquer||history
+mahuka|mahuka|v|run away; flee||history
+paahao|paʻahao|n|prisoner||history
+hookolokolo|hoʻokolokolo|n|trial; court; to try (in court)||government
+luna-kanawai|luna kānāwai|n|judge||government
+hihia|hihia|n|court case; problem||government
+hoopii|hoʻopiʻi|v|sue; accuse; complain||government
+lawehala|lawehala|n|offender; criminal||government
+aihue|ʻaihue|v|steal; thief||community
+powa|pōā|n|robber; robbery||community
+hoopio|hoʻopio|v|capture; defeat||history
+kuikahi|kuʻikahi|n|treaty||history
+kuhina|kuhina|n|minister (of government)||government
+kuhina-nui|kuhina nui|n|premier; regent||history
+moi|mōʻī|n|king; monarch||history
+moiwahine|mōʻīwahine|n|queen||history
+aupuni-moi|aupuni mōʻī|n|kingdom; monarchy||history
+noho-alii|noho aliʻi|n|throne; reign||history
+kalaunu|kalaunu|n|crown||history
+hale-alii|hale aliʻi|n|palace||history
+luakini|luakini|n|temple (of state); church||history culture
+konohiki|konohiki|n|land manager for a chief||history
+makaainana|makaʻāinana|n|commoner; citizen||history
+ea|ea|n|sovereignty; independence; life; breath||history
+hookahuli|hoʻokahuli|v|overthrow; overturn||history
+palapala-hoopii|palapala hoʻopiʻi|n|petition||history
+hoohui-aina|hoʻohui ʻāina|n|annexation||history
+panalaau|panalāʻau|n|colony; territory||history
+kumukanawai|kumukānāwai|n|constitution||government
+lunamakaainana|lunamakaʻāinana|n|representative (in a legislature)||government
+kenekoa|kenekoa|n|senator||government
+elele|ʻelele|n|messenger; delegate||government
+kanikela|kanikela|n|consul||government
+ilamuku|ilāmuku|n|marshal; sheriff||government
+haunaele|haunaele|n|riot; uproar||history
+holomua|holomua|v|progress; go forward||community
+i-mua|i mua|phrase|forward!; onward||culture
+onipaa|ʻonipaʻa|vs|steadfast; firm||history culture
+kupaa|kūpaʻa|vs|loyal; steadfast||history
+mikanele|mikanele|n|missionary||history
+mahiko|mahiko|n|sugar plantation||history
+ko-sugar|kō|n|sugar cane||nature history
+hoaaina|hoaʻāina|n|tenant||history
+hookele-waiwai|hoʻokele waiwai|n|economy||government
+kalaiaina|kālaiʻāina|n|politics||government
+hooholo|hoʻoholo|v|decide; pass (a law)||government
+hooko|hoʻokō|v|carry out; fulfil||government
+luna-hooponopono|luna hoʻoponopono|n|editor||news
+nuhou|nūhou|n|news||news
+lono|lono|n|news; rumour; report||news
+kolamu|kolamu|n|column (in a newspaper)||news
+hale-pai|hale paʻi|n|printing house; press||news
+mokuna|mokuna|n|chapter||news language
+pauku|paukū|n|verse; section; paragraph||language
+lalani|lālani|n|line; row||language
+kikokikona|kikokikona|n|text||language modern
+olelo-hooholo|ʻōlelo hoʻoholo|n|resolution; decision||government
+olelo-hoolaha|ʻōlelo hoʻolaha|n|advertisement; notice||news
+ninauele|nīnauele|n|interview; to interview||news
+hoopaanaau|hoʻopaʻanaʻau|v|memorise||school
+noii|noiʻi|v|research; investigate||school
+loea|loea|n|expert||work
+hooia|hōʻoia|v|confirm; verify||language
+hooiaio|hōʻoiaʻiʻo|v|prove; confirm as true||language
+hoahewa|hoʻāhewa|v|condemn; blame||language
+mohai|mōhai|n|offering; sacrifice||culture
