@@ -1,0 +1,100 @@
+aloha|aloha|interj|hello; goodbye; love||greeting culture
+mahalo|mahalo|interj|thank you; thanks||greeting
+e-vocative|e|part|(said before a name when you speak to someone)||grammar homograph
+ae|ʻae|interj|yes||greeting
+aole|ʻaʻole|interj|no; not||greeting grammar
+o-subject|ʻo|part|(marks a name or a subject; not translated)||grammar
+au|au|pron|I; me|wau|pronoun
+oe|ʻoe|pron|you (one person)||pronoun
+wai-who|wai|q|who||question homograph
+inoa|inoa|n|name||people
+kou-your|kou|poss|your (one person; o-class)||pronoun possessive
+kou-my|koʻu|poss|my (o-class)||pronoun possessive
+ia|ia|pron|he; she; it||pronoun
+kona|kona|poss|his; her; its (o-class)||pronoun possessive
+he|he|art|a; an||grammar article
+kumu|kumu|n|teacher||people school
+haumana|haumāna|n|student||people school
+pehea|pehea|q|how||question greeting
+maikai|maikaʻi|vs|good; well; fine||describing
+no-indeed|nō|part|indeed; really (adds emphasis)||grammar
+a-and|a|conj|and (then)||grammar
+keia|kēia|dem|this||grammar
+kela|kēlā|dem|that (over there)||grammar
+aha|aha|q|what||question
+hale|hale|n|house; building||home
+puke|puke|n|book||school home
+ka|ka|art|the||grammar article
+ke|ke|art|the (before k, e, a, o)||grammar article
+nui|nui|vs|big; large; much||describing
+liilii|liʻiliʻi|vs|small; little||describing
+nani|nani|vs|beautiful; pretty||describing
+loa|loa|adv|very||describing
+hele|hele|v|go; come; walk||verb movement
+i|i|prep|to; at; in||grammar
+kula|kula|n|school||school
+ua|ua|part|(marks a completed action or new state: did, has)||grammar homograph
+ke-nei|ke … nei|gram|is …ing (happening now)||grammar
+e-ana|e … ana|gram|will …; is going to …||grammar
+ai|ʻai|v|eat; food||food verb
+inu|inu|v|drink||food verb
+wai-water|wai|n|water||food nature homograph
+makemake|makemake|v|want; like||verb
+poi|poi|n|poi (pounded taro)||food culture
+ia-fish|iʻa|n|fish||food animal
+mea|mea|n|thing; person (who)||grammar
+hana|hana|v|work; do; make||verb work
+noho|noho|v|live; sit; stay||verb home
+ma|ma|prep|at; in; on (a place)||grammar
+hea|hea|q|where||question
+aia|aia|part|there is; is (in a place)||grammar
+anei|ʻaneʻi|loc|here||place
+laila|laila|loc|there (that place)||place
+me|me|prep|with||grammar
+e-imperative|e|part|(before a verb: do …!; let's …)||grammar homograph
+mai-toward|mai|dir|here; toward me||grammar homograph
+aku|aku|dir|away (from me)||grammar
+la-day|lā|n|day; sun||time nature
+kakahiaka|kakahiaka|n|morning||time greeting
+ahiahi|ahiahi|n|evening||time greeting
+po|pō|n|night||time
+hou|hou|adv|again; new||time describing
+a-hui-hou|a hui hou|phrase|see you; until we meet again||greeting
+ohana|ʻohana|n|family||family culture
+makuahine|makuahine|n|mother||family
+makuakane|makuakāne|n|father||family
+keiki|keiki|n|child; children||family people
+kaikamahine|kaikamahine|n|girl; daughter|kaikamāhine|family people
+keikikane|keikikāne|n|boy; son||family people
+wahine|wahine|n|woman; wife|wāhine|people family
+kane|kāne|n|man; husband||people family
+kanaka|kanaka|n|person; human being|kānaka|people
+hoaaloha|hoaaloha|n|friend||people
+na-plural|nā|art|the (more than one)||grammar article
+lakou|lākou|pron|they (three or more)||pronoun
+makou|mākou|pron|we (not including you)||pronoun
+kakou|kākou|pron|we (all of us, including you)||pronoun
+oukou|ʻoukou|pron|you (three or more)||pronoun
+laua|lāua|pron|they (two)||pronoun
+kaua|kāua|pron|we two (you and I)||pronoun
+maua|māua|pron|we two (not you)||pronoun
+olua|ʻolua|pron|you two||pronoun
+ike|ʻike|v|see; know||verb
+ia-object|iā|prep|(marks a person or pronoun as object); to||grammar
+lohe|lohe|v|hear; listen||verb
+olelo|ʻōlelo|v|speak; say; language||language verb
+hawaii|Hawaiʻi|n:-|Hawaiian; Hawaiʻi||language place
+ao-learn|aʻo|v|learn; teach||school verb
+aina|ʻāina|n|land||nature culture
+pua|pua|n|flower||nature
+hiki|hiki|v|can; be able||verb
+pono|pono|vs|right; proper; good||describing culture
+paha|paha|part|maybe; perhaps; probably||grammar
+no-from|no|prep|from; for; about||grammar
+o-of|o|prep|of||grammar
+a-me|a me|conj|and (between nouns)||grammar
+aka-but|akā|conj|but||grammar
+kaa|kaʻa|n|car||travel
+ilio|ʻīlio|n|dog||animal
+popoki|pōpoki|n|cat||animal
+mai-dont|mai|part|don't||grammar homograph

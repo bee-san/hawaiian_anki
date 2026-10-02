@@ -40,7 +40,7 @@ laha | laha | v | spread; extend |  | Ua {laha} ka nūhou ma ke kūlanakauhale h
 paku | pākū | n | curtain |  | Ua pani ʻo ia i ka {pākū} i ka pō. | She closed the curtain at night. | Also a screen or partition. *wehe* = open, *pani* = close. |  | home
 kiu | kiu | n | spy; to spy |  | Ua hoʻouna ke aliʻi i kekahi {kiu} e nānā i ka ʻenemi. | The chief sent a spy to watch the enemy. | Also a verb: to spy, watch secretly. Article *ke*. |  | history
 moni | moni | v | swallow |  | Ua {moni} ka manu i ka iʻa liʻiliʻi. | The bird swallowed the small fish. | Object with *i*. Different from *momona* (fat, sweet). |  | body
-kookoo | koʻokoʻo | n | cane; walking stick; staff |  | Hele wāwae ke ʻelemakule me ke {koʻokoʻo}. | The old man walks with a cane. | Article *ke*. Also a support; figuratively, a person one leans on. |  | home
+kookoo | koʻokoʻo | n | cane; walking stick; staff |  | Hele wāwae ka ʻelemakule me ke {koʻokoʻo}. | The old man walks with a cane. | Article *ke*. Also a support; figuratively, a person one leans on. |  | home
 lahilahi | lahilahi | vs | thin (of material); fine |  | {Lahilahi} kēia pepa, no laila e akahele. | This paper is thin, so be careful. | Of flat things: paper, cloth, skin. For a thin person use *wīwī*. |  | describing
 mae | mae | v | wilt; fade |  | Ua {mae} nā pua i ka lā wela. | The flowers wilted in the hot sun. | Also of colours fading. Different from *maʻemaʻe* (clean). |  | nature
 halulu | halulu | v | roar; rumble |  | {Halulu} ka hekili ma luna o ka mauna. | The thunder rumbles above the mountain. | Also the roar of surf or of an engine. |  | nature
@@ -61,7 +61,7 @@ nakinaki | nakinaki | v | tie; bind |  | E {nakinaki} i ke kaula ma ka waʻa. | 
 paipu | paipu | n | pipe; tap; hose |  | Kulu ka wai mai ka {paipu} kahiko. | Water drips from the old pipe. | From English "pipe". Also a smoking pipe. *paipu wai* = water pipe, hose. |  | home
 hoopololei | hoʻopololei | v | correct; straighten |  | Ua {hoʻopololei} ke kumu i nā hewa ma kaʻu pepa. | The teacher corrected the mistakes on my paper. | Causative of *pololei* (correct, straight). |  | language
 meheu | meheu | n | track; trail; footprints |  | Ua hahai nā mākaʻi i ka {meheu} o ka ʻaihue. | The police followed the thief's tracks. | Also a trace or a faint path. Compare *ala* (path, road). |  | nature
-kipuka | kīpuka | n | kīpuka (patch of forest surrounded by lava) |  | Ulu nā lāʻau kahiko ma ka {kīpuka} i waena o ka pāhoehoe. | Old trees grow in the kīpuka in the middle of the lava. | Literally an opening or a change of form; also a clearing or a calm patch of sea. The ecological sense is now used in English. |  | nature
+kipuka | kīpuka | n | kīpuka (patch of forest surrounded by lava) |  | Ulu nā lāʻau kahiko ma ke {kīpuka} i waena o ka pāhoehoe. | Old trees grow in the kīpuka in the middle of the lava. | Literally an opening or a change of form; also a clearing or a calm patch of sea. The ecological sense is now used in English. |  | nature
 heleuma | heleuma | n | anchor |  | Ua hoʻokuʻu lākou i ka {heleuma} i loko o ke kai. | They dropped the anchor into the sea. | Traditional anchors were stones tied to a rope. |  | travel
 pakuhi | pakuhi | n | chart; graph |  | Hōʻike kēia {pakuhi} i ka piʻi ʻana o ke kumukūʻai. | This chart shows the rise in price. | A modern term. Compare *palapala ʻāina* (map). |  | school
 pipili | pipili | vs | sticky |  | {Pipili} koʻu mau lima i ka meli. | My hands are sticky with honey. | Reduplication of *pili* (to cling). Also of people who stick close together. |  | describing
@@ -79,7 +79,7 @@ hamo | hamo | v | rub on; smear; apply (lotion) |  | E {hamo} i ka lāʻau ma ko
 hukilau | hukilau | n | hukilau (fishing with a seine net) |  | Hui ka ʻohana holoʻokoʻa ma kahakai no ka {hukilau}. | The whole family gathers at the beach for the hukilau. | *huki* (pull) + *lau* (leaves): leaves tied to the net ropes drive fish in while everyone pulls. A community event. |  | culture
 neoneo | neoneo | vs | deserted; desolate |  | {Neoneo} ke kauhale ma hope o ka haʻalele ʻana o nā kānaka. | The village was deserted after the people left. | Also bare, empty, silent. Compare *mehameha* (lonely). |  | describing
 alaea | ʻalaea | n | red earth (used in salt and medicine) |  | Hoʻohui ʻia ka {ʻalaea} me ka paʻakai. | Red earth is mixed with the salt. | Water-soluble red ochre. It colours *paʻakai ʻalaea* and is used in medicine, ceremony and dye. |  | culture
-ohule | ʻōhule | vs | bald |  | {ʻŌhule} ke poʻo o ke ʻelemakule. | The old man's head is bald. | A describing word: *poʻo ʻōhule* = bald head. |  | body
+ohule | ʻōhule | vs | bald |  | {ʻŌhule} ke poʻo o ka ʻelemakule. | The old man's head is bald. | A describing word: *poʻo ʻōhule* = bald head. |  | body
 hoomama | hoʻomāmā | v | lighten; ease; relieve |  | Ua {hoʻomāmā} ka lāʻau i kona ʻeha. | The medicine eased her pain. | Causative of *māmā* (light in weight, quick). Also to lighten a load. |  | verb
 maunu | māunu | n | bait |  | Hoʻohana nā lawaiʻa i ka ʻōpae i {māunu}. | The fishermen use shrimp as bait. | Also a verb: to bait a hook. Compare *makau* (fishhook). |  | work
 wehi | wehi | n | adornment; decoration |  | Nani nā {wehi} o ka hale no ka lā nui. | The decorations of the house for the holiday are beautiful. | *hoʻowehiwehi* = to decorate. A lei is a *wehi* for a person. |  | culture
