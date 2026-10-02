@@ -46,7 +46,7 @@ poke | poke | n | poke (cubed raw fish); to cut in pieces |  | Ua kūʻai au i k
 pupu | pūpū | n | shell; snack; appetiser |  | Ua ʻai mākou i nā {pūpū} ma mua o ka ʻaina ahiahi. | We ate appetisers before dinner. | First meaning a sea shell; now also small snacks served before a meal. *ʻaina ahiahi* = evening meal. |  | food
 opihi | ʻopihi | n | limpet |  | Ua ʻimi lākou i ka {ʻopihi} ma nā pōhaku. | They looked for ʻopihi on the rocks. | A prized shellfish picked from wave-washed rocks; gathering it is dangerous work. |  | food
 meaai | meaʻai | n | food |  | ʻOno ka {meaʻai} ma kēia hale ʻaina. | The food at this restaurant is delicious. | *mea* (thing) + *ʻai* (eat). The general word for food; *ʻai* alone often means poi or starch. |  | food
-mea-inu | mea inu | n | drink; beverage |  | Makemake au i kekahi {mea inu} anu. | I want a cold drink. | *mea* (thing) + *inu* (drink). Same pattern as *meaʻai*. |  | food
+mea-inu | mea inu | n | drink; beverage |  | Makemake au i kekahi {mea inu}. | I want something to drink. | *mea* (thing) + *inu* (drink). Same pattern as *meaʻai*. |  | food
 kopaa | kōpaʻa | n | sugar |  | ʻAʻohe {kōpaʻa} i loko o kēia kope. | There is no sugar in this coffee. | *kō* (sugar cane) + *paʻa* (solid). |  | food
 hala-kahiki | hala kahiki | n | pineapple |  | ʻOno loa ka {hala kahiki}. | The pineapple is very tasty. | *hala* (pandanus fruit) + *kahiki* (foreign): the fruit looked like hala to Hawaiians. |  | food
 manako | manakō | n | mango |  | Nui nā {manakō} ma ka lāʻau. | There are many mangoes on the tree. | From English "mango". The kahakō falls on the last vowel. |  | food

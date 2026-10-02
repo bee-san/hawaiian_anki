@@ -70,7 +70,7 @@ papa | papa | n | class; board; level |  | Nui ka {papa} ʻōlelo Hawaiʻi. | Th
 haawina | haʻawina | n | lesson; homework |  | Ua pau kaʻu {haʻawina}. | My homework is done. | A-class: *kaʻu haʻawina*. Related to *hāʻawi* (give): something given out to learn. |  | school
 lumi | lumi | n | room |  | Aia ʻo Keola i kona {lumi}. | Keola is in his room. | O-class: *koʻu lumi*. From English "room". *lumi moe* = bedroom, *lumi kuke* = kitchen. |  | home
 pakaukau | pākaukau | n | table; desk |  | Aia ka puke ma ka {pākaukau}. | The book is on the table. | *ma luna o ka pākaukau* = on top of the table. |  | home
-moena | moena | n | bed; mat |  | Ke moe nei ka pōpoki ma ka {moena}. | The cat is sleeping on the mat. | From *moe* (lie down). Traditionally a woven mat; today also a bed. |  | home
+moena | moena | n | mat; bed |  | Ke moe nei ka pōpoki ma ka {moena}. | The cat is sleeping on the mat. | From *moe* (lie down). Traditionally a woven mat; today also a bed. |  | home
 puka-aniani | puka aniani | n | window |  | E nānā aku ma ka {puka aniani}. | Look out of the window. | *puka* (opening) + *aniani* (glass, mirror). |  | home
 kuke | kuke | v | cook |  | Ke {kuke} nei koʻu makuahine. | My mother is cooking. | From English "cook". *kuke i ka iʻa* = cook the fish; *lumi kuke* = kitchen. |  | food verb
 holoi | holoi | v | wash |  | Ua {holoi} au i ke kaʻa. | I washed the car. | *holoi lima* = wash hands; *holoi i ka lole* = wash the clothes. |  | home verb

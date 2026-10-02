@@ -62,7 +62,7 @@ anu | anu | vs | cold |  | {Anu} au. | I am cold. | *anuanu* = chilly, cool. For
 mahana | mahana | vs | warm |  | {Mahana} ka lā. | The day is warm. | Between *anu* and *wela*. Also warmth, as a noun. |  | weather
 lani | lani | n | sky; heaven |  | Nani ka {lani} i kēia pō. | The sky is beautiful tonight. | Also royal, chiefly. In many names: *Leilani*, *Kalani*, *Noelani*. |  | nature
 ao-cloud | ao | n | cloud; daylight |  | Nui nā {ao} i ka lani. | There are many clouds in the sky. | Also light, day and world. Different from *aʻo* (learn), which has an ʻokina. |  | weather
-hoku | hōkū | n | star |  | ʻIke ʻoe i nā {hōkū}? | Do you see the stars? | Both kahakō are long. *Hōkūleʻa*, the voyaging canoe, is named after the star Arcturus. |  | nature
+hoku | hōkū | n | star |  | ʻIke ʻoe i nā {hōkū}? | Do you see the stars? | Both vowels are long: *hō-kū*. *Hōkūleʻa*, the voyaging canoe, is named after the star Arcturus. |  | nature
 kai | kai | n | sea; sea water |  | Ua hele mākou i {kai}. | We went down to the sea. | *i kai* = seaward, *i uka* = inland. Fresh water is *wai*. | Also: gravy, sauce. | nature
 moana | moana | n | ocean |  | Nui loa ka {moana}. | The ocean is very big. | The open ocean; *kai* is the sea near land. Also a name. |  | nature
 kahakai | kahakai | n | beach; seashore |  | E hele kākou i ke {kahakai}! | Let's go to the beach! | *kaha* (edge) + *kai* (sea). Starts with k: *ke kahakai*. |  | nature place
