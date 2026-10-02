@@ -1,0 +1,102 @@
+# Hawaiian From Zero · 1.5K — entries 301–400 (stage 2: places, travel, clothes, daily verbs, days)
+# key | headword | pos | meaning | forms | example | translation | note | more | tags
+wahi | wahi | n | place; area |  | He {wahi} nani kēia. | This is a beautiful place. | Also "a little, a bit of" before a noun: *he wahi ʻai* = a bit of food. *kahi* (next card) is a shortened form. |  | place
+kahi | kahi | n | place; spot |  | He {kahi} maikaʻi kēia no ka ʻaina. | This is a good spot for the meal. | A short form of *wahi*. Common in *ma kahi o* = at the place of, near, about. Also the *kahi* inside *kekahi* (a certain). |  | place
+luna | luna | loc | above; on top; up |  | Aia ka puke ma {luna} o ka pākaukau. | The book is on the table. | *ma luna o* = on top of; *i luna* = upward. As a noun, *ka luna* is a boss or supervisor. |  | place
+lalo | lalo | loc | below; under; down |  | Aia ka pōpoki ma {lalo} o ka moena. | The cat is under the bed. | *ma lalo o* = under; *i lalo* = downward. The opposite of *luna*. |  | place
+loko | loko | loc | inside |  | Aia ʻo Keola i {loko} o ka hale. | Keola is inside the house. | *i loko o* = inside of. As a noun, *loko* is a pond (*loko iʻa* = fishpond) or the inner self and feelings. |  | place
+waho | waho | loc | outside |  | Aia ka ʻīlio ma {waho}. | The dog is outside. | *ma waho o* = outside of; *i waho* = out, outward. The opposite of *loko*. |  | place
+mua | mua | loc | front; first; before |  | Aia ke kaʻa ma {mua} o ka hale. | The car is in front of the house. | *ma mua o* = in front of, before; *i mua* = forward. *ka mua* = the first. |  | place time
+hope | hope | loc | back; behind; after; last |  | Hele mai ʻo ia ma {hope} o ka ʻaina. | He came after the meal. | *ma hope o* = after, behind; *ma hope* alone = afterwards. *ka hope* = the end, the last. |  | place time
+waena | waena | loc | middle; between |  | Aia ka pākaukau ma {waena} o ka lumi. | The table is in the middle of the room. | *ma waena o* = in the middle of, between. *waenakonu* = the very centre. |  | place
+aoao | ʻaoʻao | n | side; page |  | Aia ka hale ma kēlā {ʻaoʻao} o ke kahawai. | The house is on that side of the stream. | *kēia ʻaoʻao* = this side. In a book, a page: *ʻaoʻao ʻelua* = page two. | Also: a political party. | place school
+kokoke | kokoke | vs | near; almost |  | {Kokoke} ke kula i koʻu hale. | The school is near my house. | *kokoke i* = near to. Before a verb it means almost: *kokoke e pau* = almost finished. |  | place
+mamao | mamao | vs | far |  | {Mamao} loa ke kula mai koʻu hale aku. | The school is very far from my house. | "Far from" uses *mai* … *aku*: *mamao mai Hilo aku* = far from Hilo. The opposite of *kokoke*. |  | place
+akau | ʻākau | n | right (side); north |  | Aia ka hale ma ka ʻaoʻao {ʻākau}. | The house is on the right side. | *ka lima ʻākau* = the right hand. Also north: *ma ka ʻākau o Maui* = north of Maui. The opposite of *hema*. |  | place
+hema | hema | n | left (side); south |  | E nānā i ka ʻaoʻao {hema}. | Look at the left side. | *ka lima hema* = the left hand. Also south. As a describing word: left-handed. |  | place
+hikina | hikina | n | east |  | Aia ʻo Hilo ma ka {hikina} o Hawaiʻi. | Hilo is on the east side of Hawaiʻi. | From *hiki* (to arrive): the side where the sun arrives. |  | place
+komohana | komohana | n | west |  | Aia ʻo Kona ma ke {komohana} o Hawaiʻi. | Kona is on the west side of Hawaiʻi. | From *komo* (to enter): the side where the sun goes in. Article *ke*. |  | place
+uka | uka | loc | inland; uplands |  | Noho koʻu ʻohana ma {uka}. | My family lives upcountry. | Directions in Hawaiʻi are often *ma uka* (toward the mountains) and *ma kai* (toward the sea). |  | place
+alanui | alanui | n | street; road |  | Aia ka hale ma kēia {alanui}. | The house is on this street. | From *ala* (path) + *nui* (big). Article *ke*: *ke alanui*. |  | place travel
+ala-path | ala | n | path; way |  | He {ala} kēia i ke kai. | This is a path to the sea. | Same spelling as *ala* (to wake up); context tells them apart. *ʻala* with an ʻokina means fragrant. |  | place homograph
+kaona | kaona | n | town |  | Hele au i ke {kaona} ʻapōpō. | I'm going to town tomorrow. | Borrowed from English "town". *i ke kaona* = to town, downtown. | A different word *kaona* means the hidden meaning in a song or poem. | place
+kulanakauhale | kūlanakauhale | n | city |  | He {kūlanakauhale} nui ʻo Honolulu. | Honolulu is a big city. | A long compound ending in *hale* (house). Article *ke*: *ke kūlanakauhale*. |  | place
+hale-kuai | hale kūʻai | n | store; shop |  | Hele au i ka {hale kūʻai} me koʻu makuahine. | I go to the store with my mother. | *hale* (house) + *kūʻai* (buy, sell; next card). Article *ka*, because it starts with h. |  | place
+kuai | kūʻai | v | buy; sell; trade |  | Ua {kūʻai} au i ka iʻa. | I bought the fish. | Means both buy and sell; the direction word decides: *kūʻai mai* = buy, *kūʻai aku* = sell. |  | money verb
+kala-money | kālā | n | money; dollar |  | He {kālā} kāu? | Do you have money? | Money is a-class: *kaʻu kālā* = my money. *ʻelua kālā* = two dollars. Both kahakō matter: *kala* means to forgive. |  | money
+uku | uku | v | pay; payment; wages |  | Ua {uku} au i ke kālā no ka puke. | I paid the money for the book. | *uku i* + what is paid, *no* + what it is for. As a noun, *ka uku* = the payment, fee or wages. |  | money
+kumukuai | kumukūʻai | n | price |  | He aha ke {kumukūʻai} o kēia puke? | What is the price of this book? | *kumu* (basis) + *kūʻai* (sale). *kumukūʻai kiʻekiʻe* = a high price. Article *ke*. |  | money
+makeke | mākeke | n | market |  | Kūʻai au i ka iʻa ma ka {mākeke}. | I buy fish at the market. | Borrowed from English "market". |  | place
+hale-aina | hale ʻaina | n | restaurant |  | ʻAi mākou ma ka {hale ʻaina} i ke ahiahi. | We eat at the restaurant in the evening. | *hale* (house) + *ʻaina* (meal). Not *ʻāina* (land): the kahakō makes a different word. |  | place food
+hale-mai | hale maʻi | n | hospital |  | Aia koʻu kupuna ma ka {hale maʻi}. | My grandparent is in the hospital. | *hale* (house) + *maʻi* (sick). *haukapila*, from English, is also used. |  | place health
+kauka | kauka | n | doctor |  | He {kauka} koʻu makuahine. | My mother is a doctor. | Borrowed from English "doctor". *kauka niho* = dentist. |  | people health
+keena | keʻena | n | office |  | Hana koʻu makuakāne ma ke {keʻena}. | My father works at the office. | Also a room in general. Article *ke*. |  | place work
+oihana | ʻoihana | n | job; profession; business |  | He aha kāu {ʻoihana}? | What is your job? | A-class, like *hana*: *kaʻu ʻoihana* = my job. Also a company or government department. |  | work
+limahana | limahana | n | worker; employee |  | He {limahana} maikaʻi ʻo Kekoa. | Kekoa is a good worker. | From *lima* (hand) + *hana* (work). Plural: *nā limahana*. |  | work
+mokulele | mokulele | n | airplane |  | Hele au i Maui ma ka {mokulele}. | I'm going to Maui by plane. | From *moku* (ship) + *lele* (fly): a flying ship. *ma ka mokulele* = by plane. |  | travel
+moku | moku | n | ship; boat |  | Holo ka {moku} i Honolulu. | The ship sails to Honolulu. | Also a district or island, as in *mokupuni*. As a verb: to be cut, severed. |  | travel
+waa | waʻa | n | canoe |  | Nani ka {waʻa} o koʻu kupuna. | My grandparent's canoe is beautiful. | The Hawaiian canoe, central to voyaging and fishing. *waʻa kaulua* = double-hulled canoe. O-class: *koʻu waʻa*. |  | travel culture
+kaa-ohua | kaʻa ʻōhua | n | bus |  | Hele au i ke kula ma ke {kaʻa ʻōhua}. | I go to school by bus. | *kaʻa* (car) + *ʻōhua* (passenger). Article *ke*. |  | travel
+huakai | huakaʻi | n | trip; journey |  | Pehea ka {huakaʻi} i Maui? | How was the trip to Maui? | *hele huakaʻi* = to go on a trip, travel. Also a procession. |  | travel
+makaikai | mākaʻikaʻi | v | visit; sightsee |  | {Mākaʻikaʻi} mākou i Waikīkī i kēia lā. | We're sightseeing in Waikīkī today. | *mākaʻikaʻi i* + the place visited. *ka poʻe mākaʻikaʻi* = tourists. |  | travel
+malihini | malihini | n | visitor; newcomer |  | He {malihini} au i Hilo. | I'm a newcomer in Hilo. | The opposite of *kamaʻāina* (next card). As a describing word: unfamiliar, new to a place. |  | people travel
+kamaaina | kamaʻāina | n | local person; native-born |  | He {kamaʻāina} ʻo Keola no Maui. | Keola is a local from Maui. | From *kama* (child) + *ʻāina* (land): a child of the land. Also: familiar with a place. |  | people
+hookele | hoʻokele | v | steer; drive; navigate |  | {Hoʻokele} koʻu makuakāne i ke kaʻa. | My father drives the car. | *hoʻokele i ke kaʻa* = drive a car. *hoʻokele waʻa* = canoe navigator. |  | travel
+hoea | hōʻea | v | arrive |  | Ua {hōʻea} mai ka mokulele i ka hola ʻelua. | The plane arrived at two o'clock. | Usually *hōʻea mai* (arrive here) or *hōʻea aku* (arrive there). *hiki* also means arrive. |  | travel
+haalele | haʻalele | v | leave; depart; abandon |  | Ua {haʻalele} ʻo Leilani i Hilo i nehinei. | Leilani left Hilo yesterday. | *haʻalele i* + the place or thing left. Also: to quit, give up. |  | travel
+kahua-mokulele | kahua mokulele | n | airport |  | Aia au ma ke {kahua mokulele} i Kona. | I'm at the airport in Kona. | *kahua* (ground, site) + *mokulele* (airplane). Article *ke*. |  | travel place
+hale-pule | hale pule | n | church |  | Hele mākou i ka {hale pule} i ke kakahiaka. | We go to church in the morning. | *hale* (house) + *pule* (prayer). |  | place
+hokele | hōkele | n | hotel |  | Noho mākou ma ka {hōkele} i Waikīkī. | We're staying at the hotel in Waikīkī. | Borrowed from English "hotel". |  | place travel
+kahiki | kahiki | n | foreign land; abroad |  | Ua hele ʻo ia i {kahiki}. | She went abroad. | Originally *Kahiki*, the ancestral homeland (Tahiti); now any foreign country. *mai kahiki mai* = from abroad. |  | place
+hele-wawae | hele wāwae | phrase | walk; go on foot |  | {Hele wāwae} au i ke kula i kēia lā. | I walked to school today. | *hele* (go) + *wāwae* (foot). |  | movement
+paikikala | paikikala | n | bicycle |  | Hele au i ke kula ma ka {paikikala}. | I go to school by bicycle. | Borrowed from English "bicycle". *holo paikikala* = ride a bike. |  | travel
+auau | ʻauʻau | v | bathe; take a bath; swim |  | {ʻAuʻau} nā keiki i ke kai. | The children swim in the sea. | *ʻauʻau kai* = bathe in the sea. *lumi ʻauʻau* = bathroom. |  | verb home
+aahu | ʻaʻahu | n | clothing; garment |  | Nani kou {ʻaʻahu} hou. | Your new outfit is beautiful. | Clothing is o-class: *koʻu ʻaʻahu*. A little more formal than *lole*. |  | clothes
+lole | lole | n | clothes; dress |  | Ua holoi au i koʻu {lole}. | I washed my clothes. | O-class: *koʻu lole*. Also cloth; *lole wāwae* = trousers. |  | clothes
+palule | pālule | n | shirt |  | He {pālule} ʻulaʻula kona. | He has a red shirt. | *He* + thing + possessive = someone has it. O-class, like other clothing. |  | clothes
+kamaa | kāmaʻa | n | shoe |  | Aia koʻu {kāmaʻa} ma waho. | My shoes are outside. | Often used for the pair without a plural marker. O-class: *koʻu kāmaʻa*. |  | clothes
+papale | pāpale | n | hat |  | Aia ka {pāpale} ma luna o ka pākaukau. | The hat is on the table. | From *pale* (to shield). O-class: *koʻu pāpale*. |  | clothes
+hula | hula | n | hula; to dance hula |  | {Hula} nā kaikamāhine i ke ahiahi. | The girls dance hula in the evening. | Both the dance and the verb. Hula tells a story through movement together with chant or song; *hālau hula* = hula school. |  | culture
+mele | mele | n | song; to sing |  | Nani kēia {mele} Hawaiʻi. | This Hawaiian song is beautiful. | Both noun and verb: *mele ʻo ia* = she sings. A song one composes is a-class: *kāna mele*. | Also: chant, poem. | culture
+himeni | hīmeni | n | hymn; song; to sing |  | {Hīmeni} mākou ma ka hale pule. | We sing at church. | Borrowed from English "hymn"; now often any singing. |  | culture
+paani | pāʻani | v | play; game |  | {Pāʻani} nā keiki ma waho. | The children play outside. | As a noun, *ka pāʻani* = the game. *pāʻani kinipōpō* = ball game. |  | verb
+akaaka | ʻakaʻaka | v | laugh |  | {ʻAkaʻaka} ke keiki i ka pōpoki. | The child laughs at the cat. | *ʻakaʻaka i* = laugh at. The short form *ʻaka* is also used. |  | verb feeling
+minoaka | minoʻaka | v | smile |  | {Minoʻaka} ʻo Mālia iaʻu. | Mālia smiles at me. | From *mino* (dimple) + *ʻaka* (laugh). As a noun: a smile. |  | verb feeling
+ue | uē | v | cry; weep |  | Ke {uē} nei ka pēpē. | The baby is crying. | Also spelled *uwē*. |  | verb feeling
+hiamoe | hiamoe | v | sleep; be asleep |  | Ke {hiamoe} nei ka pēpē ma ka moena. | The baby is sleeping on the bed. | *moe* is to lie down (and sleep); *hiamoe* is specifically to sleep. |  | verb
+hoomaha | hoʻomaha | v | rest; take a break; vacation |  | E {hoʻomaha} kākou i kēia manawa. | Let's take a break now. | *hoʻo-* + *maha* (relief, rest). As a noun: a break, a holiday. *hoʻomaha loa* = retire. |  | verb
+imi | ʻimi | v | look for; seek |  | Ke {ʻimi} nei au i koʻu kāmaʻa. | I'm looking for my shoes. | *ʻimi i* = look for. *ʻimi hana* = look for work. |  | verb
+hoouna | hoʻouna | v | send |  | Ua {hoʻouna} au i ka puke iā Kalani. | I sent the book to Kalani. | *hoʻouna i* + the thing, *iā* + the person. |  | verb
+wehe | wehe | v | open; remove; take off |  | E {wehe} i ka puka. | Open the door. | Also take off: *wehe i ke kāmaʻa* = take off the shoes. The opposite of *pani*. |  | verb
+pani | pani | v | close; shut |  | E {pani} i ka puka aniani. | Close the window. | The opposite of *wehe*. As a noun: a lid, cover or substitute. |  | verb
+hoopaa | hoʻopaʻa | v | study; memorise; fasten |  | {Hoʻopaʻa} au i ka haʻawina i ka pō. | I study the lesson at night. | *hoʻo-* + *paʻa* (firm; next card): to make firm. *hoʻopaʻa haʻawina* = do homework, study. |  | verb school
+paa | paʻa | vs | firm; stuck; shut; finished |  | Ua {paʻa} ka puka. | The door is shut. | A wide word: fixed, secure, learned (*paʻa ka haʻawina*), or busy (*paʻa au* = I'm tied up). |  | describing
+kahea | kāhea | v | call; call out |  | {Kāhea} ka makuahine i nā keiki. | The mother calls the children. | *kāhea iā* + a person. In hula, the *kāhea* announces the next verse. |  | verb
+hoolohe | hoʻolohe | v | listen |  | E {hoʻolohe} i ke kumu! | Listen to the teacher! | *hoʻo-* + *lohe* (hear): to make an effort to hear. *hoʻolohe i*. Also: to obey. |  | verb
+noonoo | noʻonoʻo | v | think; consider |  | E {noʻonoʻo} ʻoe i kēia mea. | Think about this. | *noʻonoʻo i* = think about. *manaʻo* is a thought or opinion; *noʻonoʻo* is the act of thinking. |  | mind
+hoomanao | hoʻomanaʻo | v | remember |  | {Hoʻomanaʻo} au i koʻu kupuna. | I remember my grandparent. | *hoʻo-* + *manaʻo* (thought): bring to mind. *hoʻomanaʻo iaʻu* = remind me. The opposite of *poina*. |  | mind
+malama | mālama | v | take care of; keep; observe |  | E {mālama} i ka ʻāina. | Take care of the land. | *mālama ʻāina*, caring for the land, is a core value. Also: keep, preserve. *Mālama pono* = take care (said at parting). |  | verb culture
+hanai | hānai | v | feed; raise (a child); foster |  | {Hānai} ʻo Leilani i nā moa. | Leilani feeds the chickens. | Also to raise a child as one's own: *keiki hānai* = a foster or adopted child, a long-standing Hawaiian practice. |  | family verb
+kanu | kanu | v | plant; bury |  | {Kanu} ʻo ia i ke kalo ma uka. | He plants taro upcountry. | Both plant and bury. *kanu kalo* = plant taro. |  | verb nature
+mahiai | mahiʻai | n | farmer; to farm |  | He {mahiʻai} koʻu makuakāne. | My father is a farmer. | From *mahi* (cultivate) + *ʻai* (food). As a verb: *mahiʻai ʻo ia* = he farms. |  | work nature
+lawaia | lawaiʻa | n | fishing; fisherman; to fish |  | Hele nā kāne i ka {lawaiʻa}. | The men go fishing. | From *lawe* (take) + *iʻa* (fish). *hele i ka lawaiʻa* = go fishing. |  | work
+ai-particle | ai | part | (points back to a time, place or reason) |  | I hea ʻoe i hele {ai}? | Where did you go? | When a place, time or reason starts the sentence, *ai* follows the verb, and past *ua* becomes *i*. Different from *ʻai* (eat). |  | grammar
+ana-nominal | ʻana | part | (turns a verb into a noun: the …ing) |  | Maikaʻi ka hele {ʻana} i ke kula. | Going to school is good. | *ka* + verb + *ʻana* = the act of …ing: *ka ʻai ʻana* = eating. Not *ana* (in *e … ana*), which has no ʻokina. |  | grammar
+inahea | ināhea | q | when (in the past) |  | {Ināhea} ʻoe i hele ai i Maui? | When did you go to Maui? | Only for past events; the verb takes *i* … *ai*. For the future use *āhea* (next card). |  | question time
+ahea | āhea | q | when (in the future) |  | {Āhea} ʻoe e hele ai i Maui? | When will you go to Maui? | Only for future events; the verb takes *e* … *ai*. The answer uses *i*: *i ka Pōʻakahi*. |  | question time
+no-ke-aha | no ke aha | phrase | why |  | {No ke aha} ʻoe i uē ai? | Why did you cry? | Literally "for what". The verb takes *i* … *ai* (past) or *e* … *ai* (future). The answer starts with *no ka mea* (because). |  | question
+awakea | awakea | n | noon; midday |  | ʻAi mākou i ke {awakea}. | We eat at noon. | *Aloha awakea* = good midday. Article *ke*. |  | time
+auinala | ʻauinalā | n | afternoon |  | Hele au i ke kai i ka {ʻauinalā}. | I go to the sea in the afternoon. | From *ʻauina* (declining) + *lā* (sun). *Aloha ʻauinalā* = good afternoon. Article *ka*. |  | time
+wa | wā | n | time; period; season |  | Nui ka iʻa i ka {wā} kahiko. | There was a lot of fish in the old days. | A period or era: *i ka wā kahiko* = in ancient times, *i kēia wā* = nowadays. *manawa* is a point or length of time. |  | time
+koke | koke | adv | quickly; soon |  | E hele {koke} mai! | Come quickly! | After the verb: *hoʻi koke* = return soon. Not the same as *kokoke* (near). |  | time
+mau-always | mau | adv | always; still; continuing |  | Ke hana {mau} nei au. | I'm still working. | After a verb or describing word: *aloha mau* = everlasting love. Same spelling as the plural marker *mau*. |  | time homograph
+lapule | Lāpule | n:- | Sunday |  | Hele mākou i ka hale pule i ka {Lāpule}. | We go to church on Sunday. | *lā* (day) + *pule* (prayer). Days take *i ka*: *i ka Lāpule* = on Sunday. Capitalised. |  | time
+poakahi | Pōʻakahi | n:- | Monday |  | Hoʻomaka ke kula i ka {Pōʻakahi}. | School starts on Monday. | *pō* (night) + *ʻakahi* (one): the weekdays count nights from Sunday. |  | time
+poalua | Pōʻalua | n:- | Tuesday |  | Hele au i ke kauka i ka {Pōʻalua}. | I go to the doctor on Tuesday. | The second night: *pō* + *ʻalua* (two). |  | time
+poakolu | Pōʻakolu | n:- | Wednesday |  | He aha kāu hana i ka {Pōʻakolu}? | What are you doing on Wednesday? | The third night: *pō* + *ʻakolu* (three). |  | time
+poaha | Pōʻahā | n:- | Thursday |  | Hoʻi mai ʻo Keola i ka {Pōʻahā}. | Keola comes back on Thursday. | The fourth night: *pō* + *ʻahā*. The kahakō on *hā* is the same as in *ʻehā* (four). |  | time
+poalima | Pōʻalima | n:- | Friday |  | Pau ka hana i ka {Pōʻalima}. | Work ends on Friday. | The fifth night. *Aloha Pōʻalima* = happy Friday. |  | time
+poaono | Pōʻaono | n:- | Saturday |  | Hele mākou i ka mākeke i ka {Pōʻaono}. | We go to the market on Saturday. | The sixth night. The Hawaiian week starts with *Lāpule*. |  | time
+minuke | minuke | n | minute |  | E kali i ʻelima {minuke}. | Wait five minutes. | Borrowed from English "minute". Numbers go in front: *ʻumi minuke* = ten minutes. *hola* = hour. |  | time
+hapalua | hapalua | n | half |  | ʻAi au i ka {hapalua} o ka maiʻa. | I eat half of the banana. | *hapa* (part) + *lua* (two). *hapalua hola* = half an hour. |  | number time
+iwakalua | iwakālua | num | twenty |  | He {iwakālua} haumāna ma ka papa. | There are twenty students in the class. | 21 to 29 add *kūmā-*: *iwakālua kūmākahi* = twenty-one. |  | number

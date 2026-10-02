@@ -1,0 +1,102 @@
+# Hawaiian From Zero · 1.5K — entries 101–200 (stage 2: everyday life)
+# key | headword | pos | meaning | forms | example | translation | note | more | tags
+ole | ʻole | part | not; without; -less (after the word it negates) |  | He mea {ʻole} kēia. | This is nothing. | Comes after the word it negates: *ʻike ʻole* = not knowing, *pau ʻole* = endless, *mea ʻole* = nothing, no matter. |  | grammar
+pau | pau | vs | finished; done; over |  | Ua {pau} ka hana. | The work is finished. | *Ua pau* = it is over. Before a noun it means all: *pau nā keiki* = all the children. | Also: used up, destroyed. | describing
+kekahi | kekahi | art | a; a certain; some; another |  | Ua hele mai {kekahi} kanaka. | A certain person came. | Takes the place of the article: *kekahi kanaka*, never *ka kekahi*. *Kekahi … kekahi* = one … the other. | Also: other, else (*kekahi mea* = something else). | grammar article
+mau-plural | mau | part | (plural marker) some; several |  | He {mau} keiki maikaʻi lākou. | They are good children. | Marks a plural after *he*, *kēia* or a possessive, where *nā* cannot go: *he mau puke* = some books, *kona mau keiki* = his children. | Another word spelled *mau* means constant, always. | grammar homograph
+iau | iaʻu | pron | me (as the object) |  | Ua ʻike ʻo Keola {iaʻu}. | Keola saw me. | *iā* + *au* joined into one word. Also "to me" and "for me": *E hāʻawi mai iaʻu* = give it to me. |  | pronoun
+loaa | loaʻa | v | have; get; be found |  | Ua {loaʻa} iaʻu ka puke. | I got the book. | The thing obtained is the subject and the person comes after *iā*: *Ua loaʻa iaʻu ka puke*, literally "the book was obtained to me". |  | verb
+kau-my-a | kaʻu | poss | my (a-class) |  | ʻO Keola {kaʻu} keiki. | Keola is my child. | The a-class "my": children, food, books, pens, work. *Koʻu* (o-class) is for parents, house, body and name. |  | pronoun possessive
+kau-your-a | kāu | poss | your (a-class, one person) |  | He aha {kāu} hana? | What is your work? | The a-class partner of *kou*. The kahakō matters: *kau* without it is a different word (to place, season). |  | pronoun possessive
+kana | kāna | poss | his; her; its (a-class) |  | Maikaʻi {kāna} puke. | Her book is good. | The a-class partner of *kona*: *kāna keiki*, *kāna hana*, *kāna puke*. |  | pronoun possessive
+ia-passive | ʻia | part | (passive marker: is …ed, was …ed) |  | Ua ʻai {ʻia} ka iʻa e ka pōpoki. | The fish was eaten by the cat. | Goes right after the verb; the doer, if named, follows *e*. Do not confuse it with *ia* (he, she, it). |  | grammar
+eia | eia | part | here is; here are |  | {Eia} kāu puke. | Here is your book. | Presents something near the speaker. *Eia au* = here I am. *Eia nō* = here it is, still. |  | grammar
+aohe | ʻaʻohe | part | there is no; none; (someone) has no |  | {ʻAʻohe} kanaka ma ka hale. | There is nobody at the house. | The noun follows directly, with no article. "Has no" uses the possessive without its *k*: *ʻAʻohe oʻu kaʻa* = I have no car, *ʻAʻohe aʻu kālā* = I have no money. |  | grammar
+poe | poʻe | n | people; group of people |  | Nui ka {poʻe} ma Honolulu. | There are many people in Honolulu. | Singular article *ka*, not *nā*. Before a noun it makes a group: *ka poʻe haumāna* = the students. |  | people
+ano | ʻano | n:ke | kind; type; way |  | He aha ke {ʻano} o kēia pua? | What kind of flower is this? | One of the few ʻokina words that take *ke*. Before a describing word it softens it: *ʻano nui* = rather big. Different from *ʻānō* (now). | Also: nature, character, manner. | grammar
+like | like | vs | alike; the same |  | Ua {like} kēia me kēlā. | This is the same as that. | *like me* = the same as. *ʻAʻole like* = different. *Like ʻole* = various, all kinds of. |  | describing
+e-like-me | e like me | phrase | like; as; just as |  | Nani ʻo Leilani {e like me} kona makuahine. | Leilani is beautiful, like her mother. | Compares with a noun or pronoun: *e like me ia* = like that. |  | grammar
+komo | komo | v | enter; go in; put on (clothes) |  | Ua {komo} ʻo Keola i ka hale. | Keola went into the house. | *komo i* + place = enter; *komo i ka lole* = put on clothes. Also to join a group. |  | verb
+e-komo-mai | e komo mai | phrase | welcome; come in |  | {E komo mai}, e Keola! | Come in, Keola! | Literally "enter toward me". Said at doors and events and printed on welcome signs. |  | greeting
+hoi-return | hoʻi | v | return; go back; go home |  | Ua {hoʻi} au i ka hale. | I went back home. | *hoʻi i ka hale* = go home, *hoʻi mai* = come back, *hoʻi aku* = go back. The other *hoʻi* (also) is a separate card. |  | verb homograph
+hoi-also | hoʻi | part | also; too; indeed |  | Hele {hoʻi} ʻo Kalani. | Kalani is going too. | Comes after the word it adds to. *Nō hoʻi* = indeed, also. Same spelling as *hoʻi* (return). |  | grammar homograph
+iho | iho | dir | down; downward |  | Ua noho {iho} ʻo ia. | He sat down. | A direction word after the verb: *noho iho* = sit down. After a pronoun it means self: *ʻo ia iho* = himself. |  | grammar
+ae-up | aʻe | dir | up; next (kēia pule aʻe = next week) |  | I kekahi lā {aʻe}, ua hele au i Kona. | The next day, I went to Kona. | A direction word: upward or sideways. After a time word it means next: *kēia pule aʻe* = next week. Different from *ʻae* (yes). |  | grammar
+elua | ʻelua | num | two |  | {ʻElua} wāhine ma ka hale. | There are two women in the house. | Numbers go before the noun and the article is dropped: *ʻelua keiki* = two children. Counting numbers start with *ʻe-*. |  | number
+ekahi | ʻekahi | num | one (in counting) |  | {ʻEkahi}, ʻelua, ʻekolu! | One, two, three! | The counting form. Before a noun, "one" is usually *hoʻokahi*. Also here: *ʻekolu* = three. |  | number
+ekolu | ʻekolu | num | three |  | Ua ʻai au i {ʻekolu} iʻa. | I ate three fish. | *ʻekolu lā* = three days. After *i* the number comes straight after: *i ʻekolu iʻa*. |  | number
+eha-four | ʻehā | num | four |  | {ʻEhā} pōpoki ma ka hale. | There are four cats at the house. | The kahakō matters: *ʻeha* without it means hurt, in pain. |  | number
+elima | ʻelima | num | five |  | Ua hele mai {ʻelima} haumāna. | Five students came. | Built on *lima* (hand, arm): the five fingers. |  | number
+eono | ʻeono | num | six |  | {ʻEono} kānaka ma ke kaʻa. | There are six people in the car. | Not to be confused with *ʻono* (delicious). |  | number
+ehiku | ʻehiku | num | seven |  | {ʻEhiku} kaʻa ma ke kula. | There are seven cars at the school. | *ʻehiku lā* = seven days, a week. |  | number
+ewalu | ʻewalu | num | eight |  | Ua hele mai {ʻewalu} kānaka. | Eight people came. | *ʻewalu lā* = eight days; *ʻewalu hola* = eight hours. |  | number
+eiwa | ʻeiwa | num | nine |  | Ua ʻike au i {ʻeiwa} pōpoki! | I saw nine cats! | The last of the *ʻe-* numbers; ten is *ʻumi*. |  | number
+umi | ʻumi | num | ten |  | Ua ʻai lākou i {ʻumi} iʻa. | They ate ten fish. | No *ʻe-* prefix. Eleven is *ʻumikūmākahi* (ten plus one). |  | number
+hookahi | hoʻokahi | num | one; a single; only one |  | {Hoʻokahi} nō kumu ma kēia kula. | There is only one teacher at this school. | Used before nouns: *hoʻokahi keiki* = one child. *ʻekahi* is for counting. |  | number
+ehia | ʻehia | q | how many |  | {ʻEhia} keiki ma ka hale? | How many children are in the house? | Followed by the noun with no article. "How many do you have" drops the *k*: *ʻEhia āu keiki?* |  | question number
+helu | helu | n | number; to count |  | E {helu} kākou! | Let's count! | *helu* + number names something: *helu ʻekahi* = number one. *helu kelepona* = telephone number. |  | number
+manawa | manawa | n | time |  | ʻAʻohe {manawa} i kēia lā. | There is no time today. | *i kēia manawa* = now; *i ka manawa hea?* = when? Also a period or occasion. |  | time
+hola | hola | n | hour; o'clock |  | {Hola} ʻehia kēia? | What time is it? | *i ka hola ʻelua* = at two o'clock. From English "hour". |  | time
+nehinei | nehinei | n | yesterday |  | Ua hele au i Hilo i {nehinei}. | I went to Hilo yesterday. | Usually with *i*: *i nehinei*. Pair it with *ʻapōpō* (tomorrow). |  | time
+apopo | ʻapōpō | n | tomorrow |  | E hele mai ana ʻo Keola {ʻapōpō}. | Keola will come tomorrow. | *i ka lā ʻapōpō* or simply *ʻapōpō*. Note both kahakō: *ʻa-pō-pō*. |  | time
+pule | pule | n | week; prayer |  | E hele ana au i kēia {pule} aʻe. | I am going next week. | Also prayer and to pray: *E pule kākou* = let us pray. The week sense comes from Sunday, the day of prayer. |  | time
+mahina | mahina | n | month; moon |  | E hoʻi ana au i kēia {mahina} aʻe. | I will return next month. | Months follow the moon, so one word covers both. *mahina piha* = full moon. |  | time nature
+makahiki | makahiki | n | year |  | Ua hele au i Iāpana i kēia {makahiki}. | I went to Japan this year. | The New Year greeting is *Hauʻoli Makahiki Hou*. Also the traditional season of rest and festival honouring Lono. |  | time
+holo | holo | v | run; go (by car or boat); sail |  | Ke {holo} nei ka ʻīlio. | The dog is running. | For people running and for vehicles moving: *holo i ke kaʻa* = ride in a car. *holoholo* = go out for a ride or stroll. |  | verb movement
+lele | lele | v | fly; jump |  | Ua {lele} ke keiki i ka wai. | The child jumped into the water. | *mokulele* = aeroplane (flying ship). | Also: to leave, depart. | verb movement
+ku | kū | v | stand; stop |  | Ke {kū} nei ʻo Keola ma laila. | Keola is standing there. | *kū i luna* = stand up; *Ua kū ke kaʻa* = the car stopped. | Also: to fit, be suitable (*kūpono*). | verb
+moe | moe | v | lie down; sleep |  | Ua {moe} ke keiki i ka pō nei. | The child slept last night. | Last night is said *i ka pō nei*. *hiamoe* = to sleep (sound asleep); *moe* also means to lie down. |  | verb home
+ala-wake | ala | v | wake up; get up |  | Ua {ala} ʻo Keola i ka hola ʻeono. | Keola woke up at six o'clock. | Often *ala aʻe* = get up. The same spelling means road, path (a separate card). |  | verb homograph
+puka | puka | n | hole; door; opening |  | Aia ʻo Keola ma ka {puka}. | Keola is at the door. | As a verb: to come out, pass through, graduate. *puka aniani* = window. |  | home
+hoomaka | hoʻomaka | v | begin; start |  | Ua {hoʻomaka} ka hana i ka hola ʻewalu. | The work began at eight o'clock. | *hoʻo-* (cause) + *maka* (eye, point). *E hoʻomaka kākou!* = let's begin. |  | verb
+kali | kali | v | wait |  | Ke {kali} nei au iā Keola. | I am waiting for Keola. | The person waited for takes *iā*: *kali iā Keola*. *E kali iki* = wait a moment. |  | verb
+kokua | kōkua | v | help |  | E {kōkua} mai iaʻu! | Help me! | The person helped takes *iā*. As a noun: help, a helper. *Mahalo no ke kōkua* = thanks for the help. |  | verb
+haawi | hāʻawi | v | give |  | Ua {hāʻawi} au i ka puke iā Keola. | I gave the book to Keola. | Pattern: *hāʻawi i* + thing + *iā* + person. *hāʻawi mai* = give to me; *hāʻawi aku* = give to someone else. |  | verb
+lawe | lawe | v | take; bring; carry |  | E {lawe} mai i ka wai! | Bring the water! | *lawe mai* = bring here, *lawe aku* = take away. |  | verb
+kii | kiʻi | n | picture; image; statue |  | He {kiʻi} o koʻu ʻohana kēia. | This is a picture of my family. | As a verb *kiʻi* means to fetch: *E kiʻi i ka wai* = go get the water. *kiʻi ʻoniʻoni* = movie. |  | home
+nana | nānā | v | look; watch |  | Ke {nānā} nei au i ke kiʻi. | I am looking at the picture. | The thing looked at takes *i*. *E nānā mai!* = look here! | Also: to care for, look after. | verb
+manao | manaʻo | n | thought; opinion; to think |  | He aha kou {manaʻo}? | What do you think? | O-class: *koʻu manaʻo*. As a verb: *Manaʻo au* … = I think … |  | mind
+maopopo | maopopo | vs | understood; clear (maopopo iaʻu = I understand) |  | {Maopopo} iaʻu, mahalo. | I understand, thank you. | The thing understood is the subject and the person follows *iā*: *Maopopo iaʻu ka ʻōlelo* = I understand the speech. *ʻAʻole maopopo iaʻu* = I don't understand. |  | mind
+poina | poina | v | forget |  | Ua {poina} iaʻu kou inoa. | I forgot your name. | Works like *maopopo*: the thing forgotten is the subject and the person follows *iā*. |  | mind
+hai | haʻi | v | tell; say |  | E {haʻi} mai i kou inoa. | Tell me your name. | Pattern: *haʻi i* + what is told + *iā* + person. *haʻiʻōlelo* = a speech. |  | verb language
+ninau | nīnau | v | ask; question |  | Ua {nīnau} ʻo Kalani iaʻu. | Kalani asked me. | The person asked takes *iā*. As a noun: *He nīnau kaʻu* = I have a question (a-class). |  | verb language
+pane | pane | v | answer; reply |  | ʻAʻole ʻo ia i {pane} mai. | She did not answer. | *pane mai* = answer (me). As a noun: an answer. |  | verb language
+kamailio | kamaʻilio | v | talk; chat |  | Ke {kamaʻilio} nei lāua. | The two of them are chatting. | *kamaʻilio me* = talk with; *kamaʻilio ma ka ʻōlelo Hawaiʻi* = talk in Hawaiian. |  | verb language
+heluhelu | heluhelu | v | read |  | Ke {heluhelu} nei au i ka puke. | I am reading the book. | *helu* (count) doubled. The thing read takes *i*. |  | verb school
+kakau | kākau | v | write |  | E {kākau} i kou inoa. | Write your name. | *mea kākau* = writer; *kākau ʻia* = written. |  | verb school
+pepa | pepa | n | paper |  | E kākau i kou inoa ma ka {pepa}. | Write your name on the paper. | From English "paper". Also a card or document. |  | school
+peni | peni | n | pen |  | Eia kāu {peni}. | Here is your pen. | A-class: *kaʻu peni*. From English "pen". *penikala* = pencil. |  | school
+papa | papa | n | class; board; level |  | Nui ka {papa} ʻōlelo Hawaiʻi. | The Hawaiian class is big. | Basic sense: a flat surface. From that: board, class, level (*papa ʻekahi* = level one). |  | school
+haawina | haʻawina | n | lesson; homework |  | Ua pau kaʻu {haʻawina}. | My homework is done. | A-class: *kaʻu haʻawina*. Related to *hāʻawi* (give): something given out to learn. |  | school
+lumi | lumi | n | room |  | Aia ʻo Keola i kona {lumi}. | Keola is in his room. | O-class: *koʻu lumi*. From English "room". *lumi moe* = bedroom, *lumi kuke* = kitchen. |  | home
+pakaukau | pākaukau | n | table; desk |  | Aia ka puke ma ka {pākaukau}. | The book is on the table. | *ma luna o ka pākaukau* = on top of the table. |  | home
+moena | moena | n | bed; mat |  | Ke moe nei ka pōpoki ma ka {moena}. | The cat is sleeping on the mat. | From *moe* (lie down). Traditionally a woven mat; today also a bed. |  | home
+puka-aniani | puka aniani | n | window |  | E nānā aku ma ka {puka aniani}. | Look out of the window. | *puka* (opening) + *aniani* (glass, mirror). |  | home
+kuke | kuke | v | cook |  | Ke {kuke} nei koʻu makuahine. | My mother is cooking. | From English "cook". *kuke i ka iʻa* = cook the fish; *lumi kuke* = kitchen. |  | food verb
+holoi | holoi | v | wash |  | Ua {holoi} au i ke kaʻa. | I washed the car. | *holoi lima* = wash hands; *holoi i ka lole* = wash the clothes. |  | home verb
+aina-meal | ʻaina | n | meal |  | Ua ʻai kākou i ka {ʻaina} kakahiaka. | We ate breakfast. | *ʻaina kakahiaka* = breakfast, *ʻaina awakea* = lunch, *ʻaina ahiahi* = dinner. The kahakō matters: *ʻāina* is land. |  | food
+ono | ʻono | vs | delicious; tasty |  | {ʻOno} ka iʻa! | The fish is delicious! | Also to crave: *ʻono au i ka poi* = I crave poi. Different from *ʻeono* (six). |  | food describing
+pololi | pōloli | vs | hungry |  | {Pōloli} au. | I am hungry. | *Ua pōloli au* = I have got hungry. *pōloli loa* = very hungry. |  | food
+makewai | makewai | vs | thirsty |  | {Makewai} ʻoe? | Are you thirsty? | *make* (die, want) + *wai* (water): dying for water. |  | food
+maona | māʻona | vs | full (after eating) |  | Ua {māʻona} au, mahalo. | I am full, thank you. | The polite way to decline more food. |  | food
+kalo | kalo | n | taro |  | He mea ʻai nui ke {kalo}. | Taro is an important food. | The plant that poi is made from. In tradition the first kalo, Hāloa, is the elder sibling of the Hawaiian people. |  | food culture
+uala | ʻuala | n | sweet potato |  | Makemake au i ka {ʻuala}. | I like sweet potato. | Starts with an ʻokina, so the article is *ka*. A traditional staple alongside *kalo* and *ʻulu*. |  | food
+ulu | ʻulu | n | breadfruit |  | Ua ʻai mākou i ka {ʻulu} i nehinei. | We ate breadfruit yesterday. | Both the fruit and the tree. Different from *ulu* (to grow), which has no ʻokina. |  | food
+niu | niu | n | coconut |  | Ua inu au i ka wai {niu}. | I drank coconut water. | *wai niu* = coconut water. Also the coconut palm. |  | food
+maia | maiʻa | n | banana |  | ʻOno kēia {maiʻa}. | This banana is delicious. | Both the fruit and the plant. The ʻokina splits the vowels: *mai-ʻa*. |  | food
+laiki | laiki | n | rice |  | Makemake ʻo Keola i ka {laiki}. | Keola likes rice. | From English "rice". |  | food
+palaoa | palaoa | n | bread; flour |  | Ua ʻai au i ka {palaoa} i ke kakahiaka. | I ate bread in the morning. | Originally the sperm whale and its ivory (*lei niho palaoa*); now bread and flour. |  | food
+moa | moa | n | chicken |  | Ua ʻai lākou i ka {moa}. | They ate chicken. | The bird and the meat. *moa kāne* = rooster, *moa wahine* = hen. |  | food animal
+puaa | puaʻa | n | pig; pork |  | Nui ka {puaʻa}. | The pig is big. | *kālua puaʻa* = pork cooked in an underground oven. |  | food animal
+pipi | pipi | n | cattle; beef |  | Ua ʻai au i ka {pipi} me ka laiki. | I ate beef with rice. | From English "beef". *pipi wahine* = cow. |  | food animal
+hua | hua | n | fruit; egg; seed |  | Ua ʻai au i ʻelua {hua} moa. | I ate two eggs. | *hua moa* = egg (chicken fruit); *huaʻai* = fruit; *huaʻōlelo* = word. | Also: result, outcome. | food nature
+waiu | waiū | n | milk |  | Ua inu ke keiki i ka {waiū}. | The child drank the milk. | *wai* (water) + *ū* (breast). *waiū pipi* = cow's milk. |  | food
+kope | kope | n | coffee |  | Makemake au i ke {kope} i ke kakahiaka. | I like coffee in the morning. | Starts with k, so *ke kope*. From English "coffee". *kope Kona* = Kona coffee. |  | food
+apala | ʻāpala | n | apple |  | Ua hāʻawi au i ka {ʻāpala} i ke kumu. | I gave the apple to the teacher. | From English "apple". The article is *ka*. |  | food
+paakai | paʻakai | n | salt |  | E lawe mai i ka {paʻakai}. | Bring the salt. | *paʻa* (solid) + *kai* (sea): solidified sea. |  | food
+ola | ola | vs | alive; healthy; life |  | Maikaʻi ke {ola} ma Hawaiʻi. | Life in Hawaiʻi is good. | As a noun it takes *ke*. In names such as *Keola*. *E ola mau* = live on. |  | health
+make | make | vs | dead; to die |  | Ua {make} ka iʻa. | The fish died. | Pronounced *ma-ke*, not like English "make". Also want, desire, as in *makemake* and *makewai*. |  | health
+mai-sick | maʻi | vs | sick; sickness |  | {Maʻi} ʻo Keola i kēia lā. | Keola is sick today. | The ʻokina separates it from *mai* (toward, don't). As a noun: *ka maʻi* = the illness or the patient. |  | health
+eha | ʻeha | vs | hurt; in pain; sore |  | Ua {ʻeha} ke keiki. | The child got hurt. | No kahakō: *ʻehā* with one means four. |  | health
+kino | kino | n | body |  | Maikaʻi koʻu {kino}. | My body is healthy. | O-class: *koʻu kino*. |  | body
+poo | poʻo | n:ke | head |  | Ua ʻeha koʻu {poʻo}. | My head hurts. | Takes *ke* although it starts with p: *ke poʻo*. | Also: leader, head of a group. | body
