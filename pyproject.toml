@@ -1,0 +1,40 @@
+[project]
+name = "haw-deck"
+version = "1.0.0"
+description = "Hawaiian From Zero 1.5K: build pipeline for a curated beginner Hawaiian Anki deck"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "genanki==0.13.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.1.1",
+    "fonttools==4.66.1",
+    "brotli==1.2.0",
+    "playwright==1.63.0",
+    "pillow==12.0.0",
+]
+# Anki's own backend, used only to test-import the built package.
+# 24.11 is the newest wheel that loads on glibc 2.34 (manylinux_2_28).
+check = [
+    "anki==24.11",
+]
+
+[project.scripts]
+haw-deck = "haw_deck.cli:main"
+
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/haw_deck"]
+
+[tool.uv]
+default-groups = ["dev", "check"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

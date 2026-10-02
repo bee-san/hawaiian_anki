@@ -1,0 +1,100 @@
+malu|malu|n|shade; shelter; protection||nature
+kauwela|kau wela|n|summer||time
+hooilo|hoʻoilo|n|winter; rainy season||time weather
+lewa|lewa|n|sky; atmosphere; to float||nature
+kukuna|kukuna|n|ray (of light)||nature
+noe|noe|n|mist||weather
+kehau|kēhau|n|dew||weather
+hau|hau|n|snow; ice; frost||weather
+uahi|uahi|n|smoke||nature
+puhi|puhi|v|blow; burn; smoke||verb
+maoli|maoli|vs|native; real; genuine||describing
+kanaka-maoli|kanaka maoli|n|Native Hawaiian (person)||people culture
+haole|haole|n|foreigner; white person||people
+mea-kakau|mea kākau|n|writer; author||people
+kakau-olelo|kākau ʻōlelo|n|secretary; clerk||people work
+makamaka|makamaka|n|close friend||people
+aikane|aikāne|n|close friend (of the same sex)||people
+ipo|ipo|n|sweetheart; lover||people
+kaikoeke|kaikoʻeke|n|brother-in-law or sister-in-law (of the same sex)||family
+hunona|hūnōna|n|son-in-law; daughter-in-law||family
+hiapo|hiapo|n|firstborn child||family
+pokii|pōkiʻi|n|younger sibling; youngest child||family
+mahoe|māhoe|n|twins||family
+kamalii|kamaliʻi|n|children||family
+anake|ʻanakē|n|aunt; auntie||family
+anakala|ʻanakala|n|uncle||family
+hoahanau|hoahānau|n|cousin; fellow church member||family
+kuku|kūkū|n|grandma; grandpa (informal)||family
+mookuauhau|moʻokūʻauhau|n|genealogy||culture family
+hanauna|hanauna|n|generation||family
+mamo|mamo|n|descendant||family
+hooilina|hoʻoilina|n|heir; inheritance; legacy||family
+niele|nīele|vs|nosy; inquisitive||describing
+kolohe|kolohe|vs|mischievous; naughty||describing
+lokomaikai|lokomaikaʻi|vs|generous; kind-hearted||describing
+hookano|hoʻokano|vs|conceited; arrogant||describing
+lapuwale|lapuwale|vs|foolish; worthless||describing
+pupule|pupule|vs|crazy||describing
+naaupo|naʻaupō|vs|ignorant||describing
+molowa|moloā|vs|lazy||describing
+eleu|ʻeleu|vs|lively; active; quick||describing
+makaala|makaʻala|vs|alert; watchful||describing
+akahele|akahele|vs|careful; cautious||describing
+ui|uʻi|vs|youthfully beautiful; handsome||describing
+nohea|nohea|vs|handsome; lovely||describing
+pupuka|pupuka|vs|ugly||describing
+hemolele|hemolele|vs|holy; perfect||culture
+lokahi|lōkahi|n|unity; harmony||culture
+akahai|akahai|vs|gentle; modest||culture
+alu|alu|v|work together; cooperate||community
+aloha-aina|aloha ʻāina|n|love of the land; patriotism||culture
+malama-aina|mālama ʻāina|n|caring for the land||culture
+kuuna|kuʻuna|n|tradition; traditional||culture
+loina|loina|n|custom; rule; principle||culture
+naau|naʻau|n|gut; seat of feelings; mind||body mind
+moeuhane|moeʻuhane|n|dream; to dream||mind
+pilina|pilina|n|relationship; connection||community
+pili|pili|v|be close; be related; stick||community
+lapaau|lapaʻau|v|treat (medically); heal||health
+hoeha|hōʻeha|v|hurt; injure||health
+piwa|piwa|n|fever||health
+luai|luaʻi|v|vomit||health
+maule|maʻule|vs|faint; dizzy||health
+makapo|makapō|vs|blind||health
+hooikaika|hoʻoikaika|v|try hard; make an effort; strengthen||verb
+luu|luʻu|v|dive||sport
+kipa|kipa|v|visit; stop by||travel
+launa|launa|v|associate with; be friendly||community
+halihali|halihali|v|carry; transport||verb
+kalele|kālele|v|lean on; rely on||verb
+hiolo|hiolo|v|collapse; fall down||verb
+haule|hāʻule|v|fall; drop||verb
+hina|hina|v|fall over||verb
+pii|piʻi|v|climb; go up; rise||verb
+naue|naue|v|move; shake||verb
+nee|neʻe|v|move along; inch along||verb
+hoonee|hoʻoneʻe|v|move (something)||verb
+hoopanee|hoʻopaneʻe|v|postpone; delay||verb
+hehi|hehi|v|step on; tread||verb
+kukuli|kukuli|v|kneel||verb
+kulou|kūlou|v|bow (the head); bend down||verb
+humu|humu|v|sew||verb
+wili|wili|v|wind; twist; mix||verb
+kaha|kaha|v|draw (a line); mark||verb
+kahakaha|kahakaha|v|draw; sketch||verb
+pena|pena|v|paint||verb
+pai-kii|paʻi kiʻi|v|take a photo||modern
+leo|leo|n|voice||language
+kani|kani|v|sound; ring||language
+hamau|hāmau|v|be quiet; hush||language
+hawanawana|hāwanawana|v|whisper||language
+hooho|hoʻōho|v|shout; exclaim||language
+hoomaewaewa|hoʻomāʻewaʻewa|v|mock; tease||language
+hoopunipuni|hoʻopunipuni|v|lie; deceive; pretend||language
+wahahee|wahaheʻe|vs|lying; false; a liar||language
+kakoo|kākoʻo|v|support; uphold||community
+kue|kūʻē|v|oppose; protest||community
+kuokoa|kūʻokoʻa|vs|independent; free||history
+paahana|paʻahana|vs|hard-working||describing
+papahana|papahana|n|programme; project; plan||work

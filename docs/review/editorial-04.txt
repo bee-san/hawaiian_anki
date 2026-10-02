@@ -1,0 +1,8 @@
+# Editorial review log, batch 04 (key | field | before | after | reason)
+kahi | example | He {kahi} maikaʻi kēia no ka ʻaina. | Noho koʻu ʻohana ma {kahi} nani ma Hilo. | kahi is a contraction of ka wahi (PE: "not preceded by ke with this meaning"), so "He kahi" stacks an article on an article-containing form; it is used after ma/i/possessives
+kahi | translation | This is a good spot for the meal. | My family lives in a beautiful spot in Hilo. | follows the new example
+kahi | note | A short form of *wahi*. Common in *ma kahi o* = at the place of, near, about. Also the *kahi* inside *kekahi* (a certain). | A contraction of *ka wahi*, so it never takes its own article: *ma kahi nani*, *ma kahi ʻē* = elsewhere. Common in *ma kahi o* = at the place of, about. Also the *kahi* inside *kekahi*. | state the article behaviour that caused the error; "a short form of wahi" invited "he kahi"
+hope | example | Hele mai ʻo ia ma {hope} o ka ʻaina. | Ua hoʻi ʻo ia ma {hope} o ka ʻaina. | unmarked verb was translated as past; add the perfective ua (hele mai + ua would exceed 9 words, so hoʻi)
+hope | translation | He came after the meal. | He went back after the meal. | follows the new example
+hele-wawae | example | {Hele wāwae} au i ke kula i kēia lā. | Ua {hele wāwae} au i ke kula i nehinei. | unmarked verb was translated as past ("walked"); add ua, and nehinei instead of kēia lā to stay within 9 words
+hele-wawae | translation | I walked to school today. | I walked to school yesterday. | follows the new example

@@ -2,7 +2,20 @@
 
 ## Project status
 
-**Specification.** This repository currently contains the implementation plan for a personal Hawaiian (ʻōlelo Hawaiʻi) Anki deck. The curriculum, card templates, build pipeline, validation, and downloadable package are the next deliverables; `PROGRESS.md` tracks them.
+**Released: v1.0.0.** The full 1,500-note deck and a 30-card pilot are attached to the [v1.0.0 release](https://github.com/bee-san/hawaiian_anki/releases/tag/v1.0.0), together with a searchable offline preview of every card.
+
+| Start here | |
+| --- | --- |
+| [`docs/START_HERE.md`](docs/START_HERE.md) | Import, the 3-a-day preset, grading, a pronunciation primer, pacing |
+| [`docs/WORDLIST.md`](docs/WORDLIST.md) | All 1,500 entries in teaching order |
+| [`docs/VALIDATION.md`](docs/VALIDATION.md) | Every automated check and its measured result, including Anki-backend imports |
+| [`docs/SPOT_CHECK.md`](docs/SPOT_CHECK.md) | The independent 50-note spot check and its fixes |
+| [`SOURCES.md`](SOURCES.md), [`licenses/`](licenses/README.md) | Sources, licences, attribution |
+| [`docs/screenshots/`](docs/screenshots/) | Cards in light and dark mode at 320 px, 390 px and desktop width |
+
+**v1.0.0 has no audio** (section 7). The curriculum text was drafted and then reviewed by AI agents working from this plan, checked by the automated validation in section 11, and spot-checked by an independent reviewer session. **No native or fluent speaker has reviewed it yet**, and it has not been tested on a real AnkiDroid or AnkiMobile device.
+
+The rest of this file is the implementation plan the deck was built from; section 14 lists the refinements made during the build.
 
 The deck is inspired by [Kaishi 1.5k](https://github.com/donkuri/kaishi) and follows the structure of the owner's Spanish From Zero plan. It is an independent Hawaiian curriculum, not an official Kaishi adaptation.
 
@@ -48,7 +61,7 @@ Research was carried out on **2 October 2026**. These findings shape the design;
 | Owner's [Hawaiian-Word-List](https://github.com/bee-san/Hawaiian-Word-List) (a scrape of Trussel's Combined Hawaiian Dictionary) | Mixed. See below. | Its `LICENSE` applies the Unlicense to the scraper, but also states that the data comes from Pukui & Elbert's *Hawaiian Dictionary* (© 1986 University of Hawaiʻi Press), *Māmaka Kaiao* (© 2003 & 2010 UH Press), *Place Names of Hawaiʻi* (© 1974 UH Press), and Andrews (1865, public domain). A scraper's licence cannot relicense the publishers' text. | **Reference only.** Used at build time to check spelling, part of speech, and `ke`-article exceptions. Neither definitions nor examples are copied, and the data is not committed to this repository. |
 | Owner's [awesome-hawaiian-language](https://github.com/bee-san/awesome-hawaiian-language) dictionaries (Pukui-Elbert 1986, Māmaka Kaiao, Andrews 1865, Parker 1922, and others) | Repository MIT; dictionary contents keep their publishers' copyrights | 28,532 rows in the deduplicated Pukui-Elbert CSV, with part-of-speech codes and notes such as "(preceded by ke)". | Same as above: verification only, never copied. Māmaka Kaiao is checked for modern words such as `kamepiula` and `kelepona`. |
 | [gbisaga/hawaiian-word-frequency](https://github.com/gbisaga/hawaiian-word-frequency) | No licence | Counts from nūpepa (Hawaiian-language newspapers), mostly before 1914, with every ʻokina and kahakō removed. | Comparison only. Not redistributed. |
-| [Hawaiian Wikipedia](https://haw.wikipedia.org/) | CC BY-SA 4.0 | 2,896 articles and about 440,000 words (site statistics). Modern orthography. | Secondary cross-check, counts only, run by a pipeline script. |
+| [Hawaiian Wikipedia](https://haw.wikipedia.org/) | CC BY-SA 4.0 | 2,896 articles and about 440,000 words (site statistics). Modern orthography. The dump used (`hawwiki-20261001`) has 3,358 article pages and 458,731 Hawaiian word tokens. Its database name is `hawwiki`; `hawiki` is Hausa. | Secondary cross-check, counts only, run by a pipeline script (`haw-deck wiki-counts`). |
 | [FrequencyWords](https://github.com/hermitdave/FrequencyWords), [wordfreq](https://github.com/rspeer/wordfreq) | MIT / mixed | Checked their data directories: neither includes Hawaiian. | Not applicable. |
 | [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download) | Own terms of use | The download pages sit behind a JavaScript proof-of-work bot challenge, so availability was **not** checked. | Not used. |
 
@@ -113,7 +126,7 @@ Pronunciation help is a short Start Here primer: vowels and long vowels, the ʻo
 
 Help on the answer side is short and immediately useful:
 
-- **Articles:** `ke` goes before words starting with k, e, a, or o, and `ka` before everything else, with listed exceptions (for example `ke ʻano`, `ke pā`). Each noun's note gives its article, checked against the reference dictionary's "(preceded by ke)" markings. `nā` is the plural article, `he` the indefinite, `kekahi` means "a certain / some", and `mau` marks plural.
+- **Articles:** `ke` goes before words starting with k, e, a, or o, and `ka` before everything else, with listed exceptions (for example `ke ʻano`, `ke pā`). Each noun shows its article next to the part of speech (*ke kumu*, *ka ʻāina*), checked against the reference dictionary's "(preceded by ke)" markings. `nā` is the plural article, `he` the indefinite, `kekahi` means "a certain / some", and `mau` marks plural.
 - **Possession:** the a-class/o-class distinction (`kaʻu keiki` but `koʻu makuahine`), and the forms without `k` (`ʻelua aʻu keiki`, `ʻaʻohe oʻu kaʻa`), are explained when they first appear and noted on the entries that need them.
 - **Verbs:** verb-first word order; the aspect markers `ua`, `e … ana`, `ke … nei`; imperative `e`; negative imperative `mai`; `ʻaʻole … i` for the past and `ʻaʻole e` for the future; directionals `mai`, `aku`, `iho`, `aʻe`; the passive `ʻia`; `ai`; and the nominaliser `ʻana`.
 - **Statives and descriptions:** describing words follow the noun (`hale nui`), and stative verbs can begin a sentence (`Nani ka pua.`).
@@ -194,7 +207,7 @@ Try to understand the target before revealing the answer. Press **Again** if you
 
 - `data/entries/*.txt` is the one editable source of truth: pipe-separated text (`|` never occurs in Hawaiian or English prose, so it is safer to hand-edit than tabs), one entry per line, split into ordered batches of 100. Each row holds: stable key, headword, part of speech, primary meaning, forms introduced, example with `{target}`, translation, usage note, secondary senses, glosses for not-yet-introduced words, and tags. Hawaiian words inside English text are written `*like this*`, so the orthography checks can find them.
 - `data/names.tsv` is the allowed people and place names, with glosses.
-- `data/frequency/` holds the vendored CC0 frequency list and the derived candidate ranks.
+- `data/frequency/` holds the vendored CC0 frequency list, the derived folded ranks, and the Hawaiian Wikipedia counts.
 - The word list, previews, and reports are all generated from this data. Unicode is preserved exactly. Lexical identity (key) is kept separate from spelling and position.
 
 ### Package builder
@@ -206,7 +219,7 @@ Try to understand the target before revealing the answer. Press **Again** if you
 - New-card due order equals teaching position.
 - A dedicated preset, **Hawaiian From Zero · 3 a day**, is written into the package. Its import is checked with Anki's own backend.
 - The 30-card pilot package shares the full deck's IDs, so importing the full deck later adds the remaining 1,470 without disturbing pilot progress.
-- Builds are reproducible from the versioned data, the `uv.lock` dependencies, and the media manifest.
+- Builds are reproducible from the versioned data, the `uv.lock` dependencies, the media manifest, and `SOURCE_DATE_EPOCH` (the same inputs give byte-identical packages).
 
 ### Study preset
 
@@ -252,10 +265,10 @@ Anki versions handle imported presets differently, so the guide tells the learne
 - Positions run from 1 to 1,500 with no gaps; keys and GUIDs are unique; headword plus sense is unique; every homograph pair is declared.
 - No required field is empty. Audio fields are either empty (with the manifest showing "no licensed recording") or point to a file that exists and decodes.
 - Orthography: NFC throughout, ʻokina only as U+02BB, only Hawaiian letters in Hawaiian fields, capitalisation correct after an ʻokina.
-- Every headword is in the reference dictionaries, or is a documented multi-word entry or exception.
+- Every headword is in the reference dictionaries, or occurs at least 20 times in exactly that spelling in the CC0 corpus (listed in the validation report).
 - Every example contains exactly one highlighted target, and it matches the headword or a declared form.
 - The dependency rule holds (section 3), the measured rate is published, and every exception is glossed.
-- The licence check passes: no example equals a reference-dictionary example, and no meaning or note shares a run of six or more words with a reference definition.
+- The licence check passes: no example longer than four words equals a sentence or clause in the reference text (greetings and stock phrases such as *Pehea ʻoe?* inevitably coincide; they are tagged `set-phrase` and listed), and no meaning, translation, note, or example shares a run of six words, at least three of them content words, with the reference text.
 
 ### Package and Anki behaviour (automated)
 
@@ -291,3 +304,10 @@ Anki versions handle imported presets differently, so the guide tells the learne
 ## 13. Completion definition
 
 The deck is complete when the full 1,500-note package and the pilot are built, every automated check in section 11 passes, the independent 50-note spot check is recorded and its fixes are applied, the documentation and complete word list are published, and `v1.0.0` is released with the packages attached. Audio coverage (zero in v1.0.0), native-speaker review, and real-device testing are stated plainly as pending.
+
+## 14. Refinements made during the build
+
+- **Licence check.** "No example equals a dictionary example" could not hold for two- to four-word greetings (*Aloha kākou!*, *Pehea ʻoe?*), which any source phrases the same way. They are tagged `set-phrase` and listed in the validation report; no longer example matches. One ordinary sentence that matched (*ʻOno ka iʻa!*) was rewritten.
+- **Headword attestation.** The dictionary CSV exports omit some common spellings (*ʻōlelo*, *kekahi*, *makuakāne*). These 59 headwords are accepted when the exact spelling occurs at least 20 times in the corpus, and they are listed.
+- **Spellings.** Review moved two compounds to Pukui-Elbert's form: *kiʻi ʻoniʻoni* (film) and *kau wela* (summer). The weakly attested *lā nei* was replaced with *aia a* (when, future).
+- **Authoring workflow.** Batches were written in parallel against a fixed plan (`tools/plan/`), each validated with `haw-deck batch-check`, then reviewed batch by batch by separate reviewer sessions (logs in `docs/review/`), checked with a grammar lint (`src/haw_deck/lint.py`), and finally spot-checked (`docs/SPOT_CHECK.md`).

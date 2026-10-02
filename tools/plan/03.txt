@@ -1,0 +1,100 @@
+maka|maka|n|eye; face||body
+lima|lima|n|hand; arm||body
+wawae|wāwae|n|foot; leg||body
+waha|waha|n|mouth||body
+ihu|ihu|n|nose||body
+pepeiao|pepeiao|n|ear||body
+lauoho|lauoho|n|hair (of the head)||body
+niho|niho|n|tooth||body
+kupuna|kupuna|n|grandparent; ancestor|kūpuna|family
+moopuna|moʻopuna|n|grandchild||family
+makua|makua|n|parent|mākua|family
+kaikuaana|kaikuaʻana|n|older sibling (of the same sex)||family
+kaikaina|kaikaina|n|younger sibling (of the same sex)||family
+kaikunane|kaikunāne|n|brother (of a girl or woman)||family
+kaikuahine|kaikuahine|n|sister (of a boy or man)||family
+pepe|pēpē|n|baby||family
+opio|ʻōpio|vs|young; youth||people describing
+luahine|luahine|n|old woman||people
+elemakule|ʻelemakule|n|old man||people
+hoa|hoa|n|companion; mate; fellow||people
+male|male|v|marry; wedding||family
+hanau|hānau|v|give birth; be born||family
+kahiko|kahiko|vs|old; ancient||describing
+ikaika|ikaika|vs|strong||describing
+nawaliwali|nāwaliwali|vs|weak||describing
+loihi|lōʻihi|vs|long; tall||describing
+pokole|pōkole|vs|short||describing
+kiekie|kiʻekiʻe|vs|high; tall||describing
+haahaa|haʻahaʻa|vs|low; humble||describing
+momona|momona|vs|fat; sweet; fertile||describing
+wiwi|wīwī|vs|thin; skinny||describing
+wikiwiki|wikiwiki|vs|quick; in a hurry||describing
+lohi|lohi|vs|slow; late||describing
+paakiki|paʻakikī|vs|hard; difficult||describing
+maalahi|maʻalahi|vs|easy||describing
+hauoli|hauʻoli|vs|happy; glad||feeling
+kaumaha|kaumaha|vs|sad; heavy||feeling
+huhu|huhū|vs|angry||feeling
+makau|makaʻu|vs|afraid; scared||feeling
+luhi|luhi|vs|tired; tiring||feeling
+oluolu|ʻoluʻolu|vs|pleasant; kind; comfortable||feeling
+hopohopo|hopohopo|vs|worried; anxious||feeling
+nanea|nanea|vs|relaxed; enjoyable||feeling
+ulaula|ʻulaʻula|vs|red||colour
+melemele|melemele|vs|yellow||colour
+omaomao|ʻōmaʻomaʻo|vs|green||colour
+polu|polū|vs|blue||colour
+keokeo|keʻokeʻo|vs|white||colour
+eleele|ʻeleʻele|vs|black||colour
+uliuli|uliuli|vs|dark blue; dark green; dark-coloured||colour
+alani|ʻalani|n|orange (fruit and colour)||colour food
+poni|poni|vs|purple||colour
+akala|ʻākala|vs|pink||colour
+hinahina|hinahina|vs|grey; silvery||colour
+waihooluu|waihoʻoluʻu|n|colour||colour
+ua-rain|ua|n|rain; to rain||weather homograph
+makani|makani|n|wind||weather
+wela|wela|vs|hot||weather
+anu|anu|vs|cold||weather
+mahana|mahana|vs|warm||weather
+lani|lani|n|sky; heaven||nature
+ao-cloud|ao|n|cloud; daylight||weather
+hoku|hōkū|n|star||nature
+kai|kai|n|sea; sea water||nature
+moana|moana|n|ocean||nature
+kahakai|kahakai|n|beach; seashore||nature place
+one|one|n|sand||nature
+nalu|nalu|n|wave (surf)||nature
+mauna|mauna|n|mountain||nature
+puu|puʻu|n|hill||nature
+pali|pali|n|cliff||nature
+awawa|awāwa|n|valley||nature
+kahawai|kahawai|n|stream; river||nature
+pohaku|pōhaku|n|stone; rock||nature
+laau|lāʻau|n|tree; wood; plant||nature
+lau|lau|n|leaf||nature
+ahi|ahi|n|fire||nature
+manu|manu|n|bird||animal
+holoholona|holoholona|n|animal||animal
+lio|lio|n|horse||animal
+honu|honu|n|turtle||animal
+mano|manō|n|shark||animal
+kohola|koholā|n|whale||animal
+hipa|hipa|n|sheep||animal
+kao|kao|n|goat||animal
+iole|ʻiole|n|rat; mouse||animal
+moo|moʻo|n|lizard; reptile||animal
+pueo|pueo|n|owl||animal
+nene|nēnē|n|Hawaiian goose||animal
+pulelehua|pulelehua|n|butterfly||animal
+makika|makika|n|mosquito||animal
+hee|heʻe|n|octopus||animal food
+opae|ʻōpae|n|shrimp||animal food
+limu|limu|n|seaweed||nature food
+anuenue|ānuenue|n|rainbow||weather
+ino|ʻino|vs|stormy; bad; wicked||weather describing
+malie|mālie|vs|calm; quiet; gentle||weather describing
+honua|honua|n|earth; world||nature
+mokupuni|mokupuni|n|island||place
+lepo|lepo|n|dirt; soil; dirty||nature

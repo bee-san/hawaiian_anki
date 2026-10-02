@@ -1,0 +1,10 @@
+data/frequency/hawiki_counts.tsv contains word counts derived from Hawaiian Wikipedia
+(https://haw.wikipedia.org/, database "hawwiki"), dump hawwiki-20261001-pages-articles.xml.bz2
+(SHA-1 cf6099a5dbb92c0f541c22877cc4413f490bd87a), by the contributors of Hawaiian Wikipedia.
+
+The source text is licensed under the Creative Commons Attribution-ShareAlike 4.0 International
+licence: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Changes: article text was stripped of markup and reduced to counts of individual word forms; only
+the spellings used by this deck are listed. No article text is stored in this repository. The
+derived counts file is shared under the same licence (CC BY-SA 4.0).

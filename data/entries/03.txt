@@ -1,0 +1,102 @@
+# Hawaiian From Zero · 1.5K — entries 201–300 (stage 2: body, family, describing, colours, nature)
+# key | headword | pos | meaning | forms | example | translation | note | more | tags
+maka | maka | n | eye; face |  | Nani kona mau {maka}. | Her eyes are beautiful. | O-class: *koʻu maka*. Also raw, uncooked: *iʻa maka* = raw fish. | Also: point, edge; beginning. | body
+lima | lima | n | hand; arm |  | E holoi i kou mau {lima}. | Wash your hands. | One word for hand and arm. Also five: *ʻelima* is built on it, one hand of fingers. |  | body
+wawae | wāwae | n | foot; leg |  | ʻEha koʻu {wāwae}. | My foot hurts. | One word for foot and leg. *hele wāwae* = to walk, go on foot. |  | body
+waha | waha | n | mouth |  | Nui ka {waha} o ka ʻīlio. | The dog's mouth is big. | *ʻōlelo waha* = spoken language, oral tradition. | Also: an opening, a mouth of a container. | body
+ihu | ihu | n | nose |  | Liʻiliʻi kona {ihu}. | His nose is small. | *honi ihu* = the traditional greeting of touching noses and sharing breath. | Also: the front end (bow) of a canoe. | body
+pepeiao | pepeiao | n | ear |  | Nui nā {pepeiao} o ka ʻīlio. | The dog's ears are big. | *hoʻolohe* uses the ear; *ʻeha ka pepeiao* = earache. | Also: a handle (on a pot or cup). | body
+lauoho | lauoho | n | hair (of the head) |  | Nani kou {lauoho}. | Your hair is beautiful. | *lau* (leaf) + *oho* (hair of the head). Body hair, fur and feathers are *hulu*. |  | body
+niho | niho | n | tooth |  | ʻEha koʻu {niho}. | My tooth hurts. | *kauka niho* = dentist. *lei niho palaoa* = the whale-tooth pendant of chiefs. |  | body
+kupuna | kupuna | n | grandparent; ancestor | kūpuna | Aloha au i koʻu mau {kūpuna}. | I love my grandparents. | Plural *kūpuna*. *kupuna kāne* = grandfather, *kupuna wahine* = grandmother. Elders in general are respected as *kūpuna*. |  | family
+moopuna | moʻopuna | n | grandchild |  | ʻO Leilani kāna {moʻopuna}. | Leilani is her grandchild. | A-class, like children: *kaʻu moʻopuna*. | Also: descendant. | family
+makua | makua | n | parent | mākua | Aia koʻu mau {mākua} ma Kona. | My parents are in Kona. | Plural *mākua*. O-class: *koʻu makua*. Also any adult of the parents' generation, including aunts and uncles. |  | family
+kaikuaana | kaikuaʻana | n | older sibling (of the same sex) |  | ʻO Kalani koʻu {kaikuaʻana}. | Kalani is my older brother. | A boy's older brother or a girl's older sister. O-class. The ʻokina is in *-ʻana*, not at the start. |  | family
+kaikaina | kaikaina | n | younger sibling (of the same sex) |  | He kumu koʻu {kaikaina}. | My younger brother is a teacher. | A boy's younger brother or a girl's younger sister. Pairs with *kaikuaʻana*. |  | family
+kaikunane | kaikunāne | n | brother (of a girl or woman) |  | ʻO Keola ke {kaikunāne} o Leilani. | Keola is Leilani's brother. | Only a female speaks of her *kaikunāne*; a male calls his brother *kaikuaʻana* or *kaikaina*. |  | family
+kaikuahine | kaikuahine | n | sister (of a boy or man) |  | Ua hele koʻu {kaikuahine} i Maui. | My sister went to Maui. | Only a male speaks of his *kaikuahine*; a female calls her sister *kaikuaʻana* or *kaikaina*. |  | family
+pepe | pēpē | n | baby |  | Ke moe nei ka {pēpē}. | The baby is sleeping. | From English "baby". A-class, like children: *kaʻu pēpē*. |  | family
+opio | ʻōpio | vs | young; youth |  | He kanaka {ʻōpio} ʻo Kalani. | Kalani is a young person. | *ka poʻe ʻōpio* = young people, the youth. Not used for things; a new house is *hale hou*. |  | people describing
+luahine | luahine | n | old woman |  | He {luahine} maikaʻi ʻo ia. | She is a fine old woman. | A respectful word for an elderly woman. The partner word for a man is *ʻelemakule*. |  | people
+elemakule | ʻelemakule | n | old man |  | Ke noho nei ka {ʻelemakule} ma ka puka. | The old man is sitting at the door. | Also used as a describing word: to be old, aged (of men). Things are *kahiko*. |  | people
+hoa | hoa | n | companion; mate; fellow |  | ʻO Keola koʻu {hoa} kula. | Keola is my schoolmate. | O-class. Combines freely: *hoaaloha* = friend, *hoa hana* = co-worker, *hoa kula* = schoolmate. |  | people
+male | male | v | marry; wedding |  | Ua {male} ʻo Keola iā Leilani. | Keola married Leilani. | From English "marry"; said *ma-le*. *ua male* = married; *male ʻana* = a wedding. |  | family
+hanau | hānau | v | give birth; be born |  | Ua {hānau} ʻia au ma Hilo. | I was born in Hilo. | "Be born" is the passive *hānau ʻia*. *lā hānau* = birthday. |  | family
+kahiko | kahiko | vs | old; ancient |  | He hale {kahiko} kēia. | This is an old house. | For things and times: *ka wā kahiko* = ancient times. Old people are *ʻelemakule* and *luahine*. |  | describing
+ikaika | ikaika | vs | strong |  | {Ikaika} loa ʻo Kekoa. | Kekoa is very strong. | Also strength, as a noun, and a common name. |  | describing
+nawaliwali | nāwaliwali | vs | weak |  | {Nāwaliwali} ke keiki maʻi. | The sick child is weak. | The opposite of *ikaika*. Also feeble, faint. |  | describing
+loihi | lōʻihi | vs | long; tall |  | {Lōʻihi} kona lauoho. | Her hair is long. | For length and for the height of people. *lōʻihi ka manawa* = a long time. |  | describing
+pokole | pōkole | vs | short |  | {Pōkole} kēia haʻawina. | This lesson is short. | The opposite of *lōʻihi*, for length, height and time. |  | describing
+kiekie | kiʻekiʻe | vs | high; tall |  | {Kiʻekiʻe} kēlā hale. | That building is tall. | For height above the ground: mountains, buildings. Tall people are *lōʻihi*. | Also: exalted, majestic. | describing
+haahaa | haʻahaʻa | vs | low; humble |  | He kanaka {haʻahaʻa} ʻo ia. | He is a humble person. | Literally low; as a value, humility is highly regarded. *hoʻohaʻahaʻa* = to humble oneself. |  | describing
+momona | momona | vs | fat; sweet; fertile |  | {Momona} ka puaʻa. | The pig is fat. | Of food: rich, sweet. Of land: fertile, *ʻāina momona*. |  | describing
+wiwi | wīwī | vs | thin; skinny |  | {Wīwī} ka ʻīlio. | The dog is thin. | The opposite of *momona*. Both kahakō are long. |  | describing
+wikiwiki | wikiwiki | vs | quick; in a hurry |  | E {wikiwiki}! | Hurry up! | After a verb it works as an adverb: *hele wikiwiki* = go quickly. |  | describing
+lohi | lohi | vs | slow; late |  | Ua {lohi} au i kēia kakahiaka. | I was late this morning. | Do not confuse with *lohe* (hear). *lohi loa* = very slow. |  | describing
+paakiki | paʻakikī | vs | hard; difficult |  | {Paʻakikī} kēia haʻawina. | This lesson is hard. | Hard to the touch and hard to do. Of people: stubborn. |  | describing
+maalahi | maʻalahi | vs | easy |  | {Maʻalahi} ka ʻōlelo Hawaiʻi? | Is Hawaiian easy? | The opposite of *paʻakikī*. Also simple, uncomplicated. |  | describing
+hauoli | hauʻoli | vs | happy; glad |  | {Hauʻoli} au i kēia lā. | I am happy today. | *Hauʻoli lā hānau* = happy birthday; the New Year greeting is *Hauʻoli Makahiki Hou*. |  | feeling
+kaumaha | kaumaha | vs | sad; heavy |  | {Kaumaha} ʻo Keola i kēia lā. | Keola is sad today. | Literally heavy, weighed down: *kaumaha ka pōhaku* = the stone is heavy. |  | feeling
+huhu | huhū | vs | angry |  | {Huhū} ke kumu iaʻu. | The teacher is angry with me. | The person one is angry with follows *iā*. *huhū loa* = furious. |  | feeling
+makau | makaʻu | vs | afraid; scared |  | {Makaʻu} ke keiki i ka ʻīlio. | The child is afraid of the dog. | The thing feared follows *i*. Without the ʻokina, *makau* is a fishhook. |  | feeling
+luhi | luhi | vs | tired; tiring |  | {Luhi} au i kēia pō. | I am tired tonight. | Also toil, labour, as a noun. *Ua luhi au* = I have got tired. |  | feeling
+oluolu | ʻoluʻolu | vs | pleasant; kind; comfortable |  | {ʻOluʻolu} ke kumu. | The teacher is kind. | *E ʻoluʻolu ʻoe* = please (literally be kind). Of weather: cool, comfortable. |  | feeling
+hopohopo | hopohopo | vs | worried; anxious |  | Mai {hopohopo}! | Don't worry! | The thing worried about follows *i*. Also nervous. |  | feeling
+nanea | nanea | vs | relaxed; enjoyable |  | {Nanea} ka noho ma Kona. | Life in Kona is relaxing. | Of a person: at ease, absorbed in something pleasant. Of a thing: enjoyable, leisurely. |  | feeling
+ulaula | ʻulaʻula | vs | red |  | {ʻUlaʻula} kēia pua. | This flower is red. | *ʻula* on its own means red and, in older usage, sacred, royal. Colours follow the noun: *pua ʻulaʻula*. |  | colour
+melemele | melemele | vs | yellow |  | {Melemele} ka maiʻa. | The banana is yellow. | *mele* also means song; the doubling gives the colour. |  | colour
+omaomao | ʻōmaʻomaʻo | vs | green |  | {ʻŌmaʻomaʻo} ka ʻāina. | The land is green. | Three ʻokina and one kahakō: *ʻō-maʻo-maʻo*. The *maʻo* is a native plant whose leaves give a green dye. |  | colour
+polu | polū | vs | blue |  | {Polū} ka wai. | The water is blue. | From English "blue". Dark blue is *uliuli*. |  | colour
+keokeo | keʻokeʻo | vs | white |  | {Keʻokeʻo} ka pōpoki. | The cat is white. | *kea* also means white, as in *Mauna Kea*. |  | colour
+eleele | ʻeleʻele | vs | black |  | {ʻEleʻele} koʻu lauoho. | My hair is black. | Also dark. *ʻele* on its own means black, dark; the doubling gives the colour word. |  | colour
+uliuli | uliuli | vs | dark blue; dark green; dark-coloured |  | {Uliuli} ke kaʻa o Keola. | Keola's car is dark blue. | Covers deep colours: the sea far out, dark leaves. Light blue is *polū*. |  | colour
+alani | ʻalani | n | orange (fruit and colour) |  | Makemake au i ka {ʻalani}. | I like oranges. | From English "orange". Both the fruit and the colour: *pua ʻalani* = an orange flower. |  | colour food
+poni | poni | vs | purple |  | {Poni} kēia pua. | This flower is purple. | Also to anoint or crown: *poni mōʻī* = coronation. |  | colour
+akala | ʻākala | vs | pink |  | He pua {ʻākala} kēia. | This is a pink flower. | Also the native Hawaiian raspberry, whose berries gave the colour its name. |  | colour
+hinahina | hinahina | vs | grey; silvery |  | {Hinahina} ka lauoho o koʻu kupuna. | My grandparent's hair is grey. | Also a native plant with silvery leaves, the flower of Kahoʻolawe. |  | colour
+waihooluu | waihoʻoluʻu | n | colour |  | He aha ka {waihoʻoluʻu} o kēia pua? | What colour is this flower? | *wai* (liquid) + *hoʻoluʻu* (to dye): dye liquid. |  | colour
+ua-rain | ua | n | rain; to rain |  | Ke {ua} nei i Hilo. | It is raining in Hilo. | Same spelling as the completed-action marker *ua*: *Ua ua* = it rained. Hilo is famous for rain. |  | weather homograph
+makani | makani | n | wind |  | Nui ka {makani} i kēia lā. | It is very windy today. | Also to blow (of wind). *makani ʻino* = a storm wind. |  | weather
+wela | wela | vs | hot |  | {Wela} ke kope. | The coffee is hot. | For temperature and weather: *wela ka lā* = the day is hot. | Also: burnt; passionate. | weather
+anu | anu | vs | cold |  | {Anu} au. | I am cold. | *anuanu* = chilly, cool. For cold things and cold people alike. |  | weather
+mahana | mahana | vs | warm |  | {Mahana} ka lā. | The day is warm. | Between *anu* and *wela*. Also warmth, as a noun. |  | weather
+lani | lani | n | sky; heaven |  | Nani ka {lani} i kēia pō. | The sky is beautiful tonight. | Also royal, chiefly. In many names: *Leilani*, *Kalani*, *Noelani*. |  | nature
+ao-cloud | ao | n | cloud; daylight |  | Nui nā {ao} i ka lani. | There are many clouds in the sky. | Also light, day and world. Different from *aʻo* (learn), which has an ʻokina. |  | weather
+hoku | hōkū | n | star |  | ʻIke ʻoe i nā {hōkū}? | Do you see the stars? | Both vowels are long: *hō-kū*. *Hōkūleʻa*, the voyaging canoe, is named after the star Arcturus. |  | nature
+kai | kai | n | sea; sea water |  | Ua hele mākou i {kai}. | We went down to the sea. | *i kai* = seaward, *i uka* = inland. Fresh water is *wai*. | Also: gravy, sauce. | nature
+moana | moana | n | ocean |  | Nui loa ka {moana}. | The ocean is very big. | The open ocean; *kai* is the sea near land. Also a name. |  | nature
+kahakai | kahakai | n | beach; seashore |  | E hele kākou i ke {kahakai}! | Let's go to the beach! | *kaha* (edge) + *kai* (sea). Starts with k: *ke kahakai*. |  | nature place
+one | one | n | sand |  | Wela ke {one}. | The sand is hot. | Starts with o: *ke one*. *one hānau* = birthplace, the sands of one's birth. |  | nature
+nalu | nalu | n | wave (surf) |  | Nui nā {nalu} i kēia lā. | The waves are big today. | *heʻe nalu* = to surf. |  | nature
+mauna | mauna | n | mountain |  | Kiʻekiʻe ka {mauna}. | The mountain is high. | *Mauna Kea* and *Mauna Loa* on Hawaiʻi Island. |  | nature
+puu | puʻu | n | hill |  | Ua hele mākou i ka {puʻu}. | We went to the hill. | Also any rounded lump or heap. Common in place names: *Puʻuloa*. |  | nature
+pali | pali | n | cliff |  | Kiʻekiʻe nā {pali} o Molokaʻi. | The cliffs of Molokaʻi are high. | Also steep slope. Common in place names: *Nāpali*. |  | nature
+awawa | awāwa | n | valley |  | Nani ke {awāwa} o Mānoa. | Mānoa Valley is beautiful. | Starts with a: *ke awāwa*. The kahakō is on the second a. |  | nature
+kahawai | kahawai | n | stream; river |  | Anu ka wai o ke {kahawai}. | The water of the stream is cold. | *kaha* (edge, place) + *wai* (water). Starts with k: *ke kahawai*. |  | nature
+pohaku | pōhaku | n | stone; rock |  | Nui kēia {pōhaku}. | This stone is big. | *pōhaku kuʻi ʻai* = poi pounder. |  | nature
+laau | lāʻau | n | tree; wood; plant |  | Kiʻekiʻe kēlā {lāʻau}. | That tree is tall. | Also medicine: *lāʻau lapaʻau* = healing plants, medicine. |  | nature
+lau | lau | n | leaf |  | ʻŌmaʻomaʻo ka {lau}. | The leaf is green. | In compounds: *lauoho* (hair), *lauhala* (pandanus leaf). | Also: many, numerous. | nature
+ahi | ahi | n | fire |  | Wela ke {ahi}. | The fire is hot. | Starts with a: *ke ahi*. With an ʻokina, *ʻahi* is the yellowfin tuna. |  | nature
+manu | manu | n | bird |  | Ke lele nei ka {manu}. | The bird is flying. | Any bird. *manu ʻai iʻa* = a fish-eating bird. |  | animal
+holoholona | holoholona | n | animal |  | Makemake nā keiki i nā {holoholona}. | Children like animals. | From *holoholo* (go about): a creature that moves around. |  | animal
+lio | lio | n | horse |  | Ke holo nei ka {lio}. | The horse is running. | Horses came in the early 1800s; Hawaiian cowboys are *paniolo*. |  | animal
+honu | honu | n | turtle |  | Ua ʻike au i ka {honu} ma ke kahakai. | I saw a turtle at the beach. | The green sea turtle, protected and respected; a family guardian for some. |  | animal
+mano | manō | n | shark |  | Nui ka {manō}! | The shark is big! | The kahakō is on the last vowel. Many families honour the shark as an *ʻaumakua*, a guardian ancestor. |  | animal
+kohola | koholā | n | whale |  | Ua ʻike mākou i ke {koholā} ma Maui. | We saw a whale off Maui. | Humpback whales visit Hawaiian waters each winter. *ke koholā*. |  | animal
+hipa | hipa | n | sheep |  | Keʻokeʻo ka {hipa}. | The sheep is white. | From English "sheep". |  | animal
+kao | kao | n | goat |  | Ua ʻai ke {kao} i ka lau. | The goat ate the leaf. | Starts with k: *ke kao*. Wild goats live on many islands. |  | animal
+iole | ʻiole | n | rat; mouse |  | Ua ʻike ka pōpoki i ka {ʻiole}. | The cat saw the mouse. | One word for rats and mice. Starts with an ʻokina: *ka ʻiole*. |  | animal
+moo | moʻo | n | lizard; reptile |  | Aia ka {moʻo} ma ka puka aniani. | The lizard is on the window. | Also the great water-guardian lizards of tradition. Also a series or succession, as in *moʻolelo* (story). |  | animal
+pueo | pueo | n | owl |  | Ua lele ka {pueo} i ka pō. | The owl flew at night. | The native Hawaiian short-eared owl; an *ʻaumakua* for some families. |  | animal
+nene | nēnē | n | Hawaiian goose |  | Aia nā {nēnē} ma Haleakalā. | There are nēnē on Haleakalā. | The state bird, found on Haleakalā and Hawaiʻi Island. Both vowels are long. |  | animal
+pulelehua | pulelehua | n | butterfly |  | Nani ka {pulelehua}. | The butterfly is beautiful. | Also the name of the native Kamehameha butterfly. |  | animal
+makika | makika | n | mosquito |  | Nui nā {makika} i kēia pō! | There are many mosquitoes tonight! | From English "mosquito". |  | animal
+hee | heʻe | n | octopus |  | Ua ʻai mākou i ka {heʻe}. | We ate octopus. | Also to slide: *heʻe nalu* = to surf, slide on the waves. |  | animal food
+opae | ʻōpae | n | shrimp |  | ʻOno ka {ʻōpae}. | The shrimp is delicious. | Starts with an ʻokina: *ka ʻōpae*. Also freshwater shrimp in streams. |  | animal food
+limu | limu | n | seaweed |  | Ua ʻai au i ka iʻa me ka {limu}. | I ate fish with seaweed. | Edible seaweeds are a traditional part of the meal. Also moss, algae. |  | nature food
+anuenue | ānuenue | n | rainbow |  | Nani ke {ānuenue} i ka lani. | The rainbow in the sky is beautiful. | Starts with a long a: *ke ānuenue*. Mānoa is known for its rainbows. |  | weather
+ino | ʻino | vs | stormy; bad; wicked |  | {ʻIno} ka makani i kēia pō. | The wind is stormy tonight. | Of weather: stormy. Of people: wicked. *hoʻino* = to harm. |  | weather describing
+malie | mālie | vs | calm; quiet; gentle |  | {Mālie} ke kai i kēia kakahiaka. | The sea is calm this morning. | *E mālie!* = calm down, take it easy. Also gently: *ʻōlelo mālie* = speak softly. |  | weather describing
+honua | honua | n | earth; world |  | Nani kēia {honua}. | This world is beautiful. | *ka honua* = the earth. | Also: foundation, base. | nature
+mokupuni | mokupuni | n | island |  | He {mokupuni} nui ʻo Hawaiʻi. | Hawaiʻi is a big island. | *moku* (district, island) + *puni* (surrounded). |  | place
+lepo | lepo | n | dirt; soil; dirty |  | Aia ka {lepo} ma koʻu mau lima. | There is dirt on my hands. | As a describing word: dirty, *lepo ke kaʻa*. *lepo ʻulaʻula* = red soil. |  | nature

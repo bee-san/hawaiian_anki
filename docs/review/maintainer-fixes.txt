@@ -1,0 +1,14 @@
+# Maintainer fixes outside the batch reviews (key | field | before | after | reason)
+mau-plural | note | *kona mau keiki* = his children | *kāna mau keiki* = his children | children are a-class (grammar lint)
+wale | example | Ua uē {wale} ke pēpē. | Ua uē {wale} ka pēpē. | pēpē takes ka (grammar lint)
+kalaiaina | example | … i ka {kālaiʻāina}. | … i ke {kālaiʻāina}. | k-initial noun takes ke (grammar lint)
+paipai | example | … lima ka anaina. | … lima ke anaina. | a-initial noun takes ke (grammar lint)
+kenekulia | example, note | i ka kenekulia | i ke kenekulia | k-initial noun takes ke (grammar lint)
+kaloke | example | i ka {kāloke} | i ke {kāloke} | k-initial noun takes ke (grammar lint)
+kookoo | example | ke ʻelemakule | ka ʻelemakule | ʻokina-initial noun takes ka (grammar lint)
+kipuka | example | ma ka {kīpuka} | ma ke {kīpuka} | k-initial noun takes ke (grammar lint)
+ohule | example | o ke ʻelemakule | o ka ʻelemakule | ʻokina-initial noun takes ka (grammar lint)
+kiioniioni | headword, example | kiʻiʻoniʻoni | kiʻi ʻoniʻoni | Pukui-Elbert spelling (flagged in review)
+kauwela | headword, example, note | kauwela | kau wela | Pukui-Elbert spelling (flagged in review); also two other examples
+la-nei | whole entry | lā nei (the other day) | aia a (when, in the future) | "i ka lā nei" unattested in the corpus and dictionaries
+ono | example, translation | ʻOno ka iʻa! / The fish is delicious! | ʻOno loa ka iʻa! / The fish is really delicious! | equalled a dictionary example sentence (licence check)

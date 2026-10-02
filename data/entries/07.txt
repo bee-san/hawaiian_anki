@@ -1,0 +1,102 @@
+# Hawaiian From Zero · 1.5K — entries 601–700 (stage 3: connected meaning)
+# key | headword | pos | meaning | forms | example | translation | note | more | tags
+nunui | nunui | vs | huge; big (of many things) |  | {Nunui} nā hale ma Honolulu. | The buildings in Honolulu are huge. | A doubled form of *nui*, used for several big things or for one very big one. |  | describing
+uuku | ʻuʻuku | vs | small; tiny; few |  | {ʻUʻuku} nā iʻa i loko o ka ipu. | The fish in the bowl are tiny. | Like *liʻiliʻi* but often for many small things or a small amount. Two ʻokina: ʻu-ʻu-ku. |  | describing
+iki | iki | vs | small; a little |  | Ua inu {iki} au i ke kope. | I drank a little coffee. | After a verb it means a little, a bit. *ʻaʻole … iki* = not at all: *ʻaʻole au i ʻike iki* = I had no idea. |  | describing
+kupaianaha | kupaianaha | vs | amazing; wonderful; strange |  | {Kupaianaha} kēia moʻolelo! | This story is amazing! | Something that leaves you astonished, in a good or a strange way. |  | describing
+weliweli | weliweli | vs | terrible; frightening |  | {Weliweli} ke ōlaʻi i nehinei. | Yesterday's earthquake was terrible. | Something that causes fear or dread. *makaʻu* is the fear a person feels. |  | describing
+iini | ʻiʻini | n | desire; longing; to wish |  | Nui koʻu {ʻiʻini} e hoʻi i Hawaiʻi. | I long to return to Hawaiʻi. | A strong wish or yearning. Feelings are o-class: *koʻu ʻiʻini*. As a verb: *ʻiʻini e* + verb. |  | feeling
+minamina | minamina | v | regret; value; be sorry about |  | {Minamina} au i kēlā hewa. | I regret that mistake. | *minamina i* + the thing regretted. Also to treasure something so much you hate to lose it. |  | feeling
+hilahila | hilahila | vs | shy; embarrassed; ashamed |  | {Hilahila} ke keiki i mua o ka poʻe. | The child is shy in front of people. | Covers both shyness and shame. *ʻaʻole hilahila* = not shy, bold. |  | feeling
+haaheo | haʻaheo | vs | proud |  | {Haʻaheo} au i kaʻu mau keiki. | I am proud of my children. | *haʻaheo i* + the thing you are proud of. Usually a good pride, in family, land or culture. |  | feeling
+lealea | leʻaleʻa | vs | fun; enjoyable; pleasure |  | {Leʻaleʻa} ka pāʻina i ka pō nei. | The party last night was fun. | *hoʻoleʻaleʻa* = to entertain, have fun. |  | feeling
+olioli | ʻoliʻoli | vs | joyful; glad |  | {ʻOliʻoli} ka ʻohana i ka pēpē hou. | The family is joyful about the new baby. | Stronger and more festive than *hauʻoli*. Not the same word as *oli* (chant), which has no ʻokina. |  | feeling
+punahele | punahele | n | favourite |  | ʻO ka poi kaʻu meaʻai {punahele}. | Poi is my favourite food. | Comes after the noun: *keiki punahele* = favourite child, *mele punahele* = favourite song. |  | feeling
+maluhia | maluhia | n | peace; calm |  | Nui ka {maluhia} ma ke kahakai i ke kakahiaka. | There is great peace at the beach in the morning. | Peace and safety, of a place or of the mind. Also a describing word: *he wahi maluhia* = a peaceful place. |  | feeling
+manaolana | manaʻolana | n | hope; to hope |  | {Manaʻolana} au e hoʻi hou i Maui. | I hope to return to Maui again. | *manaʻo* (thought) + *lana* (float). As a verb: *manaʻolana e* + verb. |  | feeling
+manaoio | manaʻoʻiʻo | n | faith; to believe |  | {Manaʻoʻiʻo} au iā ʻoe. | I believe in you. | *manaʻo* (thought) + *ʻiʻo* (true). *manaʻoʻiʻo iā* + person; *manaʻoʻiʻo i* + thing. |  | feeling
+hilinai | hilinaʻi | v | trust; rely on |  | {Hilinaʻi} au i koʻu hoaaloha. | I trust my friend. | *hilinaʻi i* or *iā* + the one trusted. Also to lean on. |  | feeling
+hoomaikai | hoʻomaikaʻi | v | congratulate; thank; bless; improve |  | {Hoʻomaikaʻi} au iā ʻoe no kāu hana maikaʻi. | I congratulate you on your good work. | *hoʻo-* + *maikaʻi*: make good. *Hoʻomaikaʻi!* on its own means "Congratulations!". |  | feeling
+hanohano | hanohano | vs | glorious; honoured; dignified |  | He pāʻina {hanohano} kēia. | This is a dignified celebration. | Of people, places and occasions that carry honour and splendour. |  | describing
+hoohanohano | hoʻohanohano | v | honour |  | {Hoʻohanohano} mākou i nā kūpuna. | We honour the elders. | *hoʻo-* + *hanohano*: to give honour to. *hoʻohanohano i* + the person honoured. |  | culture
+hoihoi | hoihoi | vs | interested; pleased |  | {Hoihoi} au i ka moʻolelo Hawaiʻi. | I am interested in Hawaiian history. | *hoihoi i* + the thing of interest. After a noun it means interesting: *he puke hoihoi*. |  | feeling
+ukiuki | ʻukiʻuki | vs | annoyed; irritated |  | {ʻUkiʻuki} au i ka makika. | I am annoyed by the mosquitoes. | Milder than *huhū* (angry). Two ʻokina. |  | feeling
+lili | lili | vs | jealous |  | {Lili} ka ʻīlio i ka pōpoki hou. | The dog is jealous of the new cat. | Jealousy over affection or attention. *lili i* + the cause. |  | feeling
+hoka | hoka | vs | disappointed; frustrated |  | {Hoka} au; ua pau ka poke. | I'm disappointed; the poke is gone. | Said when hopes are let down. |  | feeling
+pihoihoi | pīhoihoi | vs | excited; startled |  | {Pīhoihoi} nā keiki i ka huakaʻi. | The children are excited about the trip. | Excitement that stirs you up, good or bad. Compare *hoihoi* (interested). |  | feeling
+puiwa | pūʻiwa | vs | surprised; startled |  | Ua {pūʻiwa} au i ka hekili. | I was startled by the thunder. | A sudden start of surprise. *pūʻiwa i* + the cause. |  | feeling
+mehameha | mehameha | vs | lonely; quiet and empty |  | {Mehameha} au i ka pō. | I am lonely at night. | Of a person: lonely. Of a place: deserted and still. |  | feeling
+huikau | huikau | vs | confused; mixed up |  | {Huikau} au i kēia haʻawina. | I'm confused by this lesson. | Of a person, or of things in a jumble. *huikau ka manaʻo* = confused thinking. |  | mind
+kanalua | kānalua | vs | doubtful; hesitant |  | {Kānalua} au i kāna ʻōlelo. | I doubt what he said. | *kānalua i* + the thing doubted. *ʻaʻole kānalua* = without a doubt. Ends in *lua* (two): of two minds. |  | mind
+kuhihewa | kuhihewa | v | be mistaken; misunderstand |  | Ua {kuhihewa} au; ʻo Kalani kēlā, ʻaʻole ʻo Keola. | I was mistaken; that is Kalani, not Keola. | *kuhi* (point, suppose) + *hewa* (wrong): to suppose wrongly. |  | mind
+hoomaopopo | hoʻomaopopo | v | understand; realise |  | Ua {hoʻomaopopo} au i kona manaʻo. | I understood her idea. | *hoʻo-* + *maopopo*: to come to understand. *maopopo iaʻu* = I understand; *hoʻomaopopo au i* = I work out, I realise. |  | mind
+hoike | hōʻike | v | show; test; report |  | E {hōʻike} mai i kāu kiʻi. | Show me your picture. | *hōʻike i* + the thing shown. As a noun: an exam or a show. *hōʻike mai* = show to me. |  | school
+hoikeike | hōʻikeʻike | n | exhibition; show; display |  | Ua hele mākou i ka {hōʻikeʻike} kiʻi. | We went to the art exhibition. | A doubled form of *hōʻike*. *hale hōʻikeʻike* = museum. |  | culture
+hoohiki | hoʻohiki | v | promise; swear |  | Ua {hoʻohiki} ʻo ia e hoʻi mai. | He promised to come back. | *hoʻohiki e* + verb. Also to take an oath. |  | verb
+hoolaha | hoʻolaha | v | announce; advertise |  | Ua {hoʻolaha} ke kumu i ka lā o ka hōʻike. | The teacher announced the date of the test. | *hoʻo-* + *laha* (spread): to spread the word. As a noun: an advertisement. |  | language
+kukakuka | kūkākūkā | v | discuss; consult |  | Ua {kūkākūkā} mākou i ka pilikia. | We discussed the problem. | *kūkākūkā i* + the matter discussed. Four long syllables. |  | language
+walaau | walaʻau | v | chat; talk casually |  | Ke {walaʻau} nei nā wāhine ma waho. | The women are chatting outside. | Informal talk; also noise or chatter. *Mai walaʻau!* = stop talking! |  | language
+hoopaapaa | hoʻopaʻapaʻa | v | argue; debate |  | Mai {hoʻopaʻapaʻa} ʻolua! | Don't argue, you two! | From *paʻa* (firm): each side holding firm. Also a formal debate. |  | language
+hoohalahala | hoʻohalahala | v | complain; criticise |  | {Hoʻohalahala} ʻo ia i ka meaʻai i kēlā me kēia lā. | He complains about the food every day. | *hoʻohalahala i* + the thing complained about. From *hala* (fault). |  | language
+hoole | hōʻole | v | deny; refuse |  | Ua {hōʻole} ʻo ia e hele pū. | She refused to go along. | *hōʻole e* + verb = refuse to. From *ʻole* (not). *hōʻole i* + statement = deny. |  | language
+apono | ʻāpono | v | approve; accept |  | Ua {ʻāpono} ke kumu i koʻu manaʻo. | The teacher approved my idea. | From *pono* (right): to declare right. *ʻāpono ʻia* = approved. |  | verb
+koho | koho | v | choose; select; vote |  | E {koho} ʻoe i hoʻokahi puke. | Choose one book. | *koho i* + the thing chosen. *koho pāloka* = to vote in an election. |  | verb
+hoohui | hoʻohui | v | join; add; combine |  | E {hoʻohui} i ke kōpaʻa me ka palaoa. | Add the sugar to the flour. | *hoʻo-* + *hui* (join). *hoʻohui i* X *me* Y = add X to Y. Also to unite groups. |  | verb
+kaawale | kaʻawale | vs | separate; free; available |  | {Kaʻawale} kēia noho? | Is this seat free? | Of seats, time, people: not taken, apart. *manawa kaʻawale* = free time. |  | describing
+hookaawale | hoʻokaʻawale | v | separate; set apart |  | E {hoʻokaʻawale} i nā lole keʻokeʻo. | Separate the white clothes. | *hoʻo-* + *kaʻawale*. *hoʻokaʻawale i* X *mai* Y = separate X from Y. |  | verb
+hoonui | hoʻonui | v | enlarge; increase |  | Ua {hoʻonui} lākou i ka hale kūʻai. | They enlarged the store. | *hoʻo-* + *nui*: make big. The opposite is *hoʻēmi*. |  | verb
+emi | emi | vs | reduced; less; cheap |  | Ua {emi} ke kumukūʻai o ka ʻāpala. | The price of apples went down. | Of prices, amounts and levels. *emi iho* = go down. |  | describing money
+hoemi | hoʻēmi | v | reduce; decrease |  | E {hoʻēmi} i ke kōpaʻa i loko o kāu kope. | Reduce the sugar in your coffee. | *hoʻo-* + *emi* becomes *hoʻē-*: the two vowels merge into a long ē. |  | verb
+pipii | pipiʻi | vs | expensive |  | {Pipiʻi} loa nā hale ma Honolulu. | Houses in Honolulu are very expensive. | The opposite of *emi* in price. Also to rise, as a price or the tide. |  | money
+makepono | makepono | vs | worth it; a bargain |  | {Makepono} kēia kāmaʻa. | These shoes are a bargain. | Good value for the money. *ʻaʻole makepono* = not worth it. |  | money
+aie | ʻaiʻē | n | debt |  | Ua uku au i kaʻu {ʻaiʻē} a pau. | I paid all my debts. | Also to owe or buy on credit. Money matters are a-class: *kaʻu ʻaiʻē*. |  | money
+hoomana | hoʻomana | n | religion; worship |  | Nui nā {hoʻomana} ma Hawaiʻi. | There are many religions in Hawaiʻi. | *hoʻo-* + *mana* (spiritual power). Also a verb: to worship. |  | culture
+akua | akua | n | god; God |  | Nui nā {akua} o Hawaiʻi kahiko. | Ancient Hawaiʻi had many gods. | Capitalised *Akua* means God. The major Hawaiian gods include Kāne, Kū, Lono and Kanaloa. Gods are o-class: *koʻu akua*. |  | culture
+aumakua | ʻaumakua | n | family guardian spirit | ʻaumākua | He manō ka {ʻaumakua} o koʻu ʻohana. | My family's ʻaumakua is a shark. | Ancestral spirits that protect a family, often in the form of an animal such as a shark, owl or lizard. Plural *ʻaumākua*. |  | culture
+uhane | ʻuhane | n | spirit; soul |  | Ikaika kona {ʻuhane}. | Her spirit is strong. | A person's spirit or soul. *ʻUhane Hemolele* = Holy Spirit. |  | culture
+heiau | heiau | n | temple; place of worship |  | Aia kekahi {heiau} kahiko ma luna o ka puʻu. | There is an old heiau on the hill. | Stone platforms and enclosures for worship; many remain and are respected as sacred places. |  | culture
+kahuna | kahuna | n | priest; expert | kāhuna | Ua noho ke {kahuna} ma ka heiau. | The priest lived at the heiau. | An expert in any field: *kahuna lapaʻau* = healer, *kahuna kālai waʻa* = canoe builder. Plural *kāhuna*. |  | culture
+alii | aliʻi | n | chief; royalty |  | Ua noho nā {aliʻi} ma Lahaina. | The chiefs lived in Lahaina. | The ruling class of old Hawaiʻi; also kings and queens of the kingdom. *aliʻi nui* = high chief. |  | culture history
+hoola | hoʻōla | v | save; heal; cure |  | Ua {hoʻōla} ke kauka i ke keiki maʻi. | The doctor healed the sick child. | *hoʻo-* + *ola* (life) becomes *hoʻō-*: to give life. |  | verb health
+hoonaauao | hoʻonaʻauao | n | education; to educate |  | He mea nui ka {hoʻonaʻauao}. | Education is important. | *hoʻo-* + *naʻauao* (wise): to make wise. |  | school
+hoonani | hoʻonani | v | decorate; beautify |  | Ua {hoʻonani} mākou i ka hale me nā pua. | We decorated the house with flowers. | *hoʻo-* + *nani*: make beautiful. Also to glorify, as in hymns. |  | verb
+hoopiha | hoʻopiha | v | fill |  | E {hoʻopiha} i ke kīʻaha me ka wai. | Fill the glass with water. | *hoʻo-* + *piha* (full). *hoʻopiha i* X *me* Y = fill X with Y. |  | verb
+hoonoho | hoʻonoho | v | seat; settle; arrange |  | Ua {hoʻonoho} ke kumu i nā haumāna. | The teacher seated the students. | *hoʻo-* + *noho* (sit): make someone sit; also to set things in place. |  | verb
+hookipa | hoʻokipa | v | welcome; host; hospitality |  | Ua {hoʻokipa} koʻu ʻohana i nā malihini. | My family welcomed the visitors. | Hospitality to guests is a core Hawaiian value. *hale hoʻokipa* = hotel, guest house. |  | culture
+hoolauna | hoʻolauna | v | introduce (people) |  | E {hoʻolauna} kākou kekahi i kekahi. | Let's introduce ourselves to each other. | *hoʻo-* + *launa* (be friendly, associate). |  | language
+hooponopono | hoʻoponopono | v | correct; fix; resolve (a conflict) |  | Ua {hoʻoponopono} ka ʻohana i ka pilikia. | The family resolved the problem. | *hoʻo-* + *pono*: to set right. Also the traditional family practice of talking through and settling conflicts. |  | culture
+hoomau | hoʻomau | v | continue; keep on |  | E {hoʻomau} i ka heluhelu. | Keep on reading. | *hoʻo-* + *mau* (constant). *hoʻomau i* + the activity. |  | verb
+hoopuka | hoʻopuka | v | issue; utter; publish |  | Ua {hoʻopuka} ka nūpepa i ka moʻolelo. | The newspaper published the story. | *hoʻo-* + *puka* (come out): to bring out words, sounds or publications. |  | language
+hoouka | hoʻouka | v | load; attack |  | Ua {hoʻouka} lākou i nā pahu i luna o ke kaʻa. | They loaded the boxes onto the car. | *hoʻouka i* + the load. The second meaning is quite different: *hoʻouka kaua* = to attack, go to war. |  | verb
+hoopai | hoʻopaʻi | v | punish |  | Ua {hoʻopaʻi} ka makuahine i ke keiki. | The mother punished the child. | *hoʻopaʻi i* + the person punished. As a noun: a penalty or fine. |  | verb
+pakele | pakele | v | escape |  | Ua {pakele} ka ʻiole i ka pōpoki. | The mouse escaped from the cat. | *pakele i* + the danger escaped: *pakele i ka make* = escape death. |  | verb
+hoopakele | hoʻopakele | v | rescue; save |  | Ua {hoʻopakele} ʻo Keola i ke keiki i ke kai. | Keola rescued the child in the sea. | *hoʻo-* + *pakele*: cause to escape. *hoʻopakele i* + the person saved. |  | verb
+hoohalike | hoʻohālike | v | compare; imitate |  | E {hoʻohālike} i kēia puke me kēlā. | Compare this book with that one. | *hoʻo-* + *hālike* (alike). *hoʻohālike i* X *me* Y. As a noun: an example or model. |  | verb
+huli | huli | v | turn; turn over; search |  | E {huli} i ka ʻaoʻao. | Turn the page. | Also to look for: *huli i* + the thing sought, like *ʻimi*. As a noun: a taro top for planting. |  | verb
+hoohuli | hoʻohuli | v | turn over; convert; change (someone's mind) |  | Ua {hoʻohuli} ke kuke i ka iʻa. | The cook turned the fish over. | *hoʻo-* + *huli*: make something turn. Also to convert someone to a belief. |  | verb
+hoomoe | hoʻomoe | v | put to bed; lay down |  | Ua {hoʻomoe} ka makuahine i ka pēpē. | The mother put the baby to bed. | *hoʻo-* + *moe* (lie down). Also to lay something flat. |  | verb
+hoala | hoʻāla | v | wake (someone) up |  | E {hoʻāla} iaʻu i ka hola ʻeono. | Wake me up at six o'clock. | *hoʻo-* + *ala* (wake up) becomes *hoʻā-*. *ala* = wake up by yourself; *hoʻāla* = wake someone else. |  | verb
+hoopilikia | hoʻopilikia | v | bother; cause trouble |  | Mai {hoʻopilikia} i kou kaikuaʻana. | Don't bother your older sibling. | *hoʻo-* + *pilikia* (trouble). *hoʻopilikia i* + the person bothered. |  | verb
+hoopoina | hoʻopoina | v | neglect; forget (on purpose) |  | Mai {hoʻopoina} i kāu haʻawina. | Don't neglect your homework. | *hoʻo-* + *poina* (forget): to let something slip, neglect or ignore it. *poina* alone is simply to forget. |  | verb
+hoomanawanui | hoʻomanawanui | v | be patient; endure |  | E {hoʻomanawanui} kākou. | Let's be patient. | *hoʻo-* + *manawa* (time) + *nui*: take a long time, bear with it. |  | feeling
+ahonui | ahonui | vs | patient; patience |  | {Ahonui} loa ke kumu me nā keiki. | The teacher is very patient with the children. | *aho* (breath) + *nui*: long breath. A valued quality. *E ahonui* = be patient. |  | feeling
+kipaku | kīpaku | v | drive out; expel |  | Ua {kīpaku} ʻo ia i ka ʻīlio mai ka hale aku. | She drove the dog out of the house. | *kīpaku i* + the one driven out, *mai* + place + *aku*. |  | verb
+hopu | hopu | v | catch; seize; arrest |  | Ua {hopu} ka mākaʻi i ke kanaka. | The police officer arrested the man. | *hopu i* + the one caught. *hopu ʻia* = caught, arrested. |  | verb
+apo | ʻapo | v | catch; embrace |  | Ua {ʻapo} ka pōpoki i ka ʻiole. | The cat caught the mouse. | To catch with the hands or in the arms; also to hug. Different from *apo* (ring, hoop), which has no ʻokina. |  | verb
+hoolei | hoʻolei | v | throw; toss; put (a lei) on someone |  | Ua {hoʻolei} ke keiki i ka pōhaku i ke kai. | The child threw the stone into the sea. | *hoʻolei i* + the thing thrown. Related to *lei* in its sense of leap or fling, not the garland; separately, *hoʻolei i ka lei* = put a lei on someone. |  | verb
+kiola | kiola | v | throw away; discard |  | Ua {kiola} au i ka palaoa kahiko. | I threw away the old bread. | *kiola i* + the thing discarded. *kiola ʻōpala* = throw out rubbish. |  | verb
+oki | ʻoki | v | cut |  | E {ʻoki} i ka ʻulu me ka pahi. | Cut the breadfruit with the knife. | *ʻoki i* + the thing cut. *ʻoki lauoho* = cut hair. *ʻOki!* = stop it! |  | verb
+kalai | kālai | v | carve |  | Ua {kālai} ke kanaka i ka waʻa. | The man carved the canoe. | *kālai i* + the thing carved. *kālai waʻa* = canoe carving; *kālaiʻāina* = politics (carving up the land). |  | culture
+kukulu | kūkulu | v | build; set up |  | Ua {kūkulu} lākou i ka hale hou. | They built the new house. | *kūkulu i* + the thing built. From *kū* (stand): set upright. |  | verb
+wawahi | wāwahi | v | break apart; tear down |  | Ua {wāwahi} lākou i ka hale kahiko. | They tore down the old house. | On purpose, by force. Opposite of *kūkulu*. |  | verb
+haki | haki | vs | broken (of sticks, bones) |  | Ua {haki} ka iwi o koʻu lima. | The bone in my arm broke. | For long things that snap: bones, sticks, pencils. |  | describing
+naha | nahā | vs | cracked; broken (of dishes, glass) |  | Ua {nahā} ke kīʻaha. | The glass broke. | For things that shatter or crack: glass, dishes, stone. |  | describing
+poho | pohō | vs | lost (money); a loss |  | Ua {pohō} ka hale kūʻai i kēia makahiki. | The store lost money this year. | Of money or effort wasted. *pohō ka manawa* = a waste of time. |  | money
+nalowale | nalowale | vs | lost; missing |  | Ua {nalowale} kaʻu peni. | My pen is lost. | *nalo* (vanish) + *wale*. For things that cannot be found. |  | describing
+huna | hūnā | v | hide; conceal |  | Ua {hūnā} ʻo ia i ke kālā ma lalo o ka moena. | He hid the money under the mat. | *hūnā i* + the thing hidden. *huna* (short vowels) means a tiny bit or a secret. |  | verb
+pee | peʻe | v | hide oneself |  | Ke {peʻe} nei nā keiki ma hope o ka hale. | The children are hiding behind the house. | To hide yourself; *hūnā* is to hide something. *peʻepeʻe* = hide and seek. |  | verb
+kahe | kahe | v | flow |  | {Kahe} ka wai i ke kai. | The water flows to the sea. | Of water, blood, tears. *kahawai* (stream) = *kahe* + *wai*. |  | nature
+ninini | ninini | v | pour |  | E {ninini} i ka wai i loko o ke kīʻaha. | Pour the water into the glass. | *ninini i* + the liquid. |  | verb
+lu | lū | v | scatter; shake |  | Ua {lū} ʻo ia i ka paʻakai ma luna o ka iʻa. | He sprinkled salt on the fish. | *lū i* + the thing scattered: seeds, salt, water. |  | verb
+pai | paʻi | v | slap; print; publish |  | Ua {paʻi} ʻia kēia puke i Honolulu. | This book was printed in Honolulu. | *paʻi lima* = clap; *paʻi kiʻi* = take a photo. Without the ʻokina, *pai* is a pie. |  | verb
+kaomi | kaomi | v | press; push down |  | E {kaomi} ʻoe ma ʻaneʻi. | Press here. | *kaomi i* + the thing pressed. Used today for pressing buttons and clicking. |  | verb

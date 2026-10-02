@@ -1,0 +1,3 @@
+# Editorial review log, batch 01 (key | field | before | after | reason)
+ia | example | ʻO Keola {ia}. | ʻO wai ʻo {ia}? | Card teaches the pronoun he/she, but "ʻO Keola ia" reads as the demonstrative ("that is Keola") and omits the ʻo the note itself prescribes (*ʻo ia*); new example shows the subject form with only known words.
+ia | translation | He is Keola. | Who is he? | Matches the new example.
