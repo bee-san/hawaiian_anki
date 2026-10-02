@@ -36,7 +36,7 @@ hookahi | hoʻokahi | num | one; a single; only one |  | {Hoʻokahi} nō kumu ma
 ehia | ʻehia | q | how many |  | {ʻEhia} keiki ma ka hale? | How many children are in the house? | Followed by the noun with no article. "How many do you have" drops the *k*: *ʻEhia āu keiki?* |  | question number
 helu | helu | n | number; to count |  | E {helu} kākou! | Let's count! | *helu* + number names something: *helu ʻekahi* = number one. *helu kelepona* = telephone number. |  | number
 manawa | manawa | n | time |  | ʻAʻohe {manawa} i kēia lā. | There is no time today. | *i kēia manawa* = now; *i ka manawa hea?* = when? Also a period or occasion. |  | time
-hola | hola | n | hour; o'clock |  | {Hola} ʻehia kēia? | What time is it? | *i ka hola ʻelua* = at two o'clock. From English "hour". |  | time
+hola | hola | n | hour; o'clock |  | {Hola} ʻehia kēia? | What time is it? | *i ka hola ʻelua* = at two o'clock. From English "hour". |  | time set-phrase
 nehinei | nehinei | n | yesterday |  | Ua hele au i Hilo i {nehinei}. | I went to Hilo yesterday. | Usually with *i*: *i nehinei*. Pair it with *ʻapōpō* (tomorrow). |  | time
 apopo | ʻapōpō | n | tomorrow |  | E hele mai ana ʻo Keola {ʻapōpō}. | Keola will come tomorrow. | *i ka lā ʻapōpō* or simply *ʻapōpō*. Note both kahakō: *ʻa-pō-pō*. |  | time
 pule | pule | n | week; prayer |  | E hele ana au i kēia {pule} aʻe. | I am going next week. | Also prayer and to pray: *E pule kākou* = let us pray. The week sense comes from Sunday, the day of prayer. |  | time
@@ -75,7 +75,7 @@ puka-aniani | puka aniani | n | window |  | E nānā aku ma ka {puka aniani}. | 
 kuke | kuke | v | cook |  | Ke {kuke} nei koʻu makuahine. | My mother is cooking. | From English "cook". *kuke i ka iʻa* = cook the fish; *lumi kuke* = kitchen. |  | food verb
 holoi | holoi | v | wash |  | Ua {holoi} au i ke kaʻa. | I washed the car. | *holoi lima* = wash hands; *holoi i ka lole* = wash the clothes. |  | home verb
 aina-meal | ʻaina | n | meal |  | Ua ʻai kākou i ka {ʻaina} kakahiaka. | We ate breakfast. | *ʻaina kakahiaka* = breakfast, *ʻaina awakea* = lunch, *ʻaina ahiahi* = dinner. The kahakō matters: *ʻāina* is land. |  | food
-ono | ʻono | vs | delicious; tasty |  | {ʻOno} ka iʻa! | The fish is delicious! | Also to crave: *ʻono au i ka poi* = I crave poi. Different from *ʻeono* (six). |  | food describing
+ono | ʻono | vs | delicious; tasty |  | {ʻOno} loa ka iʻa! | The fish is really delicious! | Also to crave: *ʻono au i ka poi* = I crave poi. Different from *ʻeono* (six). |  | food describing
 pololi | pōloli | vs | hungry |  | {Pōloli} au. | I am hungry. | *Ua pōloli au* = I have got hungry. *pōloli loa* = very hungry. |  | food
 makewai | makewai | vs | thirsty |  | {Makewai} ʻoe? | Are you thirsty? | *make* (die, want) + *wai* (water): dying for water. |  | food
 maona | māʻona | vs | full (after eating) |  | Ua {māʻona} au, mahalo. | I am full, thank you. | The polite way to decline more food. |  | food

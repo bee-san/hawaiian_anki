@@ -22,6 +22,7 @@ INTRO_MAX_UNKNOWN = 2
 MIN_SINGLE_NEW_RATE = 0.90
 OVERLAP_N = 6
 CORPUS_ATTESTATION_MIN = 20
+SET_PHRASE_MAX_WORDS = 4
 ENGLISH_STOPWORDS = set(
     """a an the of to in on at for from by with and or but not no is are was were be been being
     it its this that these those as if then than so such there here who whom which what when where
@@ -43,6 +44,7 @@ class Result:
     intro_glosses: list[dict] = field(default_factory=list)
     homographs: list[list[str]] = field(default_factory=list)
     corpus_attested: list[dict] = field(default_factory=list)
+    exact_reference_matches: list[dict] = field(default_factory=list)
 
     @property
     def ok(self) -> bool:
@@ -320,6 +322,26 @@ def validate(entries: list[E.Entry], names: list[E.Name], *, partial: bool = Fal
                 overlaps += 1
                 r.errors.append(f"{_where(e)}: example shares a {OVERLAP_N}-word run with reference text: {' '.join(sorted(grams)[0])!r}")
         r.stats["licence_overlaps"] = overlaps
+        # licence: no example may equal a whole sentence or clause in the reference text
+        segments = set()
+        for seg in re.split(r"[.,;:?!()\[\]\n“”\"]+", ref.definition_text):
+            toks = tuple(_haw_words(seg))
+            if len(toks) >= 2:
+                segments.add(toks)
+        exact = []
+        for e in entries:
+            toks = tuple(_haw_words(e.example_plain))
+            if "set-phrase" in e.tags and len(toks) > SET_PHRASE_MAX_WORDS:
+                r.errors.append(f"{_where(e)}: 'set-phrase' is only for greetings and stock phrases of up to {SET_PHRASE_MAX_WORDS} words")
+            if toks in segments:
+                exact.append({"position": e.position, "key": e.key, "example": e.example_plain, "words": len(toks),
+                              "set_phrase": "set-phrase" in e.tags})
+        r.exact_reference_matches = exact
+        r.stats["examples_equal_to_reference_text"] = len(exact)
+        r.stats["of_which_tagged_set_phrases"] = sum(1 for x in exact if x["set_phrase"])
+        for x in exact:
+            if not x["set_phrase"]:
+                r.errors.append(f"#{x['position']} {x['key']}: example equals a sentence in the reference text: {x['example']!r}")
     return r
 
 
@@ -340,6 +362,7 @@ def run(partial: bool = False, report: Path | None = None) -> Result:
                     "intro_glosses": result.intro_glosses,
                     "homographs": result.homographs,
                     "corpus_attested": result.corpus_attested,
+                    "exact_reference_matches": result.exact_reference_matches,
                 },
                 ensure_ascii=False,
                 indent=2,

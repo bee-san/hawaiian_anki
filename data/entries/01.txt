@@ -1,6 +1,6 @@
 # Hawaiian From Zero · 1.5K — entries 1–100 (stage 1: foundations)
 # key | headword | pos | meaning | forms | example | translation | note | more | tags
-aloha | aloha | interj | hello; goodbye; love |  | {Aloha} kākou! | Hello, everyone! | Used for both hello and goodbye. As a noun it means love, affection and compassion. Also here: *kākou* = all of us. | Also: to love; to greet. | greeting culture
+aloha | aloha | interj | hello; goodbye; love |  | {Aloha} kākou! | Hello, everyone! | Used for both hello and goodbye. As a noun it means love, affection and compassion. Also here: *kākou* = all of us. | Also: to love; to greet. | greeting culture set-phrase
 mahalo | mahalo | interj | thank you; thanks |  | {Mahalo}, e Keola. | Thank you, Keola. | Thanks to one person or to many. *Mahalo nui loa* = thank you very much. Also here: *e* is said before the name of the person you are talking to. | Also: to thank; gratitude. | greeting
 e-vocative | e | part | (said before a name when you speak to someone) |  | Aloha, {e} Kalani! | Hello, Kalani! | Put *e* before a name or title to call or address a person. It is not translated. | Other words spelled *e* are taught on their own cards. | grammar homograph
 ae | ʻae | interj | yes |  | {ʻAe}, mahalo. | Yes, thank you. | The ʻokina at the start is a consonant: a short catch in the throat, as in English "uh-oh". | Also: to agree, consent. | greeting
@@ -9,7 +9,7 @@ o-subject | ʻo | part | (marks a name or a subject; not translated) |  | {ʻO} 
 au | au | pron | I; me | wau | ʻO Kalani {au}. | I am Kalani. | *wau* is another form of the same word; both are common. |  | pronoun
 oe | ʻoe | pron | you (one person) |  | ʻO Leilani {ʻoe}? | Are you Leilani? | For one person only. A yes-or-no question is a statement said with a rising voice. |  | pronoun
 wai-who | wai | q | who |  | ʻO {wai} ʻoe? | Who are you? | Asking "who" uses *ʻO wai* …? The same spelling also means water (a separate card). |  | question homograph
-inoa | inoa | n | name |  | ʻO wai kou {inoa}? | What is your name? | Literally "who is your name?": Hawaiian asks with *wai* (who) for names. Also here: *kou* = your. | Also: to name. | people
+inoa | inoa | n | name |  | ʻO wai kou {inoa}? | What is your name? | Literally "who is your name?": Hawaiian asks with *wai* (who) for names. Also here: *kou* = your. | Also: to name. | people set-phrase
 kou-your | kou | poss | your (one person; o-class) |  | ʻO Keola {kou} inoa? | Is your name Keola? | The o-class form, used for names, homes, parents and body parts. Its a-class partner, *kāu*, comes later. |  | pronoun possessive
 kou-my | koʻu | poss | my (o-class) |  | ʻO Kalani {koʻu} inoa. | My name is Kalani. | The ʻokina separates *koʻu* (my) from *kou* (your). The a-class partner is *kaʻu*. |  | pronoun possessive
 ia | ia | pron | he; she; it |  | ʻO wai ʻo {ia}? | Who is he? | As a subject it is usually *ʻo ia*: *He kumu ʻo ia* = she is a teacher. Hawaiian pronouns have no gender. | Also: this, that (*ia mea* = that thing). | pronoun
@@ -17,7 +17,7 @@ kona | kona | poss | his; her; its (o-class) |  | ʻO Leilani {kona} inoa. | Her
 he | he | art | a; an |  | {He} kumu ʻo ia. | She is a teacher. | Starts "is a" sentences: *He* + noun + person. There is no separate word for "is". Also here: *kumu* = teacher. |  | grammar article
 kumu | kumu | n | teacher |  | He {kumu} au. | I am a teacher. | The basic meaning is source or foundation; a teacher is a source of knowledge. | Also: tree trunk; reason, cause. | people school
 haumana | haumāna | n | student |  | He {haumāna} ʻoe? | Are you a student? | The same form is used for one or more students: *nā haumāna*. |  | people school
-pehea | pehea | q | how |  | {Pehea} ʻoe? | How are you? | The usual greeting question. It also asks "what about": *Pehea kēia?* = how about this? |  | question greeting
+pehea | pehea | q | how |  | {Pehea} ʻoe? | How are you? | The usual greeting question. It also asks "what about": *Pehea kēia?* = how about this? |  | question greeting set-phrase
 maikai | maikaʻi | vs | good; well; fine |  | {Maikaʻi} au, mahalo. | I'm fine, thank you. | A describing word that works as a verb: *Maikaʻi au* = I am fine. No word for "am" is needed. |  | describing
 no-indeed | nō | part | indeed; really (adds emphasis) |  | Maikaʻi {nō} au. | I'm really fine. | Comes right after the word it stresses. Different from *no* (from, for), which has a short vowel. |  | grammar
 a-and | a | conj | and (then) |  | Maikaʻi au. {A} ʻo ʻoe? | I'm fine. And you? | Joins sentences and actions. To join nouns, use *a me*. | Also: until (*a hiki i* = up to, until). | grammar
@@ -57,8 +57,8 @@ e-imperative | e | part | (before a verb: do …!; let's …) |  | {E} ʻai! | E
 mai-toward | mai | dir | here; toward me |  | E hele {mai}! | Come here! | A direction word after the verb: toward the speaker. | Also: from (*mai Hilo mai* = from Hilo). | grammar homograph
 aku | aku | dir | away (from me) |  | Ua hele {aku} ʻo ia. | He went away. | The direction word opposite *mai*: away from the speaker. | Also: further on in time. | grammar
 la-day | lā | n | day; sun |  | Nani kēia {lā}! | What a beautiful day! | *kēia lā* = today. The kahakō matters: *la* is a different word. |  | time nature
-kakahiaka | kakahiaka | n | morning |  | Aloha {kakahiaka}! | Good morning! | *i ke kakahiaka* = in the morning. |  | time greeting
-ahiahi | ahiahi | n | evening |  | Aloha {ahiahi}! | Good evening! | Late afternoon into night. *i ke ahiahi* = in the evening. |  | time greeting
+kakahiaka | kakahiaka | n | morning |  | Aloha {kakahiaka}! | Good morning! | *i ke kakahiaka* = in the morning. |  | time greeting set-phrase
+ahiahi | ahiahi | n | evening |  | Aloha {ahiahi}! | Good evening! | Late afternoon into night. *i ke ahiahi* = in the evening. |  | time greeting set-phrase
 po | pō | n | night |  | Nani loa ka {pō}. | The night is very beautiful. | Also part of the names of the weekdays, such as *Pōʻakahi* (Monday). | Also: darkness. | time
 hou | hou | adv | again; new |  | E hele {hou} mai! | Come again! | After a verb: again. After a noun: new (*hale hou* = new house). | Also: more (*ʻai hou* = eat more). | time describing
 a-hui-hou | a hui hou | phrase | see you; until we meet again |  | {A hui hou}, e Keola! | See you again, Keola! | A common goodbye. Literally "until (we) meet again". |  | greeting
@@ -75,7 +75,7 @@ hoaaloha | hoaaloha | n | friend |  | ʻO Kaleo koʻu {hoaaloha}. | Kaleo is my 
 na-plural | nā | art | the (more than one) |  | Maikaʻi {nā} keiki. | The children are good. | The plural "the". The noun itself usually stays the same. |  | grammar article
 lakou | lākou | pron | they (three or more) |  | Aia {lākou} i ka hale. | They are at the house. | Hawaiian pronouns count people: one, two, or three and more. |  | pronoun
 makou | mākou | pron | we (not including you) |  | Noho {mākou} ma Hilo. | We live in Hilo. | Three or more people, not including the person you are talking to. |  | pronoun
-kakou | kākou | pron | we (all of us, including you) |  | E hele {kākou}! | Let's go! | Three or more people, including the listener. *Aloha kākou* = hello, everyone. |  | pronoun
+kakou | kākou | pron | we (all of us, including you) |  | E hele {kākou}! | Let's go! | Three or more people, including the listener. *Aloha kākou* = hello, everyone. |  | pronoun set-phrase
 oukou | ʻoukou | pron | you (three or more) |  | Pehea {ʻoukou}? | How are you all? | The plural "you", for three or more people. |  | pronoun
 laua | lāua | pron | they (two) |  | Hele {lāua} i ke kula. | They (two) go to school. | Only for exactly two people. |  | pronoun
 kaua | kāua | pron | we two (you and I) |  | E ʻai {kāua}! | Let's eat, you and me! | Two people, including the listener. Different from *kaua* (war). |  | pronoun
@@ -89,7 +89,7 @@ hawaii | Hawaiʻi | n:- | Hawaiian; Hawaiʻi |  | Nani ka ʻōlelo {Hawaiʻi}. |
 ao-learn | aʻo | v | learn; teach |  | {Aʻo} au i ka ʻōlelo Hawaiʻi. | I study Hawaiian. | The same word means both learn and teach. |  | school verb
 aina | ʻāina | n | land |  | Nani ka {ʻāina}. | The land is beautiful. | Land as what feeds and sustains people; central in Hawaiian culture (*aloha ʻāina* = love of the land). |  | nature culture
 pua | pua | n | flower |  | Makemake au i kēia {pua}. | I like this flower. | In poetry, also a child or descendant. | Also: to come out, appear. | nature
-hiki | hiki | v | can; be able |  | {Hiki} nō! | Sure, can do! | *Hiki iaʻu ke* + verb = I can … | Also: to arrive. | verb
+hiki | hiki | v | can; be able |  | {Hiki} nō! | Sure, can do! | *Hiki iaʻu ke* + verb = I can … | Also: to arrive. | verb set-phrase
 pono | pono | vs | right; proper; good |  | ʻAʻole {pono} kēia. | This is not right. | A key value: what is right, fair and in balance. Before a verb it can mean "should". |  | describing culture
 paha | paha | part | maybe; perhaps; probably |  | Aia ʻo ia i laila {paha}. | He's probably there. | Softens a statement. It comes after the word or phrase it softens. |  | grammar
 no-from | no | prep | from; for; about |  | {No} Hilo mai au. | I'm from Hilo. | *No* + place + *mai* = from. Also "for" (*no ʻoe* = for you) and "about". |  | grammar

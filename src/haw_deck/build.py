@@ -152,7 +152,7 @@ def note_fields(e: E.Entry, total: int, audio: media.NoteAudio) -> list[str]:
 
 def note_tags(e: E.Entry) -> list[str]:
     tags = [f"HFZ::stage{e.stage}", f"HFZ::pos::{e.pos_name.replace(' ', '_')}"]
-    tags += [f"HFZ::topic::{t}" for t in e.tags if t != "homograph"]
+    tags += [f"HFZ::topic::{t}" for t in e.tags if t not in ("homograph", "set-phrase")]
     if "homograph" in e.tags:
         tags.append("HFZ::homograph")
     return tags
