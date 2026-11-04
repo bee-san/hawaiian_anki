@@ -1,5 +1,7 @@
 # Hawaiian From Zero · 1.5K
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 ## Project status
 
 **Released: v1.0.0.** The full 1,500-note deck and a 30-card pilot are attached to the [v1.0.0 release](https://github.com/bee-san/hawaiian_anki/releases/tag/v1.0.0), together with a searchable offline preview of every card.
